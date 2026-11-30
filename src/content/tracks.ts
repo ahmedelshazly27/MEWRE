@@ -9,8 +9,11 @@ import { FOUNDER_MODULES } from "./founder";
 import { AFTERWAVE_MODULES } from "./afterwave";
 import { MIZAN_MODULES } from "./mizan";
 import { SUHAIL_MODULES } from "./suhail";
+import { SPEAKING_MODULES } from "./speaking";
+import { POLYMATH_MODULES } from "./polymath";
+import { RAJAJEEL_MODULES } from "./rajajeel";
 
-export type TrackId = "mewre" | "founder" | "afterwave" | "mizan" | "suhail";
+export type TrackId = "mewre" | "founder" | "afterwave" | "mizan" | "suhail" | "speaking" | "polymath" | "rajajeel";
 
 export interface Competency {
   label: string;
@@ -176,6 +179,78 @@ export const TRACKS: Track[] = [
     tutorContext: `${LEARNER_BASE} They are building Suhail (سهيل), a builder ecosystem for the Arab world: hackathons, events, a newsletter, the Suhail Season conference, The Majlis podcast, connections to investors and employers, and a planned research arm for open-weight models, datasets and benchmarks for the Arab world.`,
     arabic: false,
     phase: 5,
+  },
+  {
+    id: "speaking",
+    number: 5,
+    title: "Speaking & Presence",
+    short: "Speaking",
+    tagline: "Speak English fluently under pressure, structure your thoughts, present yourself and give talks with presence.",
+    icon: "mic",
+    modules: SPEAKING_MODULES,
+    studyOrder: SPEAKING_MODULES.map((m) => m.id),
+    competencies: {
+      "sp-fluency": { label: "Fluency under pressure", weight: 1.4 },
+      "sp-structure": { label: "Structuring thoughts", weight: 1.3 },
+      "sp-voice": { label: "Voice & delivery", weight: 1.0 },
+      "sp-language": { label: "Vocabulary & phrasing", weight: 1.0 },
+      "sp-impromptu": { label: "Impromptu speaking & Q&A", weight: 1.2 },
+      "sp-presenting": { label: "Presentations & talks", weight: 1.1 },
+      "sp-presence": { label: "Presence & self-presentation", weight: 1.1 },
+    },
+    readinessLabel: "Speaker readiness",
+    capstone: { kind: "exam", ref: "sp08" },
+    tutorContext: `${LEARNER_BASE} English is their second language: well educated and fluent in reading and writing, but when speaking under stress they pause a lot, lose the thread and sound less articulate than they are. They want to speak fluently, articulate thoughts clearly, present themselves well and become a confident public speaker, at work (a ministry in Kuwait, investor and customer meetings) and socially. Coach with concrete drills, phrases and structures; ask them to answer out loud.`,
+    arabic: false,
+  },
+  {
+    id: "polymath",
+    number: 6,
+    title: "Polymath",
+    short: "Polymath",
+    tagline: "The big ideas across fields: laws, principles, effects and mental models, from Pareto and Janet's law to game theory and Ibn Khaldun.",
+    icon: "bulb",
+    modules: POLYMATH_MODULES,
+    studyOrder: POLYMATH_MODULES.map((m) => m.id),
+    competencies: {
+      "pl-thinking": { label: "Thinking tools & mental models", weight: 1.2 },
+      "pl-probability": { label: "Probability & decisions", weight: 1.1 },
+      "pl-psychology": { label: "Psychology, biases & perception", weight: 1.2 },
+      "pl-economics": { label: "Economics & incentives", weight: 1.1 },
+      "pl-strategy": { label: "Game theory & strategy", weight: 1.0 },
+      "pl-systems": { label: "Systems & organisations", weight: 1.0 },
+      "pl-science": { label: "Science, evidence & argument", weight: 1.0 },
+      "pl-society": { label: "People, influence & society", weight: 1.0 },
+      "pl-philosophy": { label: "Philosophy & wisdom", weight: 1.0 },
+    },
+    readinessLabel: "Polymath readiness",
+    capstone: { kind: "exam", ref: "pl11" },
+    tutorContext: `${LEARNER_BASE} They love named laws, principles, effects and theories (Pareto, Janet's law, Parkinson, game theory...) and want to become a polymath: know the big ideas across fields, where each came from, what evidence stands behind it, its limits, and how to use it naturally and wisely in conversation without sounding pretentious. Be accurate about origins and about which ideas are contested or misquoted.`,
+    arabic: false,
+  },
+  {
+    id: "rajajeel",
+    number: 7,
+    title: "علوم الرجاجيل · Kuwaiti manners and speech",
+    short: "علوم الرجاجيل",
+    tagline: "The Kuwaiti code of men: greetings and their replies, thanks and blessings, the diwaniya, occasions, respect and the expressive dialect.",
+    icon: "coffee",
+    modules: RAJAJEEL_MODULES,
+    studyOrder: RAJAJEEL_MODULES.map((m) => m.id),
+    competencies: {
+      "rj-values": { label: "Values & the unwritten code", weight: 1.1 },
+      "rj-greetings": { label: "Greetings & replies", weight: 1.4 },
+      "rj-replies": { label: "Thanks, praise & blessings", weight: 1.4 },
+      "rj-majlis": { label: "Diwaniya & coffee etiquette", weight: 1.1 },
+      "rj-occasions": { label: "Occasions & condolences", weight: 1.2 },
+      "rj-dialect": { label: "Kuwaiti dialect & proverbs", weight: 1.2 },
+      "rj-respect": { label: "Respect, rank & the workplace", weight: 1.1 },
+      "rj-hosting": { label: "Hosting, requests & saying no", weight: 1.0 },
+    },
+    readinessLabel: "Majlis readiness",
+    capstone: { kind: "exam", ref: "rj10" },
+    tutorContext: `${LEARNER_BASE} Arabic is their mother tongue but they feel weak in the Kuwaiti dialect and in علوم الرجاجيل: the expected greetings and their correct replies, thanking, blessing (دعاء) and praising the way Kuwaitis naturally do, diwaniya and coffee etiquette, occasions (weddings, births, illness, condolences, Ramadan and Eid), respect for elders and officials, and expressive everyday phrases. Teach the exact Kuwaiti wording in Arabic script, the correct reply, when to use it and the register. Be honest where usage varies between families or regions.`,
+    arabic: false,
   },
 ];
 
