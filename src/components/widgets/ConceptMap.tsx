@@ -203,7 +203,7 @@ export default function ConceptMap({ props }: WidgetProps) {
               );
             })}
           </svg>
-          <Hint>What to notice: links cross module boundaries — a PM decision (e.g. DC/AC ratio) touches engineering, finance and contracts at once.</Hint>
+          {(!moduleFilter || /^m\d/.test(moduleFilter)) && <Hint>What to notice: links cross module boundaries — a PM decision (e.g. DC/AC ratio) touches engineering, finance and contracts at once.</Hint>}
         </div>
         <InfoPanel title={node?.name} empty="Click a concept to see its description and the lesson that teaches it. Hover to highlight its links.">
           {node && (
