@@ -1,0 +1,65 @@
+import type { Reference } from "../../schema";
+
+const references: Reference[] = [
+  {
+    id: "rj03-r1",
+    title: "The Qur'an: Surat al-Nisa 4:86 (returning a greeting with a better one or the same) and Surat al-Kahf 18:39 (ما شاء الله لا قوة إلا بالله)",
+    publisher: "Quran.com",
+    date: "n.d.",
+    url: "https://quran.com/4/86",
+    type: "guide",
+    note: "The basis of the return rule (4:86) and of saying ما شاء الله when admiring something (18:39, at https://quran.com/18/39).",
+  },
+  {
+    id: "rj03-r2",
+    title: "Hadith collections: Sahih al-Bukhari (the sneeze formula; العين حق), Sahih Muslim (العين حق), Sunan Abi Dawud and Jami' al-Tirmidhi (لا يشكر الله من لا يشكر الناس; جزاك الله خيرا as the fullest praise), Muwatta Malik and Sunan Ibn Majah (invoking blessing on what you admire)",
+    publisher: "Sunnah.com",
+    date: "n.d.",
+    url: "https://sunnah.com/",
+    type: "guide",
+    note: "Narrations cited in lessons 1 to 4. Root URL given; search the Arabic text on the site to find each narration, its exact wording and its grading.",
+    unverified: true,
+  },
+  {
+    id: "rj03-r3",
+    title: "The structure and use of politeness formulas",
+    publisher: "Charles A. Ferguson, Language in Society 5(2), 137 to 151, Cambridge University Press",
+    date: "1976",
+    url: "https://www.cambridge.org/",
+    type: "academic",
+    note: "Classic study of situational politeness formulas in Arabic (mainly Syrian) and their conventional responses, including blessing and counter-blessing pairs. Publisher root URL.",
+    unverified: true,
+  },
+  {
+    id: "rj03-r4",
+    title: "Politeness: Some Universals in Language Usage",
+    publisher: "Penelope Brown and Stephen C. Levinson, Cambridge University Press",
+    date: "1987",
+    url: "https://www.cambridge.org/",
+    type: "academic",
+    note: "Face and politeness theory; background for why receiving thanks and praise modestly protects both people. Publisher root URL.",
+    unverified: true,
+  },
+  {
+    id: "rj03-r5",
+    title: "Gulf Arabic (Routledge Descriptive Grammars)",
+    publisher: "Clive Holes, Routledge",
+    date: "1990",
+    url: "https://www.routledge.com/",
+    type: "academic",
+    note: "Descriptive grammar of Gulf Arabic, including Kuwaiti speech; covers forms such as the feminine ج (يعطيج) and ج pronounced as ي (ما ياكم). Publisher root URL.",
+    unverified: true,
+  },
+  {
+    id: "rj03-r6",
+    title: "A Basic Course in Gulf Arabic",
+    publisher: "Hamdi A. Qafisheh, University of Arizona Press",
+    date: "1975",
+    url: "https://uapress.arizona.edu/",
+    type: "academic",
+    note: "Course in Gulf Arabic with everyday courtesy expressions and their replies. Publisher root URL; check the edition before citing page numbers.",
+    unverified: true,
+  },
+];
+
+export default references;
