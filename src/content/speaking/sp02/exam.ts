@@ -1,0 +1,136 @@
+import { md, type Question } from "../../schema";
+
+const exam: Question[] = [
+  {
+    id: "sp02-x1",
+    type: "mcq",
+    prompt: md`A director asks you a sudden question and you lose the thread halfway through. In terms of Levelt's model, what is the most likely cause, and the best fix?`,
+    options: [
+      "Your articulator is too slow; speak faster",
+      "You were macroplanning content and formulating English at the same time; choose the frame and headline before you start",
+      "Your vocabulary is too small; learn more words",
+      "Your monitor is too weak; correct yourself more often",
+    ],
+    answer: 1,
+    explanation: md`In a second language, formulation needs attention; planning content on the fly competes for the same limited working memory. Choosing the frame and headline first removes most of the content planning from the moment of speaking.`,
+    concepts: ["sp02.macroplanning", "sp02.structure-first"],
+    difficulty: 2,
+  },
+  {
+    id: "sp02-x2",
+    type: "decision",
+    prompt: md`Illustrative. A minister asks in a meeting: "Why did the tender get only two bids?" You know: the bid period was short (four weeks), the technical requirements were unusually strict, and two large firms said they will bid if it is re-tendered. Which answer is best?`,
+    options: [
+      { text: "\"Two main reasons, Your Excellency. The bid period was only four weeks, and the technical requirements were stricter than usual. Two large firms have told us they would bid if we re-tender with six weeks. I recommend we do that.\"", score: 1, feedback: "Headline, two counted reasons, a fact that points to the fix, and a recommendation: structure first, answer first." },
+      { text: "\"So, the tender was issued in March, and then the clarifications, and some companies asked questions...\"", score: 0.1, feedback: "Background first; the minister will interrupt before you reach the reasons." },
+      { text: "\"There are many reasons, the market, the requirements, the timing, the companies...\"", score: 0.3, feedback: "A list of topics is not an answer. Count the real reasons and say them." },
+      { text: "\"Because the period was short.\"", score: 0.5, feedback: "Answer-first, but incomplete: one of two reasons and no next step." },
+    ],
+    explanation: md`The best answer combines lesson 1 (count, signpost) and lesson 2 (answer first, end with a recommendation).`,
+    concepts: ["sp02.answer-first", "sp02.signposting", "sp02.bluf"],
+    difficulty: 2,
+  },
+  {
+    id: "sp02-x3",
+    type: "multi",
+    prompt: "Match each question to a good frame. Which pairings are correct? (Select all that apply.)",
+    options: [
+      "\"Is the report ready?\" with BLUF",
+      "\"What do you think of the new policy?\" with the position frame",
+      "\"Why should we fund your pilot?\" with SCQA",
+      "\"What happened on site today?\" with Past/Present/Future told from the start of the project",
+      "\"How is the programme going?\" with Past/Present/Future",
+    ],
+    answer: [0, 1, 2, 4],
+    explanation: md`"What happened today?" is an incident report: What/So what/Now what, not the project's history. The other pairings fit the frame-choice matrix.`,
+    concepts: ["sp02.frame-choice"],
+    difficulty: 2,
+  },
+  {
+    id: "sp02-x4",
+    type: "order",
+    prompt: "You are asked an unexpected question. Put your first moves in order.",
+    items: ["Listen to the end of the question", "Pause and breathe out", "Decide: facts or my view; context needed or not", "Say the headline", "Announce the number of points"],
+    explanation: md`Listen fully, pause, pick the frame from the question type, then headline and signpost. The silent pause is where the frame is chosen.`,
+    concepts: ["sp02.structure-first", "sp02.frame-choice"],
+    difficulty: 1,
+  },
+  {
+    id: "sp02-x5",
+    type: "mcq",
+    prompt: "Which evidence best supports announcing your structure (\"There are two reasons\") when speaking to an audience that includes second-language listeners?",
+    options: [
+      "Mehrabian's 7-38-55 rule",
+      "Chaudron and Richards (1986): macro-markers aided recall of lectures, micro-markers did not",
+      "Power-posing studies",
+      "Miller's magical number seven",
+    ],
+    answer: 1,
+    explanation: md`Chaudron and Richards tested discourse markers in lectures for second-language listeners. (The 7-38-55 rule is a misreading of narrow experiments on feelings and attitudes, and power posing's hormonal effects failed to replicate; neither is evidence for structure.)`,
+    concepts: ["sp02.signposting"],
+    difficulty: 2,
+  },
+  {
+    id: "sp02-x6",
+    type: "numeric",
+    prompt: md`Illustrative. You have a 90-second slot in a steering committee and plan a Past/Present/Future update with about 20 % past. You speak at about 130 words a minute. How many words should the past take?`,
+    answer: 39,
+    tolerance: { abs: 3 },
+    unit: "words",
+    explanation: md`Total words $= 130 \times 1.5 = 195$; past $= 0.20 \times 195 = 39$ words: two short sentences.`,
+    concepts: ["sp02.past-present-future"],
+    difficulty: 2,
+  },
+  {
+    id: "sp02-x7",
+    type: "decision",
+    prompt: md`At a networking event an investor says: "Tell me about yourself." You have about 30 seconds before someone else joins. What do you do?`,
+    options: [
+      { text: "Present role in one line, the one thread, one past step, and a hook: \"...which is why I wanted to ask how you look at energy start-ups.\"", score: 1, feedback: "Short version, with a thread and a question back: the conversation continues on your terms." },
+      { text: "Give your standard 90-second interview version.", score: 0.4, feedback: "Good content, wrong length; you will be cut off before the hook." },
+      { text: "Start from your degree and go chronologically.", score: 0.2, feedback: "Chronology without a thread; the investor still does not know what you do now." },
+    ],
+    explanation: md`Prepare three lengths on the same thread and pick the one the setting allows.`,
+    concepts: ["sp02.tmay", "sp02.prepared-core"],
+    difficulty: 1,
+  },
+  {
+    id: "sp02-x8",
+    type: "mcq",
+    prompt: "Which statement about the frameworks in this module is accurate?",
+    options: [
+      "Controlled experiments have shown PREP to be superior to all other frames",
+      "The research shows planning improves second-language fluency; using memorised frames as compressed planning is a reasonable inference, not a directly tested result",
+      "BLUF was invented by Toastmasters",
+      "SCQA comes from nursing reflective practice",
+    ],
+    answer: 1,
+    explanation: md`Foster and Skehan (1996) and Yuan and Ellis (2003) tested planning time. PREP is a practitioner tool with no single documented origin; BLUF comes from US military writing; SCQA from Minto; What/So what/Now what from reflective practice.`,
+    concepts: ["sp02.structure-first", "sp02.prep", "sp02.scqa"],
+    difficulty: 2,
+    diagnostic: true,
+  },
+  {
+    id: "sp02-x9",
+    type: "short",
+    prompt: md`Integrated task. Your director says: "The undersecretary wants to know, in two minutes, whether we should extend the rooftop solar programme to government buildings. You'll present." Write what you would say: an SCQA opening (about 30 seconds), a PREP recommendation (about 45 seconds) with signposts, and a BLUF answer to the likely follow-up "How much will it cost?" (about 15 seconds). Label numbers [illustrative].`,
+    rubric: [
+      "SCQA: one-sentence shared situation, a concrete complication, and a specific answer that leads into the recommendation.",
+      "PREP: a clear recommendation first, a signposted reason, one concrete example, and the recommendation restated.",
+      "BLUF: the cost figure in the first sentence, at most two supporting facts, and a next step.",
+      "Signposts are used and announced counts are kept; no filler phrases.",
+      "Tone is respectful but the answer is never delayed by background; numbers are labelled illustrative.",
+      "The whole fits roughly two minutes (about 200 to 280 words).",
+    ],
+    modelAnswer: md`**SCQA:** "As you know, the rooftop programme has put solar on schools across the country [illustrative]. What's changed is that government buildings use most of their electricity in office hours, exactly when solar produces, and many have large flat roofs. So the question is: should we extend the programme to them? My answer is yes, starting with a pilot."
+
+**PREP:** "I recommend we extend it, starting with ten ministry buildings next year. There are two reasons. First, their demand matches solar output, so almost every kilowatt-hour is used on site. Second, we can reuse the schools contracts and the structural survey method, which cuts preparation time. For example, the survey method we developed for schools found reinforcement needs before installation, which avoided delays on site [illustrative]. So, in short: extend it, with a pilot of ten buildings next year."
+
+**BLUF (cost):** "About 3 million KWD for the ten-building pilot [illustrative]. That's based on the schools' installed cost per kilowatt. Once you approve the pilot, I'll bring a full estimate within a month."`,
+    explanation: md`This integrates the whole module: choose the frame per question, answer first, signpost, land. Strong answers keep each part within its time and end every part on something the undersecretary can act on.`,
+    concepts: ["sp02.scqa", "sp02.prep", "sp02.bluf", "sp02.frame-choice"],
+    difficulty: 3,
+  },
+];
+
+export default exam;
