@@ -1,0 +1,65 @@
+import type { Reference } from "../../schema";
+
+const references: Reference[] = [
+  {
+    id: "rj04-r1",
+    title: "The Qur'an, Surat al-Hujurat 49:12 (the prohibition of backbiting)",
+    publisher: "Quran.com",
+    date: "n.d.",
+    url: "https://quran.com/49/12",
+    type: "guide",
+    note: "«وَلَا يَغْتَب بَّعْضُكُم بَعْضًا». The basis of the no-backbiting rule in lesson 2.",
+  },
+  {
+    id: "rj04-r2",
+    title: "Hadith collections: Sahih al-Bukhari and Sahih Muslim (the arriving greet the seated; two not to talk privately excluding a third; not making a man rise from his seat; eating and drinking with the right hand; giving to the right first), Sahih Muslim (the one who serves drinks last), Sunan Abi Dawud (المجالس بالأمانة)",
+    publisher: "Sunnah.com",
+    date: "n.d.",
+    url: "https://sunnah.com/",
+    type: "guide",
+    note: "Root URL given; search the Arabic text on the site to find each narration and its grading. The Abi Dawud narration's grading is disputed, which is why lesson 2 treats المجالس بالأمانة as a saying.",
+    unverified: true,
+  },
+  {
+    id: "rj04-r3",
+    title: "Representative List of the Intangible Cultural Heritage of Humanity: Arabic coffee, a symbol of generosity; Majlis, a cultural and social space (both inscribed 2015)",
+    publisher: "UNESCO Intangible Cultural Heritage",
+    date: "2015",
+    url: "https://ich.unesco.org/",
+    type: "report",
+    note: "Nomination files describe coffee preparation and serving and the majlis across several Gulf states. Root URL; search the element names. Check the list of submitting states before citing it.",
+    unverified: true,
+  },
+  {
+    id: "rj04-r4",
+    title: "Gulf Arabic (Routledge Descriptive Grammars)",
+    publisher: "Clive Holes, Routledge",
+    date: "1990",
+    url: "https://www.routledge.com/",
+    type: "academic",
+    note: "Descriptive grammar of Gulf Arabic including Kuwaiti speech; background for sound changes such as ج pronounced as ي (lesson 3). Publisher root URL.",
+    unverified: true,
+  },
+  {
+    id: "rj04-r5",
+    title: "Constitution of the State of Kuwait (1962), Article 44 (the right of private assembly)",
+    publisher: "Constitute Project",
+    date: "1962",
+    url: "https://www.constituteproject.org/",
+    type: "government",
+    note: "Article 44 protects private meetings without permission or prior notice, the legal background of the diwaniya's openness. Root URL; search Kuwait. In May 2024 some articles of the Constitution were suspended: check current status.",
+    unverified: true,
+  },
+  {
+    id: "rj04-r6",
+    title: "Stories of Democracy: Politics and Society in Contemporary Kuwait",
+    publisher: "Mary Ann Tétreault, Columbia University Press",
+    date: "2000",
+    url: "https://cup.columbia.edu/",
+    type: "academic",
+    note: "Kuwaiti politics and society, including the diwaniya as a social and political institution and its role in campaigns. Publisher root URL.",
+    unverified: true,
+  },
+];
+
+export default references;
