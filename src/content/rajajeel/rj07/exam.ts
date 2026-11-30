@@ -1,0 +1,137 @@
+import { md, type Question } from "../../schema";
+
+const exam: Question[] = [
+  {
+    id: "rj07-x1",
+    type: "decision",
+    prompt: md`At a diwaniya, a retired man of about 75 whom you do not know asks you to pass him the water. He says afterwards: الله يرضى عليك. Best response?`,
+    options: [
+      { text: "الله يخليك يا عمي, and stay standing a moment in case he needs anything else.", score: 1, feedback: "The right reply, the right address, and attentiveness." },
+      { text: "العفو", score: 0.3, feedback: "A reply to thanks, not to a blessing, and with no address it sounds flat." },
+      { text: "Smile and sit back down.", score: 0, feedback: "A blessing without a reply reads as coldness." },
+    ],
+    explanation: md`Every blessing gets one back. With an older stranger, add يا عمي.`,
+    concepts: ["rj07.elder-blessings", "rj07.elder-address"],
+    difficulty: 1,
+  },
+  {
+    id: "rj07-x2",
+    type: "decision",
+    prompt: md`You are the most junior person in a meeting room. The وكيل walks in. Your director and two others are already standing. What do you do?`,
+    options: [
+      { text: "Stand at once, greet him when he reaches you with طال عمرك, and sit after he and the seniors sit.", score: 1, feedback: "Stand with the room, greet in order, sit last." },
+      { text: "Stand and go to him first to shake his hand before the others.", score: 0.3, feedback: "Pushing ahead of your seniors reverses the order." },
+      { text: "Stay seated and nod, since the meeting is informal.", score: 0, feedback: "Staying seated while your seniors stand is the clearest possible slight." },
+    ],
+    explanation: md`At work, rank sets the order: seniors greet and sit before you.`,
+    concepts: ["rj07.meeting-protocol"],
+    difficulty: 1,
+  },
+  {
+    id: "rj07-x3",
+    type: "mcq",
+    prompt: md`Which form of address is most appropriate for an older employee of a lower grade than yours at the ministry?`,
+    options: ["His bare first name", "His kunya or يا عمي", "طال عمرك in every sentence", "يا شيخ"],
+    answer: 1,
+    explanation: md`Age keeps its respect regardless of grade. Kunya or يا عمي.`,
+    concepts: ["rj07.elder-address", "rj07.titles"],
+    difficulty: 1,
+  },
+  {
+    id: "rj07-x4",
+    type: "multi",
+    prompt: "You need an urgent signature from your director by WhatsApp. Which belong in a good message? (Select all that apply.)",
+    options: [
+      "صباح الخير طال عمرك at the start",
+      "إذا ما عليك أمر before the request",
+      "A voice note explaining the background",
+      "The reason and exactly what he needs to look at",
+      "An offer to come to his office for five minutes",
+      "Three follow-up messages if he does not reply within the hour",
+    ],
+    answer: [0, 1, 3, 4],
+    explanation: md`Greeting, softener, reason and scope, an easy alternative. Voice notes and repeated chasers put your convenience above his.`,
+    concepts: ["rj07.whatsapp", "rj07.request"],
+    difficulty: 2,
+  },
+  {
+    id: "rj07-x5",
+    type: "order",
+    prompt: "Order these from the first thing you do to the last when you visit a senior official.",
+    items: [
+      "Greet the office manager by name",
+      "Wait to be called in",
+      "Greet the official first with طال عمرك",
+      "Sit when he says تفضل اقعد",
+      "State your purpose in one sentence",
+      "Ask تامر على شي طال عمرك؟",
+      "Thank the office manager on the way out",
+    ],
+    explanation: md`The gatekeeper frames the meeting at both ends.`,
+    concepts: ["rj07.meeting-protocol", "rj07.gatekeeper"],
+    difficulty: 2,
+  },
+  {
+    id: "rj07-x6",
+    type: "decision",
+    prompt: md`In a meeting chaired by the وكيل المساعد, your director commits to a date you know is impossible because a key study is not done. The issue will create contractual claims if not fixed. What is the best move?`,
+    options: [
+      { text: "Ask a short, respectful question in the meeting (كلامك صحيح طال عمرك، بس إذا تسمح لي سؤال...) and give your director the full data and options privately straight afterwards.", score: 1, feedback: "Serious point: raised without exposing him, then handled fully in private." },
+      { text: "Tell the وكيل المساعد directly that the date is impossible.", score: 0.2, feedback: "Right fact, wrong setting: you overrule your director in front of his senior." },
+      { text: "Say nothing; it is your director's decision.", score: 0.2, feedback: "Respect does not mean silence on a serious risk." },
+    ],
+    explanation: md`Move the point to private where you can; raise it as a question when it cannot wait; then الشور شورك.`,
+    concepts: ["rj07.disagree", "rj07.face"],
+    difficulty: 3,
+  },
+  {
+    id: "rj07-x7",
+    type: "decision",
+    prompt: md`A friend of your father's asks you to "follow up" his permit application at another ministry, which has been stuck for four months with no reason given. What do you do?`,
+    options: [
+      { text: "Ask the responsible office, politely and as any citizen could, what is holding the file, and tell him what papers or steps are missing.", score: 1, feedback: "A fair follow-up and information: good intercession." },
+      { text: "Call a senior you know there and ask him to approve it.", score: 0.2, feedback: "Asking for approval rather than status crosses into bending the process." },
+      { text: "Refuse; any involvement is واسطة.", score: 0.4, feedback: "Not all intercession is wrong. Helping someone reach his right is شفاعة حسنة." },
+    ],
+    explanation: md`The line: information, introduction and fair follow-up are fine; pressure for an outcome is not.`,
+    concepts: ["rj07.wasta"],
+    difficulty: 2,
+    diagnostic: true,
+  },
+  {
+    id: "rj07-x8",
+    type: "mcq",
+    prompt: md`A senior responds to your request with ما عليه، بشوف لك. How should you read it and respond?`,
+    options: [
+      "It is a firm yes; reply أبشر",
+      "It is a real maybe; thank him (مشكور طال عمرك، الله يعطيك العافية) and follow up once after a reasonable time",
+      "It is a refusal; stop asking and do not reply",
+      "It is an insult; ask him to commit to a date",
+    ],
+    answer: 1,
+    explanation: md`A genuine maybe. Thank him and follow up once, politely.`,
+    concepts: ["rj07.request"],
+    difficulty: 2,
+  },
+  {
+    id: "rj07-x9",
+    type: "short",
+    prompt: md`Your director (بو يوسف) asks you in his office, one to one, to tell the contractor that the ministry will accept a design change you believe breaches the grid code. Write what you say to him, in Kuwaiti Arabic, to raise the concern, and what you say if, after hearing you, he decides to get a formal opinion from the grid planning department first.`,
+    rubric: [
+      "Opens with respect (طال عمرك or يا بو يوسف, appropriate in a one-to-one) and asks permission before disagreeing.",
+      "Agrees with what can be agreed (the need to move fast, the contractor relationship) before raising the concern.",
+      "States the concern as risk and data (the specific grid code requirement, the consequence), not as his mistake.",
+      "Offers an option (a formal opinion, a conditional acceptance, a meeting with the contractor).",
+      "Returns the decision to him with الشور شورك and commits to his decision with أبشر and a concrete next step.",
+    ],
+    modelAnswer: md`Me: إذا تسمح لي يا بو يوسف، عندي ملاحظة قبل لا نبلغ المقاول. صحيح إننا نبي نمشي بسرعة وما نعطل المقاول، بس التعديل يقلل قدرة المحطة على تقديم القدرة غير الفعالة عند نقطة الربط، وأعتقد إنه ما يحقق متطلبات كود الشبكة. إذا قبلناه الحين ممكن نتحمل إحنا المسؤولية بعدين عند الاختبار.
+Me: اقتراحي نطلب رأي رسمي من إدارة تخطيط الشبكة قبل الرد، أو نرد على المقاول بقبول مشروط بموافقتهم. والشور شورك.
+He: خلنا ناخذ رأي التخطيط أول.
+Me: أبشر طال عمرك. بكتب لهم اليوم وأعطيك نسخة، وأبلغ المقاول إن الرد بعد استلام الرأي الفني.`,
+    explanation: md`Permission, agreement, risk and data, an option, the decision returned, then commitment with a concrete step. One to one with his own director, the kunya is natural.`,
+    concepts: ["rj07.disagree", "rj07.face"],
+    difficulty: 3,
+  },
+];
+
+export default exam;
