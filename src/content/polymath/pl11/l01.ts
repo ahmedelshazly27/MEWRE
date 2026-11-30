@@ -237,6 +237,7 @@ Could we put both options side by side for the next twelve months, cost, perform
             difficulty: 2,
           },
         },
+        { kind: "xref", to: "pl05-l03", note: "Goodhart, Campbell and the cobra effect in full: the idea used in the worked example." },
         { kind: "xref", to: "pl03-l02", note: "Sunk cost and framing: the idea behind the field exercise." },
         { kind: "xref", to: "pl01-l04", note: "The Feynman check: the same test of understanding, applied before you explain." },
         { kind: "sources", refs: ["pl11-r1", "pl11-r2", "pl11-r3", "pl11-r4", "pl11-r5"] },
