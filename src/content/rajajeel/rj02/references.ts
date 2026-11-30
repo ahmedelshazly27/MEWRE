@@ -1,0 +1,65 @@
+import type { Reference } from "../../schema";
+
+const references: Reference[] = [
+  {
+    id: "rj02-r1",
+    title: "The Qur'an, Surat al-Nisa 4:86 (return a greeting with a better one or the same)",
+    publisher: "Quran.com",
+    date: "n.d.",
+    url: "https://quran.com/4/86",
+    type: "guide",
+    note: "«وَإِذَا حُيِّيتُم بِتَحِيَّةٍ فَحَيُّوا بِأَحْسَنَ مِنْهَا أَوْ رُدُّوهَا». The basis of the equal-or-better rule in lesson 1.",
+  },
+  {
+    id: "rj02-r2",
+    title: "Hadith collections: Sahih al-Bukhari and Sahih Muslim (who greets first), Sunan Abi Dawud and Jami' al-Tirmidhi (ten, twenty, thirty; one greeting or reply for a group)",
+    publisher: "Sunnah.com",
+    date: "n.d.",
+    url: "https://sunnah.com/",
+    type: "guide",
+    note: "Narrations quoted in lessons 1 and 4. Root URL given; search the Arabic text on the site to find each narration and its grading. The group narration in Abi Dawud is graded differently by different scholars.",
+    unverified: true,
+  },
+  {
+    id: "rj02-r3",
+    title: "The structure and use of politeness formulas",
+    publisher: "Charles A. Ferguson, Language in Society 5(2), 137 to 151, Cambridge University Press",
+    date: "1976",
+    url: "https://www.cambridge.org/",
+    type: "academic",
+    note: "Classic study of Arabic situational formulas and their conventional responses, with Syrian Arabic as the main case. Publisher root URL.",
+    unverified: true,
+  },
+  {
+    id: "rj02-r4",
+    title: "Sequencing in conversational openings",
+    publisher: "Emanuel A. Schegloff, American Anthropologist 70(6), 1075 to 1095",
+    date: "1968",
+    url: "https://anthrosource.onlinelibrary.wiley.com/",
+    type: "academic",
+    note: "Paired turns in openings (summons and answer, greeting and return): a missing expected response is noticed and interpreted. Publisher root URL.",
+    unverified: true,
+  },
+  {
+    id: "rj02-r5",
+    title: "Gulf Arabic (Routledge Descriptive Grammars)",
+    publisher: "Clive Holes, Routledge",
+    date: "1990",
+    url: "https://www.routledge.com/",
+    type: "academic",
+    note: "Descriptive grammar of Gulf Arabic including Kuwaiti speech; covers the feminine ـج ending and everyday greeting formulas. Publisher root URL.",
+    unverified: true,
+  },
+  {
+    id: "rj02-r6",
+    title: "Riyad al-Salihin, Book of Greetings (كتاب السلام)",
+    publisher: "Yahya ibn Sharaf al-Nawawi; Sunnah.com edition",
+    date: "13th century",
+    url: "https://sunnah.com/riyadussalihin",
+    type: "guide",
+    note: "Al-Nawawi's collection with chapters on the excellence of greeting, its form, who greets first, and shaking hands. Used for the handshake and the obligation to reply.",
+    unverified: true,
+  },
+];
+
+export default references;
