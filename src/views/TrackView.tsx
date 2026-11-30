@@ -34,7 +34,7 @@ export function TrackView({ trackId }: { trackId: string }) {
       </PageHeader>
       {lessons > 0 && (
         <p className="-mt-3 mb-5 text-sm text-muted">
-          {mods.filter((m) => m.lessons.length).length} modules · {lessons} lessons · about {hours} hours
+          {mods.filter((m) => m.lessons.length).length} modules · {lessons} lessons · about {Math.round(hours)} hours
         </p>
       )}
       {track.id === "mewre" && (

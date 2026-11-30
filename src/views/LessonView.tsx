@@ -8,8 +8,11 @@ import { QuizRunner } from "@/components/quiz/QuizRunner";
 import { CompleteButton, LessonTimer, NotesPanel } from "@/components/lesson/LessonClient";
 import { TutorDrawer } from "@/components/lesson/TutorDrawer";
 import { Markdown } from "@/components/Markdown";
-import { Card, LAYER_HINT_GENERAL, LAYER_META, Pill } from "@/components/ui";
+import { Card, LAYER_HINT_GENERAL, LAYER_HINT_PERSONAL, LAYER_META, Pill } from "@/components/ui";
 import { UntranslatedNote } from "./UntranslatedNote";
+
+/** Tracks whose lessons are personal skills, not engineering or ventures. */
+const PERSONAL_TRACKS = new Set<string>(["speaking", "polymath", "rajajeel"]);
 
 export function lessonTitle(lessonId: string, lang: Lang) {
   return getLesson(lessonId, lang)?.lesson.title ?? t(lang, "Lesson");
@@ -100,7 +103,7 @@ export function LessonView({ moduleId, lessonId, lang }: { moduleId: string; les
         <section key={si} id={`s${si}`} className="mb-10 scroll-mt-20">
           <div className="mb-2 flex items-center gap-2">
             <Pill tone={LAYER_META[s.layer].tone}>{t(lang, LAYER_META[s.layer].label)}</Pill>
-            <span className="text-xs text-muted">{trackOfModule(module.id) === "mewre" ? t(lang, LAYER_META[s.layer].hint) : LAYER_HINT_GENERAL[s.layer]}</span>
+            <span className="text-xs text-muted">{trackOfModule(module.id) === "mewre" ? t(lang, LAYER_META[s.layer].hint) : PERSONAL_TRACKS.has(trackOfModule(module.id)) ? LAYER_HINT_PERSONAL[s.layer] : LAYER_HINT_GENERAL[s.layer]}</span>
           </div>
           <h2 className="mb-3 text-2xl font-semibold tracking-tight">{s.title}</h2>
           {s.blocks.map((b, bi) => (

@@ -108,6 +108,13 @@ export const LAYER_HINT_GENERAL = {
   field: "How it is done in practice, and your exercise",
 } as const;
 
+/** Section hints for the personal tracks (Speaking, Polymath, علوم الرجاجيل). */
+export const LAYER_HINT_PERSONAL = {
+  theory: "The idea and why it works",
+  applied: "Examples taken apart, then drills",
+  field: "Using it in real life, and your exercise",
+} as const;
+
 export const LAYER_META = {
   theory: { label: "Theory", tone: "info" as const, hint: "The science and the why" },
   applied: { label: "Applied", tone: "sun" as const, hint: "Worked examples with Kuwait numbers" },

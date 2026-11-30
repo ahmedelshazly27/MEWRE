@@ -80,7 +80,7 @@ export function Dashboard() {
           <p className="mt-1 text-muted">
             {lang === "ar"
               ? tr("Shagaya, Al Dibdibah and the utility-scale pipeline — learn it like you will run it.")
-              : "Founder Core, your ventures and the MEWRE PM track: one review queue and one concept graph across all of them."}
+              : "The MEWRE PM track, Founder Core, your ventures, and speaking, polymath and علوم الرجاجيل: one review queue and one concept graph across all of them."}
           </p>
         </div>
         {nextUp && (
