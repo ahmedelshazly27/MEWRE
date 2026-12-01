@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "Fat tails, black swans, Lindy and ergodicity",
   summary:
     "Four ideas for the risks that averages hide: fat tails (Mandelbrot, and Taleb's Mediocristan and Extremistan), black swans, the Lindy effect and ergodicity. You learn why one event can dominate a whole history, why the past can look safe right up to the day it is not, why old ideas tend to outlive new ones, and why the average of many people is not what happens to you over time.",
-  minutes: 45,
+  minutes: 50,
+  takeaway: "Where outcomes multiply or cascade, one extreme can outweigh everything else; plan for your own path, not the average, and never take a bet that includes ruin.",
+  apply: "This week, list three risks in one of your projects or in your family's finances, mark each as thin-tailed or fat-tailed, and for the fat-tailed one write one step that caps the exposure (a spare, a second supplier, a cash reserve).",
   objectives: [
     "You can state each of the four ideas with its origin, evidence strength and limits.",
     "You can tell a thin-tailed quantity from a fat-tailed one and say why it changes how you plan.",
@@ -30,6 +32,34 @@ const lesson: Lesson = {
           md: md`Grids, projects, markets and careers are shaped less by average days than by a few extreme ones: a once-in-decades sandstorm, a supplier collapse, a currency shock, a single deal that makes a company. If you plan with averages and bell curves you will be calm for years and then badly surprised. These four ideas tell you when the average is safe to use and when you must plan for the tail and, above all, **avoid ruin**.`,
         },
         {
+          kind: "timeline",
+          title: "Rare birds, crashes and one path through time",
+          events: [
+            { year: 100, label: "Juvenal's 'rare bird' (around 100 CE)" },
+            { year: 1697, label: "Dutch sailors see black swans in Australia" },
+            { year: 1877, label: "Boltzmann's statistical physics" },
+            { year: 1912, label: "Russell's chicken" },
+            { year: 1963, label: "Mandelbrot finds fat tails in cotton prices" },
+            { year: 1964, label: "Goldman's 'Lindy's Law'" },
+            { year: 1987, label: "Black Monday crash" },
+            { year: 2007, label: "Taleb's The Black Swan" },
+            { year: 2019, label: "Peters on ergodicity in economics" },
+          ],
+          caption: "Old images, modern mathematics: most of these ideas became popular only after the 2008 financial crisis.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Benoit Mandelbrot?",
+          md: md`**Benoit Mandelbrot** (1924 to 2010) was born in Warsaw, Poland, to a Jewish family that moved to France in 1936; he survived the German occupation of France during the Second World War partly in hiding. He spent most of his career at **IBM's research centre** near New York, where early computers let him study messy real data. He is best known for **fractals**, shapes that look rough at every scale, like a coastline. In the early 1960s economists were building modern finance on the bell curve; Mandelbrot's 1963 study of cotton prices showed that real markets jump far more than a bell curve allows. His warning was largely ignored for decades. **Why it matters here:** he was the first to show, with data, that some quantities have fat tails.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Nassim Nicholas Taleb?",
+          md: md`**Nassim Nicholas Taleb** (born 1960) grew up in Amioun, Lebanon, in a Greek Orthodox family. The Lebanese civil war (1975 to 1990), which broke a prosperous, apparently stable country, shaped his view that calm can end suddenly. He worked for many years as an options trader on Wall Street and later became a writer and professor at New York University. *The Black Swan* appeared in 2007, months before the **2008 global financial crisis**, when the collapse of American housing loans spread through banks worldwide; the timing made him famous. His style is combative and critics find some claims overstated, but his ideas are now standard in risk management. **Why it matters here:** most of this lesson's vocabulary (Mediocristan, Extremistan, black swan, Lindy) comes through him.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Fat tails
 
@@ -38,7 +68,7 @@ const lesson: Lesson = {
 - **Why it holds:** Thin tails arise when many small, independent effects add up (the central limit theorem gives a bell curve). Fat tails arise when effects multiply, feed on themselves or cascade: rich-get-richer, contagion, failures that trigger other failures.
 - **Evidence strength:** **Solid.** Financial returns, insured losses, city sizes and firm sizes are well documented as fat-tailed; the exact tail shape is debated.
 - **Limits:** Not everything is fat-tailed: the bell curve is fine for heights or measurement error. And "fat tails" is not an excuse to stop estimating; it is a reason to look at the worst cases explicitly.
-- **Example:** On 19 October 1987 the Dow Jones index fell 22.6 % in one day. With a typical daily volatility of about 1 %, a normal model says that is more than 20 standard deviations, an event that should essentially never happen.
+- **Example:** On 19 October 1987 (see the box below) the Dow Jones index fell 22.6 % in one day. With a typical daily volatility of about 1 %, a normal model says that is more than 20 standard deviations, an event that should essentially never happen.
 - **Say it well:** "This is the kind of number where one bad day can matter more than all the normal ones."`,
         },
         {
@@ -51,6 +81,23 @@ const lesson: Lesson = {
 | 6 standard deviations | about 1 in 500 million | about 1 in 530 |
 
 *Two-sided probabilities, computed. Near the centre the two curves look alike; in the tail the fat-tailed one is hundreds to millions of times more likely to produce an extreme.*`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was Black Monday, and what is the Dow?",
+          md: md`The **Dow Jones Industrial Average** ("the Dow") is an index of the share prices of 30 large American companies, published since 1896 and still the most quoted measure of the US stock market. On **Monday 19 October 1987** it fell 22.6 % in a single day, still its largest one-day percentage fall; markets around the world fell with it. Economists still debate the causes: high prices after a long boom, computer-driven selling by funds using "portfolio insurance", and panic feeding on itself. The index recovered its earlier peak within about two years. **Why it matters here:** a bell-curve model said a day like this should essentially never happen; it happened on an ordinary Monday.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why do quantities built from many small added effects have thin tails, while quantities that multiply or cascade have fat ones?",
+          answer: "When many small, independent effects are added, the highs and lows cancel, so the total clusters around the middle and a bell curve appears. No single effect can move the total much. When effects multiply or feed on each other (wealth earning returns, one failure triggering others, panic spreading), a single run of good or bad luck compounds into a huge value. That makes extreme values far more common, and one case can dominate the total.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Juvenal, de Vlamingh and Russell's chicken",
+          md: md`**Juvenal** was a Roman poet who wrote biting *Satires* around 100 CE, when the Roman Empire was at its height; his "rare bird, very like a black swan" meant something that does not exist. **Willem de Vlamingh** was a Dutch sea captain working for the **Dutch East India Company**, the giant trading company that ran Dutch trade with Asia. In 1697, searching the west coast of Australia for a lost ship, his crew saw black swans on a river later named the Swan River, where the city of Perth stands today. **Bertrand Russell** (1872 to 1970) was a British philosopher and mathematician, later a Nobel laureate in literature (1950). In *The Problems of Philosophy* (1912) he described a chicken fed every day by the farmer who one day wrings its neck instead. **Why it matters here:** both images express the old problem of **induction**: no number of past observations proves the future will match them.`,
         },
         {
           kind: "md",
@@ -78,6 +125,12 @@ const lesson: Lesson = {
           caption: "Adapted from Taleb's 2008 essay 'The Fourth Quadrant'. The practical rule: move exposures out of the top-right cell, rather than trying to forecast it better.",
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "What was Lindy's, and who was Albert Goldman?",
+          md: md`**Lindy's** was a delicatessen restaurant on Broadway in New York, famous from the 1920s to the 1960s as a meeting place for actors, comedians and show-business people. In 1964 television was the new mass medium in America, and comedians who appeared often used up their material quickly, so their careers were a favourite topic at the tables. **Albert Goldman** (1927 to 1994) was an American writer and cultural critic, later known for biographies of Elvis Presley and John Lennon, who wrote up their folklore as "Lindy's Law". **Why it matters here:** a joke about comedians' careers became a serious claim about how long ideas and technologies survive.`,
+        },
+        {
           kind: "md",
           md: md`### 3. The Lindy effect
 
@@ -91,9 +144,17 @@ const lesson: Lesson = {
           md: md`- **Evidence strength:** **Mixed.** It is a sound consequence of power-law lifetimes and fits some data (for example, the survival of books in print), but rigorous tests are few and it is often stretched as a slogan.
 - **Limits:** It does not apply to perishable things that age (people, machines, batteries); and it is a statement about averages, not a guarantee for any one item. A new technology can still displace an old one.
 - **Example:** Arithmetic, contracts and double-entry bookkeeping have lasted centuries; this year's fashionable management framework has lasted two years. Expect the first to outlive the second.
-- **Say it well:** "It has been around for decades, which is a decent sign it will be around for decades more."
-
-### 4. Ergodicity
+- **Say it well:** "It has been around for decades, which is a decent sign it will be around for decades more."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Boltzmann, Gell-Mann and Ole Peters?",
+          md: md`**Ludwig Boltzmann** (1844 to 1906) was an Austrian physicist in Vienna. In the late nineteenth century scientists still argued about whether atoms existed; Boltzmann explained heat and gases as the statistics of enormous numbers of moving molecules. His "ergodic" idea was that one molecule followed over a long time behaves like a crowd of molecules seen at one moment. **Murray Gell-Mann** (1929 to 2019) was an American physicist who won the 1969 Nobel prize for classifying subatomic particles (he named the **quark**) and co-founded the **Santa Fe Institute**, a centre for the study of complex systems. **Ole Peters** is a physicist at the London Mathematical Laboratory who works with that institute. **Why it matters here:** a nineteenth-century physics question, "is the crowd average the same as one path over time?", turns out to be the key question for anyone who invests or takes risks.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. Ergodicity
 
 - **Memorise:** The average over many people is not the same as the average over time for one person. When they differ, plan for your own path, not the crowd's average.
 - **Origin:** The word comes from Ludwig Boltzmann's statistical mechanics (1870s and 1880s). Physicist Ole Peters, with Murray Gell-Mann (2016), and in "The ergodicity problem in economics" (*Nature Physics*, 2019), argued that much of economics wrongly uses ensemble averages for decisions individuals face over time.
@@ -125,6 +186,11 @@ const lesson: Lesson = {
             { round: "20", ensemble: 265.3, typical: 34.9 },
           ],
           caption: "The expected factor per toss is 1.05 (+5 %), so the average grows. The time-average factor is the square root of 1.5 × 0.6, about 0.949 (-5.1 %), so the typical player shrinks. A few lucky players hold almost all the wealth.",
+        },
+        {
+          kind: "explain",
+          prompt: "In Peters' coin game, how can the average wealth across all players keep growing while the typical player keeps getting poorer?",
+          answer: "A win multiplies wealth by 1.5 and a loss by 0.6, so one win and one loss, the typical pair, leaves you with 0.9 of what you had: the typical path shrinks. The crowd average is pulled up by a tiny number of players who had long lucky runs and became enormously rich. Those few dominate the average, while almost everyone else loses. You live one path, so the time average, not the crowd average, is what happens to you.",
         },
         {
           kind: "md",
@@ -210,7 +276,7 @@ const lesson: Lesson = {
           kind: "callout",
           tone: "unverified",
           title: "Cost overruns on big projects",
-          md: md`Bent Flyvbjerg and Dan Gardner's *How Big Things Get Done* (2023) reports that cost overruns on many types of large projects follow fat-tailed distributions, with a minority of projects producing extreme overruns. The finding is widely cited, but check the specific project types and figures in the book before quoting numbers in a ministry document.`,
+          md: md`*How Big Things Get Done* (2023), by Bent Flyvbjerg (a Danish professor at the University of Oxford known for research on megaprojects) and the writer Dan Gardner, reports that cost overruns on many types of large projects follow fat-tailed distributions, with a minority of projects producing extreme overruns. The finding is widely cited, but check the specific project types and figures in the book before quoting numbers in a ministry document.`,
         },
         {
           kind: "callout",
@@ -352,15 +418,19 @@ const lesson: Lesson = {
   ],
   flashcards: [
     { id: "pl02-l04-f1", front: "Fat tails: who first showed them in prices?", back: "Benoit Mandelbrot, 1963, on cotton prices (Journal of Business).", concepts: ["pl02.fat-tails"] },
-    { id: "pl02-l04-f2", front: "Mediocristan vs Extremistan", back: "Taleb: thin tails (height, where no single case moves the total) vs fat tails (wealth, where one case can dominate).", concepts: ["pl02.fat-tails"] },
-    { id: "pl02-l04-f3", front: "Black Monday", back: "19 October 1987: the Dow fell 22.6 % in a day, over 20 standard deviations on a normal model.", concepts: ["pl02.fat-tails"] },
+    { id: "pl02-l04-f2", front: "Taleb's Mediocristan vs Extremistan", back: "Thin tails, where no single case moves the total (height), vs fat tails, where one case can dominate (wealth).", concepts: ["pl02.fat-tails"] },
+    { id: "pl02-l04-f3", front: "Black Monday (fat tails example)", back: "19 October 1987: the Dow fell 22.6 % in a day, over 20 standard deviations on a normal model.", concepts: ["pl02.fat-tails"] },
     { id: "pl02-l04-f4", front: "Black swan: three features", back: "Outlier, extreme impact, explained as predictable only in hindsight (Taleb, 2007).", concepts: ["pl02.black-swan"] },
     { id: "pl02-l04-f5", front: "Where the black swan image comes from", back: "Juvenal's 'rare bird'; Europeans assumed all swans were white until de Vlamingh's expedition saw black swans in Western Australia in 1697.", concepts: ["pl02.black-swan"] },
     { id: "pl02-l04-f6", front: "Taleb's turkey", back: "Fed for a thousand days, most confident the day before it is slaughtered: a clean record is weak evidence in fat-tailed worlds.", concepts: ["pl02.black-swan"] },
-    { id: "pl02-l04-f7", front: "Lindy effect: origin", back: "Albert Goldman, 'Lindy's Law', The New Republic, 1964 (comedians at Lindy's deli); extended by Mandelbrot and by Taleb in Antifragile (2012).", concepts: ["pl02.lindy"] },
+    { id: "pl02-l04-f7", front: "Lindy effect: origin", back: "Albert Goldman, 'Lindy's Law', 1964, on comedians who met at Lindy's deli in New York.", concepts: ["pl02.lindy"] },
     { id: "pl02-l04-f8", front: "Lindy formula", back: md`Power-law lifetimes: expected remaining life $= t/(\alpha - 1)$, equal to age when $\alpha = 2$.`, concepts: ["pl02.lindy"] },
     { id: "pl02-l04-f9", front: "Peters' coin (+50 % / -40 %)", back: "Expected factor 1.05 per toss, time-average factor about 0.949: the average grows, the typical player shrinks.", concepts: ["pl02.ergodicity"] },
     { id: "pl02-l04-f10", front: "Say it well: ergodicity", back: "\"On average it works, but I only get one path.\"", concepts: ["pl02.ergodicity"] },
+    { id: "pl02-l04-f11", front: "Why do some quantities have fat tails?", back: "Their effects multiply, reinforce themselves or cascade, so one extreme case can outweigh all the others.", concepts: ["pl02.fat-tails"] },
+    { id: "pl02-l04-f12", front: "When does the Lindy effect fail?", back: "For perishable things that wear out with age, such as people, machines, inverters and batteries.", concepts: ["pl02.lindy"] },
+    { id: "pl02-l04-f13", front: "On a ministry supply contract, what is the fat-tail move for a cheap single-source critical component?", back: "Cap the exposure (a second source, strategic spares or delivery security) rather than trust the forecast.", concepts: ["pl02.fat-tails"] },
+    { id: "pl02-l04-f14", front: "Who is Nassim Nicholas Taleb?", back: "A Lebanese-born former options trader and writer whose The Black Swan (2007) appeared just before the 2008 financial crisis.", concepts: ["pl02.black-swan"] },
   ],
 };
 

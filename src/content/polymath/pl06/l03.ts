@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "Commitment, focal points and signals",
   summary:
     "Thomas Schelling's strategy of conflict: the game of chicken and why the side that can credibly bind itself often wins; brinkmanship and its dangers; focal points that let people coordinate without talking; and signalling, where only a costly signal is believed.",
-  minutes: 45,
+  minutes: 50,
+  takeaway: "In a standoff, a visible, hard-to-reverse commitment changes the other side's best move; people coordinate on what stands out; and only signals that would cost a faker are believed.",
+  apply: "This week, take one deadline you need others to meet and make it a credible commitment: put the date in writing to everyone involved, tie it to a fixed meeting or rule, and offer them an honourable way to deliver. Note whether it was met.",
   objectives: [
     "You can analyse a game of chicken and compute how often each side dares in the mixed equilibrium.",
     "You can explain why a credible commitment can strengthen your position, and what makes a commitment credible.",
@@ -29,6 +31,27 @@ const lesson: Lesson = {
           tone: "why",
           title: "Why this matters for you",
           md: md`Deadlines with contractors, standoffs between departments, a co-investor who will not move first, a family decision where everyone waits for someone else: these are games of chicken and coordination. Schelling's ideas show you how to make your word believable, how to help a room agree quickly, and how to read whether someone's signal of quality (a CV, a pitch, a bid) can be trusted.`,
+        },
+        {
+          kind: "timeline",
+          title: "Strategy in the nuclear age",
+          events: [
+            { year: 1945, label: "Atomic bombs on Japan", detail: "The United States uses atomic bombs on Hiroshima and Nagasaki; the Second World War ends." },
+            { year: 1949, label: "The Soviet bomb", detail: "The Soviet Union tests its first atomic bomb; both superpowers can now threaten each other." },
+            { year: 1959, label: "Russell's chicken", detail: "Bertrand Russell compares nuclear brinkmanship to the teenage game of chicken." },
+            { year: 1960, label: "The Strategy of Conflict", detail: "Thomas Schelling's book on commitment, threats and focal points." },
+            { year: 1962, label: "The Cuban missile crisis", detail: "Thirteen days in October when the world came closest to nuclear war." },
+            { year: 1973, label: "Signals and hawk-dove", detail: "Spence publishes his signalling model; John Maynard Smith, a British biologist, and George Price, an American scientist working in London, use the hawk-dove game to explain why most animal contests are displays rather than fights to the death." },
+            { year: 1991, label: "The Soviet Union dissolves", detail: "The Cold War ends without a nuclear war between the superpowers." },
+            { year: 2005, label: "Nobel for Schelling and Aumann", detail: "Recognised for showing how game theory explains conflict and cooperation." },
+          ],
+          caption: "The ideas in this lesson were sharpened by people trying to think clearly about a war that must never be fought.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Bertrand Russell, and what was brinkmanship?",
+          md: md`**Bertrand Russell** (1872 to 1970) was a British philosopher and mathematician, one of the founders of modern logic, who won the Nobel Prize in Literature in 1950. In his later decades he campaigned against nuclear weapons. By the late 1950s both the United States and the Soviet Union had hydrogen bombs and were building long-range missiles (the Cold War, lesson 1), and each tried to make the other back down in crises by showing it was willing to risk war. Critics called this **brinkmanship**, a word attached in the mid-1950s to the American Secretary of State John Foster Dulles, who said in a 1956 interview that the necessary art was to go to the edge of war without going over. In 1959 Russell compared the policy to the teenage game of chicken, to show how reckless it was. The name stuck in game theory.`,
         },
         {
           kind: "md",
@@ -58,6 +81,18 @@ const lesson: Lesson = {
           caption: "Gain from daring when they swerve: 1. Extra loss from daring when they dare: 9 (from -1 to -10). So q* = 1/(1 + 9) = 0.1.",
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "What was the Cuban missile crisis?",
+          md: md`In **October 1962**, American spy planes photographed Soviet nuclear missile sites being built in **Cuba**, an island about 150 km from Florida whose revolutionary leader, **Fidel Castro**, had allied with the Soviet Union. The Soviet leader **Nikita Khrushchev** had sent the missiles partly to protect Cuba from an American invasion and partly to answer American missiles in Turkey and Italy. President **John F. Kennedy** rejected an immediate air strike and on 22 October announced a naval **quarantine** (a blockade): a visible commitment that still left Khrushchev time to choose. For about thirteen days the world was closer to nuclear war than ever before. On 28 October Khrushchev agreed to remove the missiles; the United States publicly promised not to invade Cuba and privately agreed to withdraw its missiles from Turkey. Each side could step back without public humiliation: commitment plus an outlet.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Thomas Schelling?",
+          md: md`**Thomas Schelling** (1921 to 2016) was an American economist. After the Second World War he worked on the **Marshall Plan**, the American programme that helped rebuild Western Europe's economies, and then for the White House, before teaching at Yale and later Harvard; he also spent time at RAND. Through the Cold War he asked a new question: how do you bargain with an enemy when both sides have nuclear weapons and neither can afford to use them? His answer was that most conflict is also a bargaining problem, and that threats, promises and deadlines work by changing what the other side expects. His ideas shaped American thinking on deterrence and arms control. He shared the 2005 economics Nobel with **Robert Aumann**, an Israeli-American mathematician known for his work on repeated games.`,
+        },
+        {
           kind: "md",
           md: md`### 2. Credible commitment and brinkmanship
 
@@ -71,6 +106,17 @@ const lesson: Lesson = {
 - **Say it well:** "We've put the deadline in the published conditions, so it isn't something we can move, and that's actually what makes everyone take it seriously."`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Hernán Cortés and Tariq ibn Ziyad?",
+          md: md`**Hernán Cortés** (1485 to 1547) was a Spanish adventurer. Spain had begun building an empire in the Americas after Columbus's voyage of 1492. In 1519 Cortés landed on the coast of Mexico with a few hundred soldiers, disabled his ships so his men could not sail back to Cuba, and marched inland; with many local allies who resented Aztec rule, he brought down the **Aztec Empire** and its capital Tenochtitlan (today Mexico City) by 1521. **Tariq ibn Ziyad** was a Berber commander serving the **Umayyad caliphate**, then ruled from Damascus. In 711 he crossed from North Africa into Spain, gave his name to Gibraltar (Jabal Tariq, "Tariq's mountain") and defeated the Visigothic king Roderic, opening nearly eight centuries of Muslim rule in **al-Andalus**. The ship-burning story told about him appears only in sources written centuries later.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why can visibly giving up your option to back down make you stronger in a game of chicken, and when does it backfire?",
+          answer: "In chicken each side prefers to swerve if the other is sure to go straight. If the other side sees that you truly cannot swerve, its best response becomes swerving, so your lost flexibility wins the standoff. This works only if the commitment is visible, hard to reverse and believed. If both sides commit, neither can step back and the crash happens, which is why the Cuban missile crisis ended with a deal that let each side back down.",
+        },
+        {
           kind: "md",
           md: md`### 3. Focal points (Schelling points)
 
@@ -82,6 +128,17 @@ const lesson: Lesson = {
 - **Limits:** salience is cultural. What stands out in Kuwait (after Isha prayer, the weekend, a family's usual diwaniya night) may not stand out for a Dutch partner. A focal point can also be a poor solution that persists because it is obvious.
 - **Example:** splitting a cost 50:50; "the same terms as last year"; round-number prices; meeting at the usual place.
 - **Say it well:** "Let's not invent something new: last year's terms are a fair starting point that everyone already knows."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why could most of Schelling's respondents meet a stranger in New York without talking, and why might a Kuwaiti and a Dutch partner fail at the same trick?",
+          answer: "With many possible meeting places, logic alone cannot pick one, so each person chooses what they expect the other to expect: the most famous central place (Grand Central, New York's main railway station) at the most obvious time. That salience comes from shared culture and experience. Partners from different cultures may find different options obvious (the weekend, prayer times, a usual meeting night), so their focal points may not match, and someone has to state the default.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who's who in signalling",
+          md: md`Signalling theory came from economists asking why markets fail when one side knows more than the other. **Michael Spence** (born 1943), an American economist, developed it in his Harvard doctoral work in the early 1970s by asking why employers pay for degrees. **George Akerlof** had shown in 1970 how hidden quality can wreck a market (the used-car "lemons" problem), and **Joseph Stiglitz** studied insurance and credit markets with the same problem; the three shared the 2001 economics Nobel. Much earlier, **Thorstein Veblen** (1857 to 1929), an American economist from a Norwegian immigrant family, wrote in 1899 during America's **Gilded Age**, when new industrial fortunes were displayed in mansions and lavish parties, and coined **conspicuous consumption**. In biology, the Israeli zoologist **Amotz Zahavi** proposed the handicap principle in 1975 from watching birds, and the Oxford biologist **Alan Grafen** showed in 1990 that it works mathematically.`,
         },
         {
           kind: "md",
@@ -107,6 +164,11 @@ const lesson: Lesson = {
 | A founder's own money in the round | Costly | Painful if the founder doubts the venture |
 | A long warranty on modules | Costly for a weak maker | Claims would bankrupt it |
 | An expensive office | Ambiguous | Signals cash, not competence |`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why is a contractor's performance bond believed when a glossy brochure is not?",
+          answer: "A brochure costs the same to produce whether the contractor is good or bad, so it cannot separate the two: it is cheap talk. A bond is likely to be called if the contractor fails, so it is expensive for a weak contractor and cheap for a reliable one. Only the reliable type finds it worth offering, so offering it reveals quality. The test is always: would this cost a faker more than it gains?",
         },
       ],
     },
@@ -299,17 +361,20 @@ Ask what the claim would cost the sender if it were false. A candidate's portfol
     },
   ],
   flashcards: [
-    { id: "pl06-l03-f1", front: "Chicken", back: "Each wants the other to yield; if neither does, both get the worst. Two pure equilibria and a risky mixed one. Russell, 1959; hawk-dove: Maynard Smith and Price, 1973.", concepts: ["pl06.chicken"] },
+    { id: "pl06-l03-f1", front: "Chicken (game)", back: "Each side wants the other to yield; if neither does, both get the worst outcome (the crash).", concepts: ["pl06.chicken"] },
     { id: "pl06-l03-f2", front: "Mixed equilibrium in chicken", back: md`$q^{*} = G/(G + L)$: gain from daring over gain plus extra loss from crashing. 1/(1 + 9) = 0.1.`, concepts: ["pl06.chicken"] },
-    { id: "pl06-l03-f3", front: "Schelling's key works", back: "*The Strategy of Conflict* (1960), *Arms and Influence* (1966). Nobel 2005 with Robert Aumann.", concepts: ["pl06.credible-commitment"] },
+    { id: "pl06-l03-f3", front: "Thomas Schelling's founding book on strategy (1960)", back: "*The Strategy of Conflict*. He shared the 2005 economics Nobel with Robert Aumann.", concepts: ["pl06.credible-commitment"] },
     { id: "pl06-l03-f4", front: "Credible commitment", back: "Visibly bind yourself so the other side's best response changes. Must be visible, hard to reverse and believed.", concepts: ["pl06.credible-commitment"] },
     { id: "pl06-l03-f5", front: "Brinkmanship", back: "Deliberately creating a shared risk that neither side fully controls, so the other prefers to settle.", concepts: ["pl06.credible-commitment"] },
-    { id: "pl06-l03-f6", front: "Focal point", back: "What people pick without talking because it stands out: default, precedent, round number, equal split. Schelling's New York answer: Grand Central at noon.", concepts: ["pl06.focal-point"] },
+    { id: "pl06-l03-f6", front: "Focal point (Schelling point)", back: "What people pick without talking because it stands out: the default, the precedent, the equal split. Schelling's New York answer: Grand Central at noon.", concepts: ["pl06.focal-point"] },
     { id: "pl06-l03-f7", front: "Signalling (Spence, 1973)", back: "Hidden quality revealed by an action that is cheaper for high types than low types. Nobel 2001 with Akerlof and Stiglitz.", concepts: ["pl06.signalling"] },
     { id: "pl06-l03-f8", front: "Separating condition", back: md`$c_H < W < c_L$: worth it for the good type, not worth faking for the weak type.`, concepts: ["pl06.costly-signal"] },
     { id: "pl06-l03-f9", front: "Cheap talk vs costly signal", back: "Cheap talk costs the same to say whether true or false, so it carries little information. A costly signal hurts a faker.", concepts: ["pl06.costly-signal"] },
     { id: "pl06-l03-f10", front: "Handicap principle", back: "Zahavi (1975), formalised by Grafen (1990): honest signals in nature are kept honest by cost. The peacock's tail.", concepts: ["pl06.costly-signal"] },
     { id: "pl06-l03-f11", front: "Say it well: costly signal", back: "\"Anyone can say they're the best. What would they be willing to put at risk to prove it?\"", concepts: ["pl06.costly-signal"] },
+    { id: "pl06-l03-f12", front: "Cuban missile crisis (October 1962): how did it end without war?", back: "Khrushchev removed the missiles in return for a public US pledge not to invade Cuba and a private promise to withdraw US missiles from Turkey, so both could step back without humiliation.", concepts: ["pl06.chicken", "pl06.credible-commitment"] },
+    { id: "pl06-l03-f13", front: "When does a credible commitment backfire?", back: "When both sides commit to incompatible positions: nobody can step back, and the crash happens.", concepts: ["pl06.credible-commitment"] },
+    { id: "pl06-l03-f14", front: "At the ministry, what is a credible commitment device for a contractor who keeps missing dates?", back: "Liquidated damages applied as written and announced in advance; the contract and audit chain make quiet waivers hard.", concepts: ["pl06.credible-commitment"] },
   ],
 };
 

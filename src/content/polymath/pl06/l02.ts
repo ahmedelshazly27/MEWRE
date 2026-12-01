@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "Cooperation over time: repeated games, tit-for-tat and the stag hunt",
   summary:
     "Why cooperation survives when people expect to meet again: the shadow of the future and the threshold it must pass, Axelrod's tournaments and what tit-for-tat really teaches (nice, retaliatory, forgiving, clear), the problem of noise, and the stag hunt, where the obstacle is not temptation but trust.",
-  minutes: 45,
+  minutes: 50,
+  takeaway: "People cooperate when they expect to meet again: lengthen the shadow of the future, start in good faith, respond in kind, and forgive quickly because mistakes happen.",
+  apply: "This week, choose one working relationship (a contractor, a colleague in another department) and make the future visible: agree a regular check-in or a review tied to the next renewal. The next time something goes wrong, ask before you assume bad intent. Note what happened.",
   objectives: [
     "You can explain why repetition can turn a prisoner's dilemma into cooperation, and compute the continuation probability it needs.",
     "You can state what Axelrod's tournaments found, and what they did not prove.",
@@ -29,6 +31,26 @@ const lesson: Lesson = {
           md: md`You will work with the same contractors, departments and families for decades. Kuwait is a small country where reputations travel fast, which makes almost every relationship a repeated game. Knowing why repetition sustains cooperation, and how a single misunderstanding can unravel it, helps you build relationships at the ministry and in business that survive pressure.`,
         },
         {
+          kind: "timeline",
+          title: "Ideas about cooperation, from Rousseau to computer tournaments",
+          events: [
+            { year: 1755, label: "Rousseau's stag hunt", detail: "In his *Discourse on Inequality*, Rousseau describes hunters who must all hold their posts to catch a deer." },
+            { year: 1914, label: "Trench truces in the First World War", detail: "On quiet stretches of the Western Front, facing units develop a tacit live-and-let-live restraint." },
+            { year: 1950, label: "The prisoner's dilemma at RAND", detail: "The game that shows why cooperation is hard is born (lesson 1)." },
+            { year: 1980, label: "Axelrod's two tournaments", detail: "Computer strategies play a repeated prisoner's dilemma; tit-for-tat wins both." },
+            { year: 1984, label: "The Evolution of Cooperation", detail: "Axelrod's book takes the results to a wide audience." },
+            { year: 1992, label: "Generosity beats noise", detail: "Nowak and Sigmund (1992, 1993) show that forgiving strategies do better when mistakes happen." },
+            { year: 2004, label: "Skyrms's The Stag Hunt", detail: "The philosopher Brian Skyrms makes the stag hunt a central model of social cooperation." },
+          ],
+          caption: "Two centuries separate Rousseau's story from Axelrod's tournaments, but both ask the same question: when do people trust each other enough to cooperate?",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Robert Axelrod and Anatol Rapoport?",
+          md: md`**Robert Axelrod** (born 1943) is an American political scientist at the University of Michigan. He ran his tournaments in 1980, a tense moment in the Cold War (lesson 1): the Soviet Union had just invaded Afghanistan, in December 1979, and the nuclear arms race seemed endless. His question was urgent: can cooperation emerge between rivals when there is no central authority to enforce it? Computers were new in universities, so he asked experts to send strategies as programs and let them play each other. The winning entry came from **Anatol Rapoport** (1911 to 2007), a mathematician and psychologist born in the Russian Empire who moved to the United States as a boy and later to the University of Toronto. Rapoport had studied the prisoner's dilemma for years and was a lifelong critic of the arms race. Axelrod's 1981 coauthor, **W. D. Hamilton**, was a leading British evolutionary biologist, which is why the work spread into biology.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Repeated games and the shadow of the future
 
@@ -42,6 +64,12 @@ const lesson: Lesson = {
 - **Say it well:** "They'll play fair as long as they expect to work with us again, so let's make sure the next project depends on how this one goes."`,
         },
         { kind: "equation", formula: "pl06-coop-threshold" },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the First World War, and what were the trench truces?",
+          md: md`The **First World War** (1914 to 1918) set Britain, France, Russia and their allies against Germany, Austria-Hungary and the **Ottoman Empire**, which then ruled much of the Arab world. On the **Western Front**, in Belgium and northern France, the armies dug lines of trenches facing each other across a strip of "no man's land", often a few hundred metres wide, and stayed in roughly the same places for years. Around nine to ten million soldiers died in the war. In quiet sectors the same units faced each other week after week: a repeated game. The historian **Tony Ashworth** documented (1980) how many settled into an unspoken **live and let live** system, for example not shelling at mealtimes and answering any attack in kind, while commanders tried to break it with raids and rotations. Axelrod used Ashworth's work as his main real-world case.`,
+        },
         {
           kind: "md",
           md: md`With the standard payoffs $T = 5$, $R = 3$, $P = 1$: $\delta \geq (5 - 3)/(5 - 1) = 0.5$. The relationship needs at least an even chance of another round. The expected number of rounds is $1/(1 - \delta)$, so $\delta = 0.5$ means about two rounds in expectation.
@@ -85,6 +113,17 @@ const lesson: Lesson = {
           caption: "The defector beats tit-for-tat head to head (14 against 9 after 10 rounds), but a pair of tit-for-tat players earns 30 each. Tit-for-tat wins tournaments by finding partners, not by beating them.",
         },
         {
+          kind: "explain",
+          prompt: "Tit-for-tat never beats its opponent in a single match. How, then, did it win Axelrod's tournaments?",
+          answer: "Scores were totals across all matches, not wins. Against other nice strategies tit-for-tat earned long runs of mutual cooperation, and against exploiters it lost only the first round before retaliating, so it was never badly hurt. Aggressive strategies beat it by a few points head to head but dragged each other down to mutual defection. Doing well with many partners beats winning individual fights.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Jean-Jacques Rousseau?",
+          md: md`**Jean-Jacques Rousseau** (1712 to 1778) was a philosopher born in Geneva who lived mostly in France during the **Enlightenment**, the eighteenth-century European movement that questioned kings, churches and tradition in the name of reason. He wrote his *Discourse on Inequality* (1755) for an essay competition of the Academy of Dijon, which asked how inequality among people began. His answer was a story of early humans slowly forming societies, and the stag hunt appears in it as a picture of how fragile cooperation is when a small, sure prize is within reach. His later book *The Social Contract* (1762) inspired many leaders of the **French Revolution** of 1789, which overthrew the French monarchy. For game theory, one short passage became the classic model of trust.`,
+        },
+        {
           kind: "md",
           md: md`### 3. The stag hunt
 
@@ -110,6 +149,11 @@ const lesson: Lesson = {
             { label: "(3, 3): two hares", detail: "Safe and worse. Also an equilibrium." },
           ],
           caption: "Stag pays 4 if the other hunts stag and 0 if not; hare pays 3 whatever happens. You need to believe p is at least 0.75 that the other will hunt stag.",
+        },
+        {
+          kind: "explain",
+          prompt: "Why does a stag hunt need reassurance and simultaneous commitment rather than penalties, unlike a prisoner's dilemma?",
+          answer: "In a stag hunt nobody is tempted to defect on a cooperator: if the others hunt the stag, you want to hunt it too. The only reason to take the hare is fear that the others will not show up. Penalties address temptation, which is absent here, and can insult partners. What removes the fear is confidence that everyone is committing, which a joint signing or a public announcement provides.",
         },
       ],
     },
@@ -296,11 +340,15 @@ const lesson: Lesson = {
     { id: "pl06-l02-f3", front: "Expected number of rounds", back: md`$1/(1 - \delta)$: at $\delta = 0.8$, five rounds.`, concepts: ["pl06.repeated-games"] },
     { id: "pl06-l02-f4", front: "Folk theorem", back: "With enough patience, repetition can sustain cooperation (and many other outcomes). Named because it circulated without a single author.", concepts: ["pl06.repeated-games"] },
     { id: "pl06-l02-f5", front: "Tit-for-tat", back: "Cooperate first, then copy the other's last move. Submitted by Anatol Rapoport; won both Axelrod tournaments (1980).", concepts: ["pl06.tit-for-tat"] },
-    { id: "pl06-l02-f6", front: "Axelrod's four properties", back: "Nice, retaliatory, forgiving, clear.", concepts: ["pl06.tit-for-tat"] },
+    { id: "pl06-l02-f6", front: "Tit-for-tat: why does being 'nice' help it win?", back: "It never defects first, so it earns long runs of mutual cooperation with other nice strategies.", concepts: ["pl06.tit-for-tat"] },
     { id: "pl06-l02-f7", front: "Tit-for-tat's weakness", back: "Noise: one misread move starts an echo of retaliation. Fix: generosity or win-stay, lose-shift (Nowak and Sigmund).", concepts: ["pl06.tit-for-tat"] },
-    { id: "pl06-l02-f8", front: "Stag hunt", back: "Rousseau, 1755. Two equilibria: all cooperate for the big prize, or all take the safe small one. The obstacle is trust, not temptation.", concepts: ["pl06.stag-hunt"] },
+    { id: "pl06-l02-f8", front: "Stag hunt: what is the obstacle to cooperation?", back: "Trust, not temptation. There are two equilibria: all cooperate for the big prize, or all take the safe small one.", concepts: ["pl06.stag-hunt"] },
     { id: "pl06-l02-f9", front: "Stag hunt threshold", back: md`Hunt stag if $p \geq c/a$ (safe payoff over stag payoff, when a lone stag hunter gets 0). 3/4 = 0.75 in the classic numbers.`, concepts: ["pl06.stag-hunt"] },
     { id: "pl06-l02-f10", front: "Prisoner's dilemma vs stag hunt: the fix", back: "Dilemma (temptation): change payoffs, enforce, repeat. Stag hunt (trust): signal and commit simultaneously.", concepts: ["pl06.stag-hunt", "pl06.prisoners-dilemma"] },
+    { id: "pl06-l02-f11", front: "Why does a known last round unravel cooperation in a repeated prisoner's dilemma?", back: "Backward induction: in the last round there is no future to protect, so both defect; then the round before has no future either, and so on.", concepts: ["pl06.repeated-games"] },
+    { id: "pl06-l02-f12", front: "Tit-for-tat: why does being 'forgiving' matter?", back: "It returns to cooperation as soon as the other side does, so one punishment does not become a feud.", concepts: ["pl06.tit-for-tat"] },
+    { id: "pl06-l02-f13", front: "Who first told the stag hunt story, and in which book?", back: "Jean-Jacques Rousseau, *Discourse on Inequality* (1755).", concepts: ["pl06.stag-hunt"] },
+    { id: "pl06-l02-f14", front: "Why might a ministry contractor cut corners in its final contract year?", back: "The shadow of the future disappears: there is no renewal to protect. Retention payments, references or a handover review restore it.", concepts: ["pl06.repeated-games"] },
   ],
 };
 

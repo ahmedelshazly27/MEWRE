@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "Base rates and Bayes: how to update on evidence",
   summary:
     "Five ideas about evidence: the base rate, Bayes' theorem, base-rate neglect, natural frequencies and the prosecutor's fallacy. You learn to start every judgement from how common something is, to count cases out of 1,000 instead of juggling percentages, and to say in one sentence why an alarming test result or an AI flag may still mean very little.",
-  minutes: 45,
+  minutes: 50,
+  takeaway: "Start every judgement from how common the thing is, then let the evidence shift it; count it out of 1,000 cases before you believe a flag.",
+  apply: "This week, when a tool, report or person flags something as a problem, ask for the base rate and the false-alarm rate, count it out of 1,000 cases, and note whether your conclusion changed.",
   objectives: [
     "You can state each of the five ideas, where it comes from and how strong the evidence is.",
     "You can compute a posterior probability with natural frequencies and with the odds form of Bayes.",
@@ -31,6 +33,27 @@ const lesson: Lesson = {
           md: md`Every week someone hands you evidence and a conclusion: a monitoring system flags inverters, an audit tool flags invoices, a candidate interviews brilliantly, a friend's cousin "made a fortune" in a coin. The conclusion usually skips one question: **how common is this in the first place?** Asking it calmly, with a number, is the single most useful habit in this track. It makes you the person in the room who prevents an expensive overreaction.`,
         },
         {
+          kind: "timeline",
+          title: "Learning to update on evidence",
+          events: [
+            { year: 1763, label: "Bayes's essay published by Richard Price" },
+            { year: 1774, label: "Laplace develops the same rule in France" },
+            { year: 1955, label: "Meehl and Rosen: base rates decide if a test is useful" },
+            { year: 1973, label: "Kahneman and Tversky show base-rate neglect" },
+            { year: 1987, label: "The prosecutor's fallacy is named" },
+            { year: 1995, label: "Gigerenzer and Hoffrage: natural frequencies help" },
+            { year: 1999, label: "Sally Clark convicted on a misused statistic" },
+            { year: 2003, label: "Her conviction is quashed" },
+          ],
+          caption: "Two and a half centuries from a clergyman's private notes to a courtroom error.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Paul Meehl?",
+          md: md`**Paul Meehl** (1920 to 2003) was an American clinical psychologist at the University of Minnesota. After the Second World War, psychology in the United States grew fast, and tests were used everywhere to screen soldiers, patients and job candidates. In 1954 Meehl's book *Clinical versus Statistical Prediction* showed that simple statistical formulas often predicted outcomes as well as experienced clinicians, or better. In 1955, with his colleague **Albert Rosen**, he showed that a test for a rare condition can flag mostly the wrong people. **Why it matters here:** this was the first clear warning in psychology that the base rate, not the test alone, decides whether a test is useful.`,
+        },
+        {
           kind: "md",
           md: md`### 1. The base rate
 
@@ -40,9 +63,17 @@ const lesson: Lesson = {
 - **Evidence strength:** **Solid.** It is a consequence of the arithmetic of probability, not an empirical finding.
 - **Limits:** Choosing the right reference group is a judgement. "Startups" and "Gulf B2B software startups with paying pilots" have very different base rates; pick the group closest to the case that still has enough data.
 - **Example:** Before asking "will this tender finish on time?", ask "what share of comparable tenders finished on time?".
-- **Say it well:** "Before we read too much into this, how often does this happen in general?"
-
-### 2. Bayes' theorem
+- **Say it well:** "Before we read too much into this, how often does this happen in general?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Thomas Bayes, Richard Price and Laplace?",
+          md: md`**Thomas Bayes** (about 1701 to 1761) was a Presbyterian minister in Tunbridge Wells, a town south of London. Britain in the mid-1700s was part of the **Enlightenment**, when educated Europeans believed reason and mathematics could explain nature, and Newton's physics was the model of success. Bayes never published his essay on probability. After his death his friend **Richard Price**, another minister and a moral philosopher, found it and sent it to the **Royal Society of London** (founded in 1660, Britain's leading scientific academy), which printed it in 1763. **Pierre-Simon Laplace** (1749 to 1827), a French mathematician and astronomer who lived through the French Revolution and served Napoleon briefly as a minister, found the same rule on his own from 1774 and made it a working method. **Why it matters here:** the rule for learning from evidence began as a quiet private note and became a tool through Laplace.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Bayes' theorem
 
 - **Memorise:** New belief = old belief, adjusted by how much more likely the evidence is if the idea is true than if it is false.
 - **Origin:** Thomas Bayes, an English minister and mathematician; his essay was published in 1763, after his death, by Richard Price in the *Philosophical Transactions* of the Royal Society. Pierre-Simon Laplace developed the same rule independently from 1774 and turned it into a general method.
@@ -59,9 +90,22 @@ const lesson: Lesson = {
           md: md`- **Evidence strength:** **Solid** as mathematics. What people argue about is where priors come from (the Bayesian versus frequentist debate in statistics), not whether the rule is right.
 - **Limits:** Garbage priors give garbage posteriors; and the rule assumes you know the hit and false-alarm rates, which for a new AI tool you often do not.
 - **Example:** Prior odds that a given contractor's invoice is padded 1 to 9 (10 %). A check that is 4 times more likely to fire on a padded invoice than a clean one gives posterior odds 4 to 9, about 31 %. Worth a look; not yet an accusation.
-- **Say it well:** "That makes it more likely, but from a low starting point, so I would still call it unlikely."
-
-### 3. Base-rate neglect
+- **Say it well:** "That makes it more likely, but from a low starting point, so I would still call it unlikely."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does a rare thing stay fairly unlikely even after you see a piece of evidence that fits it well?",
+          answer: "Evidence can come from two places: the few true cases and the many false ones. When the thing is rare, the false group is so much larger that even a small false-alarm rate produces many matching cases from it. So most of the evidence you see still comes from cases where the thing is absent. The evidence shifts the probability up, but from a low starting point.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Kahneman and Tversky?",
+          md: md`**Daniel Kahneman** (1934 to 2024) and **Amos Tversky** (1937 to 1996) were Israeli psychologists who began working together at the Hebrew University of Jerusalem in the late 1960s. Israel was then a young state, founded in 1948, and both had served in its army, Kahneman as a psychologist. From about 1970 they ran simple, clever experiments showing that people use mental shortcuts (**heuristics**) that lead to predictable errors (**biases**). This challenged the view, dominant in economics at the time, that people decide like careful calculators. Tversky died in 1996; Kahneman received the Nobel prize in economics in 2002 for their joint work and later wrote the bestseller *Thinking, Fast and Slow* (2011). **Why it matters here:** many ideas in this module, and much of module pl03, come from their partnership.`,
+        },
+        {
+          kind: "md",
+          md: md`### 3. Base-rate neglect
 
 - **Memorise:** People judge by how well the evidence fits a story and forget how rare the story is.
 - **Origin:** Daniel Kahneman and Amos Tversky, "On the psychology of prediction" (*Psychological Review*, 1973). Participants judged whether a described person was an engineer or a lawyer; telling them the group was 70 % engineers or 30 % engineers barely changed their answers. Their later taxi-cab problem (Tversky and Kahneman, early 1980s) became the classic exercise.
@@ -69,9 +113,17 @@ const lesson: Lesson = {
 - **Evidence strength:** **Solid but moderated.** It replicates in word problems, but Jonathan Koehler (1996) and Gerd Gigerenzer showed it shrinks a lot when base rates are made relevant, experienced or presented as counts.
 - **Limits:** When people learn base rates from their own experience (a doctor who sees thousands of patients), they often use them reasonably.
 - **Example:** "He interviewed like a founder, he must be the next big one." Most people who interview like founders are not.
-- **Say it well:** "He fits the picture, but the picture fits a lot of people who never make it."
-
-### 4. Natural frequencies
+- **Say it well:** "He fits the picture, but the picture fits a lot of people who never make it."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Gerd Gigerenzer?",
+          md: md`**Gerd Gigerenzer** (born 1947) is a German psychologist who for many years directed a research centre at the **Max Planck Institute for Human Development** in Berlin (the Max Planck institutes are Germany's main network of public research institutes). From the 1990s he became the best-known critic of the Kahneman and Tversky picture of people as error-prone. He argued that many "biases" shrink or vanish when information is given the way human minds are used to meeting it: as counts of events, not abstract percentages. He has trained doctors and judges in explaining risk and founded a centre for risk literacy. **Why it matters here:** his natural frequencies are the practical tool of this lesson, and his debate with Kahneman shows that "people are irrational" is only half the story.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. Natural frequencies
 
 - **Memorise:** Say "out of 1,000 cases" instead of "a 2 % probability". People who cannot do Bayes with percentages do it easily with counts.
 - **Origin:** Gerd Gigerenzer and Ulrich Hoffrage, "How to improve Bayesian reasoning without instruction: frequency formats" (*Psychological Review*, 1995). The share of correct answers rose sharply when the same problems were given as counts.
@@ -79,9 +131,17 @@ const lesson: Lesson = {
 - **Evidence strength:** **Solid.** The effect has been replicated with doctors, judges and students; the size varies by format.
 - **Limits:** It helps communication and calculation; it does not fix a wrong base rate or a wrong false-alarm rate.
 - **Example:** The table below.
-- **Say it well:** "Let us picture 1,000 of them and count."
-
-### 5. The prosecutor's fallacy
+- **Say it well:** "Let us picture 1,000 of them and count."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the Sally Clark case?",
+          md: md`**Sally Clark** was an English solicitor. Her first baby son died in 1996, aged 11 weeks, and her second in 1998, aged 8 weeks. She was charged with murdering both. At her trial in 1999 a senior paediatrician, Professor Sir Roy Meadow, told the jury that the chance of two sudden infant deaths ("cot deaths") in a family like hers was about 1 in 73 million. She was convicted and sentenced to life in prison. In 2001 the **Royal Statistical Society**, Britain's professional body for statisticians, said publicly that the figure had no valid statistical basis. Her conviction was quashed on a second appeal in 2003, mainly because medical evidence about one of the babies had not been disclosed to the defence. She died in 2007. **Why it matters here:** the prosecutor's fallacy is not a classroom puzzle; misread numbers helped send a grieving mother to prison.`,
+        },
+        {
+          kind: "md",
+          md: md`### 5. The prosecutor's fallacy
 
 - **Memorise:** "The evidence is very unlikely if he is innocent" is not "he is very unlikely to be innocent".
 - **Origin:** Named by psychologists William Thompson and Edward Schumann in 1987 in a study of how jurors read statistical evidence. The best-known case is Sally Clark (England): convicted in 1999 after an expert said the chance of two cot deaths in one family was 1 in 73 million; the Royal Statistical Society publicly criticised the statistic in 2001, and the conviction was quashed in 2003.
@@ -90,6 +150,11 @@ const lesson: Lesson = {
 - **Limits:** It is a fallacy only when the rare-evidence figure is used as the answer. Combined properly with priors, rare evidence can be very strong.
 - **Example:** "Only 1 in 1,000 honest firms would produce invoices like these." With 5,000 honest firms on the register, about 5 would, so a match alone does not identify the culprit.
 - **Say it well:** "That tells us how rare the evidence is, not how likely the explanation is."`,
+        },
+        {
+          kind: "explain",
+          prompt: "In the Sally Clark case, why was \"1 in 73 million\" the wrong number for the jury to focus on?",
+          answer: "It described how rare the evidence (two infant deaths) would be if she were innocent, not how likely she was to be innocent given the deaths. The fair comparison is between two rare explanations: two natural deaths in one family, and a mother killing two babies, which is also extremely rare. The figure also wrongly treated the two deaths as independent, when a family may share genetic or environmental risks. Weighing the two explanations against each other, not quoting one tiny number, is what the jury needed.",
         },
         {
           kind: "matrix",
@@ -334,14 +399,18 @@ const lesson: Lesson = {
   flashcards: [
     { id: "pl02-l01-f1", front: "Base rate", back: "How common something is in the relevant group before looking at the specific evidence. Ask it first.", concepts: ["pl02.base-rate"] },
     { id: "pl02-l01-f2", front: "Bayes in one line (odds form)", back: md`Posterior odds = prior odds × likelihood ratio.`, concepts: ["pl02.bayes"] },
-    { id: "pl02-l01-f3", front: "Who published Bayes' essay, and when?", back: "Richard Price, in 1763, after Thomas Bayes's death (Philosophical Transactions of the Royal Society). Laplace developed it independently from 1774.", concepts: ["pl02.bayes"] },
+    { id: "pl02-l01-f3", front: "Who published Bayes' essay, and when?", back: "His friend Richard Price, in 1763, after Thomas Bayes's death (in the Royal Society's Philosophical Transactions).", concepts: ["pl02.bayes"] },
     { id: "pl02-l01-f4", front: "Base-rate neglect: who and when?", back: "Kahneman and Tversky, 'On the psychology of prediction', 1973 (the engineer-lawyer problem).", concepts: ["pl02.base-rate-neglect"] },
     { id: "pl02-l01-f5", front: "Natural frequencies: who showed they help?", back: "Gigerenzer and Hoffrage, Psychological Review, 1995: the same problems as counts are solved far more often.", concepts: ["pl02.natural-frequencies"] },
-    { id: "pl02-l01-f6", front: "Taxi-cab answer (15 % Blue, witness 80 % reliable)", back: "About 41 %: 12 true Blue calls vs 17 false Blue calls out of 100.", concepts: ["pl02.bayes"] },
-    { id: "pl02-l01-f7", front: "Prosecutor's fallacy", back: "Treating P(evidence | innocent) as if it were P(innocent | evidence). Sally Clark case, England, convicted 1999, quashed 2003.", concepts: ["pl02.prosecutors-fallacy"] },
-    { id: "pl02-l01-f8", front: "2 % base rate, 95 % detection, 5 % false alarms: share of flags that are real?", back: "19 / (19 + 49) ≈ 28 %.", concepts: ["pl02.bayes", "pl02.natural-frequencies"] },
+    { id: "pl02-l01-f6", front: "Kahneman and Tversky's taxi-cab problem (15 % of cabs Blue, witness 80 % reliable): chance the cab was Blue?", back: "About 41 %: 12 true Blue calls vs 17 false Blue calls out of 100.", concepts: ["pl02.bayes"] },
+    { id: "pl02-l01-f7", front: "Prosecutor's fallacy", back: "Treating P(evidence | innocent) as if it were P(innocent | evidence).", concepts: ["pl02.prosecutors-fallacy"] },
+    { id: "pl02-l01-f8", front: "Anomaly detector: 2 % base rate, 95 % detection, 5 % false alarms: share of flags that are real?", back: "19 / (19 + 49) ≈ 28 %.", concepts: ["pl02.bayes", "pl02.natural-frequencies"] },
     { id: "pl02-l01-f9", front: "Say it well: base rates", back: "\"Before we react, how common is this in general?\"", concepts: ["pl02.base-rate"] },
-    { id: "pl02-l01-f10", front: "Two numbers to ask for instead of 'accuracy'", back: "The detection (hit) rate and the false-alarm rate, plus the base rate.", concepts: ["pl02.bayes"] },
+    { id: "pl02-l01-f10", front: "Two numbers to ask a vendor for instead of 'accuracy'", back: "The detection (hit) rate and the false-alarm rate, plus the base rate.", concepts: ["pl02.bayes"] },
+    { id: "pl02-l01-f11", front: "Sally Clark case: which fallacy, and what happened?", back: "The prosecutor's fallacy: a '1 in 73 million' figure was read as the chance of innocence. She was convicted in England in 1999; the conviction was quashed in 2003.", concepts: ["pl02.prosecutors-fallacy"] },
+    { id: "pl02-l01-f12", front: "Why does a '95 % accurate' detector for a rare fault give mostly false flags?", back: "Because the healthy group is so much larger that its 5 % false alarms outnumber the hits from the small faulty group.", concepts: ["pl02.base-rate", "pl02.bayes"] },
+    { id: "pl02-l01-f13", front: "When does base-rate neglect shrink or disappear?", back: "When base rates are given as counts (natural frequencies) or learned from experience, as with a doctor who has seen thousands of patients.", concepts: ["pl02.base-rate-neglect"] },
+    { id: "pl02-l01-f14", front: "At the ministry, where does base-rate neglect bite hardest?", back: "When acting on flags from monitoring or audit tools for rare problems (faults, fraud): most flags will be false alarms unless the false-alarm rate is tiny.", concepts: ["pl02.base-rate-neglect"] },
   ],
   scenarios: [
     {

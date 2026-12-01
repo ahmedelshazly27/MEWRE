@@ -20,7 +20,7 @@ const mod: Module = {
     "Almost every decision you face at the ministry, in a venture or with family money is a bet under uncertainty, and the people around you will often reason from vivid stories, small samples and averages. These ideas let you ask the one calm question that changes the decision (how common is this, would we have seen it anyway, can we survive the bad case) and say it in a way a director or an elder will welcome.",
   competencies: ["pl-probability"],
   prerequisites: [],
-  estimatedHours: 3,
+  estimatedHours: 3.3,
   lessons: [l01, l02, l03, l04],
   exam,
   glossary,

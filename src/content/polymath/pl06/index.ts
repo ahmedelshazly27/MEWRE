@@ -20,7 +20,7 @@ const mod: Module = {
     "Your work at the ministry is full of games: tenders, contractor claims, departments that wait for each other, deadlines nobody wants to enforce. Your ventures add investors, partners and competitors, and Kuwaiti social life is one long repeated game where reputation and face matter. These ideas let you see the structure of a situation quickly, change the rules instead of blaming people, and explain your reasoning in a meeting or a diwaniya in one natural sentence.",
   competencies: ["pl-strategy"],
   prerequisites: [],
-  estimatedHours: 3,
+  estimatedHours: 3.3,
   lessons: [l01, l02, l03, l04],
   exam,
   glossary,

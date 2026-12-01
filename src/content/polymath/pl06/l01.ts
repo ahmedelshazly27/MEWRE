@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "Games, dilemmas and equilibrium",
   summary:
     "The grammar of game theory: players, strategies and payoffs; dominant strategies; the prisoner's dilemma and why rational players end up worse off; Nash equilibrium as the point where nobody wants to move alone; and the difference between zero-sum and positive-sum situations.",
-  minutes: 45,
+  minutes: 50,
+  takeaway: "When a bad outcome is stable because each side is doing what is best for itself, change the rules or the payoffs; do not just ask people to be nicer.",
+  apply: "This week, pick one stuck situation at work (two teams waiting on each other, a slow data exchange) and sketch its 2x2 payoff matrix on paper. Check the payoff order, name the game, and propose one rule or payoff change to the colleague or manager involved. Note what happened.",
   objectives: [
     "You can describe any strategic situation as players, strategies, payoffs and information.",
     "You can find a dominant strategy and a Nash equilibrium in a 2x2 payoff matrix by checking best responses.",
@@ -31,6 +33,28 @@ const lesson: Lesson = {
           md: md`At the ministry, every tender, contractor claim and coordination meeting between departments is a game: your best move depends on theirs. In a venture, so is every conversation with an investor or a competitor. Game theory gives you a small set of named patterns that let you see the structure in seconds, and the vocabulary to explain it in a meeting or a diwaniya without sounding like a textbook.`,
         },
         {
+          kind: "timeline",
+          title: "How game theory was born",
+          events: [
+            { year: 1928, label: "Von Neumann's minimax theorem", detail: "A young Hungarian mathematician proves that in two-person zero-sum games each side can guarantee its best worst case." },
+            { year: 1939, label: "The Second World War begins", detail: "Germany invades Poland. The war (to 1945) makes strategy, logistics and code-breaking matters of survival and pulls mathematicians into military work." },
+            { year: 1944, label: "Theory of Games and Economic Behavior", detail: "Von Neumann and Morgenstern publish the founding book of game theory in Princeton." },
+            { year: 1945, label: "Atomic bombs and the end of the war", detail: "The United States drops atomic bombs on Hiroshima and Nagasaki; Japan surrenders. The nuclear age begins." },
+            { year: 1948, label: "RAND becomes independent", detail: "The US Air Force's research project becomes the RAND Corporation, a think tank that hires game theorists to study nuclear strategy." },
+            { year: 1949, label: "The Soviet atomic bomb", detail: "The Soviet Union tests its first atomic bomb; the Cold War arms race is on." },
+            { year: 1950, label: "Prisoner's dilemma and Nash equilibrium", detail: "Flood and Dresher run the first prisoner's dilemma experiment at RAND, Tucker names it, and Nash publishes his equilibrium paper." },
+            { year: 1994, label: "Nobel for Nash, Harsanyi and Selten", detail: "Game theory is recognised with the economics Nobel." },
+            { year: 2001, label: "A Beautiful Mind", detail: "A Hollywood film about Nash's life makes him famous outside economics." },
+          ],
+          caption: "Game theory grew up between the Second World War and the Cold War: much of it was funded to think about conflict between nuclear powers.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were John von Neumann and Oskar Morgenstern?",
+          md: md`**John von Neumann** (1903 to 1957) was a Hungarian-born mathematician, one of the most brilliant of the twentieth century. He grew up in a wealthy Jewish family in Budapest and moved to the United States in the early 1930s, as Nazi power rose in Europe; in 1933 he joined the new **Institute for Advanced Study** in Princeton, the same year as Albert Einstein. During the Second World War he worked on the **Manhattan Project**, the secret American programme that built the atomic bomb, and afterwards helped design early electronic computers. **Oskar Morgenstern** (1902 to 1977) was an Austrian economist who was visiting the United States when Nazi Germany annexed Austria in 1938; he stayed and settled at Princeton. Together they turned games such as poker into a mathematics of conflict and cooperation, at the moment when the war made strategy a matter of national survival.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Players, strategies, payoffs
 
@@ -46,6 +70,12 @@ const lesson: Lesson = {
 The standard picture is the **payoff matrix**: rows are your strategies, columns are theirs, and each cell holds (your payoff, their payoff).`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who was William Vickrey?",
+          md: md`**William Vickrey** (1914 to 1996) was a Canadian-born economist at Columbia University in New York. In 1961, when economists were only starting to study what happens when each person holds private information, he showed how an auction can be designed so that bidders gain nothing by hiding their true value. That paper started **auction theory**, which governments now use to sell radio spectrum and to buy renewable power. He shared the 1996 economics Nobel with James Mirrlees and died three days after the prize was announced. He matters here because his auction is the cleanest real example of a dominant strategy.`,
+        },
+        {
           kind: "md",
           md: md`### 2. Dominant strategy
 
@@ -57,6 +87,12 @@ The standard picture is the **payoff matrix**: rows are your strategies, columns
 - **Limits:** most interesting games have no dominant strategy, and then you must think about what the other side will do. A strategy can also be only **weakly** dominant (never worse, sometimes equal).
 - **Example:** in a sealed-bid second-price auction (the winner pays the second-highest bid), bidding your true value is a weakly dominant strategy (William Vickrey, 1961).
 - **Say it well:** "Whatever they decide, we are better off doing this, so we don't need to guess their move."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the Cold War, and what was RAND?",
+          md: md`The **Cold War** (roughly 1947 to 1991) was the long rivalry between the **United States** and its allies and the **Soviet Union** (the USSR, a communist state centred on Russia) and its allies. It was "cold" because the two superpowers never fought each other directly; they competed through an arms race, spies, propaganda and wars fought by others (Korea, Vietnam, Afghanistan). Once the Soviet Union tested its own atomic bomb in 1949, each side could devastate the other, and the question became how to avoid nuclear war without giving in. The **RAND Corporation** (from "research and development") grew out of a US Air Force project and became an independent research institute in Santa Monica, California, in 1948. It hired mathematicians such as **Merrill Flood** and **Melvin Dresher** to think about nuclear strategy, and Princeton's **Albert Tucker** (later Nash's thesis supervisor) consulted there. That is why the prisoner's dilemma was born at RAND.`,
         },
         {
           kind: "md",
@@ -86,6 +122,17 @@ The standard picture is the **payoff matrix**: rows are your strategies, columns
           caption: "Read it column by column: if they cooperate, 5 beats 3; if they defect, 1 beats 0. Defecting dominates, so both end up at (1, 1).",
         },
         {
+          kind: "explain",
+          prompt: "Why do two rational players in a prisoner's dilemma end up at (1, 1) when (3, 3) was available to both?",
+          answer: "Each player compares their own payoffs column by column: if the other cooperates, defecting gives 5 instead of 3; if the other defects, defecting gives 1 instead of 0. So defecting is better whatever the other does, and both choose it. Nobody is foolish: the trap is in the structure, because what is best for each is worse for the pair. That is why the fix is to change the payoffs or the rules, not to ask for goodwill.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was John Nash?",
+          md: md`**John Forbes Nash Jr.** (1928 to 2015) was an American mathematician from West Virginia. He arrived at Princeton as a graduate student in 1948, when Princeton was the world centre of game theory (von Neumann was at the Institute for Advanced Study nearby) and the Cold War was making strategy a fashionable subject; he also worked for RAND in the early 1950s. He wrote his equilibrium paper at 21. From the late 1950s he suffered from **schizophrenia**, a serious mental illness, and spent decades away from normal academic life before a slow recovery. In 1994 he shared the **Nobel Memorial Prize in Economic Sciences** (an economics prize created by Sweden's central bank in 1968 and awarded with the Nobel prizes) with the Hungarian-born American **John Harsanyi** and the German **Reinhard Selten**. His life inspired the 2001 film *A Beautiful Mind*. He and his wife Alicia died in a taxi accident in 2015.`,
+        },
+        {
           kind: "md",
           md: md`### 4. Nash equilibrium
 
@@ -101,6 +148,11 @@ The standard picture is the **payoff matrix**: rows are your strategies, columns
 **How to find it in a 2x2:** for each column, mark the row player's best payoff; for each row, mark the column player's best payoff. A cell with both marks is a pure-strategy Nash equilibrium.`,
         },
         { kind: "equation", formula: "pl06-nash-condition" },
+        {
+          kind: "explain",
+          prompt: "Why can an outcome be a Nash equilibrium and still be bad for everyone, and what follows for how you fix a stuck situation?",
+          answer: "A Nash equilibrium only asks whether a single player can gain by changing their own move alone; it does not ask whether everyone could gain by moving together. In the prisoner's dilemma, mutual defection passes that test, yet both would prefer mutual cooperation. Because nobody gains by moving first, appeals to one side rarely work. You fix it by changing what each side gets (a joint KPI, a contract clause, repetition), so that the better outcome becomes the new equilibrium.",
+        },
         {
           kind: "md",
           md: md`### 5. Zero-sum vs positive-sum
@@ -332,15 +384,19 @@ The standard picture is the **payoff matrix**: rows are your strategies, columns
   ],
   flashcards: [
     { id: "pl06-l01-f1", front: "Game (game theory)", back: "Any situation where your best choice depends on what others choose: players, strategies, payoffs, information.", concepts: ["pl06.game-elements"] },
-    { id: "pl06-l01-f2", front: "Founding book of game theory", back: "von Neumann and Morgenstern, *Theory of Games and Economic Behavior* (Princeton, 1944). Minimax theorem: von Neumann, 1928.", concepts: ["pl06.game-elements"] },
+    { id: "pl06-l01-f2", front: "Founding book of game theory (1944)", back: "*Theory of Games and Economic Behavior*, by John von Neumann and Oskar Morgenstern (Princeton).", concepts: ["pl06.game-elements"] },
     { id: "pl06-l01-f3", front: "Dominant strategy", back: "Better for you than any alternative whatever the others do. If you have one, play it; if they have one, expect it.", concepts: ["pl06.dominant-strategy"] },
     { id: "pl06-l01-f4", front: "Prisoner's dilemma payoff order", back: md`$T > R > P > S$ (temptation, reward, punishment, sucker), usually with $2R > T + S$.`, concepts: ["pl06.prisoners-dilemma"] },
-    { id: "pl06-l01-f5", front: "Prisoner's dilemma: origin", back: "Flood and Dresher, RAND, January 1950 (experiment); Albert Tucker named it, Stanford talk, May 1950.", concepts: ["pl06.prisoners-dilemma"] },
+    { id: "pl06-l01-f5", front: "Prisoner's dilemma: the first experiment (who, where, when)", back: "Merrill Flood and Melvin Dresher, at the RAND Corporation, January 1950.", concepts: ["pl06.prisoners-dilemma"] },
     { id: "pl06-l01-f6", front: "Nash equilibrium", back: "No player can do better by changing only their own strategy. Stable, not necessarily good.", concepts: ["pl06.nash-equilibrium"] },
-    { id: "pl06-l01-f7", front: "Nash: papers and prize", back: "PNAS 1950 and Annals of Mathematics 1951; every finite game has an equilibrium in mixed strategies. Nobel 1994 with Harsanyi and Selten.", concepts: ["pl06.nash-equilibrium"] },
+    { id: "pl06-l01-f7", front: "When does Nash equilibrium predict real behaviour poorly?", back: "In one-shot games that need many steps of reasoning. It predicts better in simple, repeated, high-stakes settings.", concepts: ["pl06.nash-equilibrium"] },
     { id: "pl06-l01-f8", front: "How to find a pure Nash equilibrium in a 2x2", back: "Mark the row player's best payoff in each column and the column player's best in each row; cells with both marks are equilibria.", concepts: ["pl06.nash-equilibrium"] },
     { id: "pl06-l01-f9", front: "Zero-sum vs positive-sum", back: "Zero-sum: one side's gain is the other's loss. Positive-sum: the total can grow. Real deals are mixed: grow it, then split it.", concepts: ["pl06.zero-sum"] },
     { id: "pl06-l01-f10", front: "Say it well: prisoner's dilemma", back: "\"Each of us is being rational, and together we're both losing. Let's change the rules rather than blame each other.\"", concepts: ["pl06.prisoners-dilemma"] },
+    { id: "pl06-l01-f11", front: "Who gave the prisoner's dilemma its name and its story of two prisoners?", back: "Albert Tucker of Princeton, in a talk at Stanford in May 1950.", concepts: ["pl06.prisoners-dilemma"] },
+    { id: "pl06-l01-f12", front: "Why was so much early game theory done at the RAND Corporation?", back: "The Cold War: the US Air Force funded RAND to think rigorously about nuclear strategy against the Soviet Union.", concepts: ["pl06.game-elements"] },
+    { id: "pl06-l01-f13", front: "Why does mutual defection persist in a prisoner's dilemma even though both prefer mutual cooperation?", back: "It is a Nash equilibrium: whatever the other does, defecting pays more, so neither gains by switching alone.", concepts: ["pl06.prisoners-dilemma", "pl06.nash-equilibrium"] },
+    { id: "pl06-l01-f14", front: "At the ministry, two departments each hold back data (a prisoner's dilemma). What is the fix?", back: "Change the payoffs: a joint milestone or KPI reported to the director, so sharing becomes each side's best response.", concepts: ["pl06.prisoners-dilemma"] },
   ],
 };
 

@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "Randomness, samples and survivors",
   summary:
     "Five ideas about how luck fools us: the law of large numbers, the law of small numbers, the gambler's fallacy (and the hot hand), regression to the mean and survivorship bias. You learn why small samples produce extremes, why a streak does not make the next outcome due, why the best and worst performers drift back towards average, and why the stories you hear come only from those who survived.",
-  minutes: 45,
+  minutes: 50,
+  takeaway: "Before crediting a result to a cause, ask whether luck, a small sample, a return to the average or a missing group of failures would have produced it anyway.",
+  apply: "This week, pick one claim of improvement or success you hear at work or in the news (a programme, a ranking, a success story). Ask 'would we have seen this anyway?', write down which of the five ideas applies, and what comparison would settle it.",
   objectives: [
     "You can state each of the five ideas, its origin, its evidence and its limits.",
     "You can compute a standard error and predict regression to the mean from a correlation.",
@@ -29,6 +31,27 @@ const lesson: Lesson = {
           tone: "why",
           title: "Why this matters for you",
           md: md`You will be shown many "results": the district whose outages fell after a new programme, the contractor ranked first last year, the founder who dropped out and became rich, the plant that beat its yield forecast. Many of these are luck dressed up as cause. Knowing these five ideas lets you ask the one question that saves money: **would we have seen this anyway?**`,
+        },
+        {
+          kind: "timeline",
+          title: "How we learned that luck fools us",
+          events: [
+            { year: 1713, label: "Jacob Bernoulli's law of large numbers published" },
+            { year: 1814, label: "Laplace describes the gambler's fallacy" },
+            { year: 1837, label: "Poisson names the law of large numbers" },
+            { year: 1886, label: "Galton finds regression in heights" },
+            { year: 1943, label: "Wald's memoranda on aircraft damage" },
+            { year: 1971, label: "Tversky and Kahneman: the law of small numbers" },
+            { year: 1985, label: "The hot hand called a fallacy" },
+            { year: 2018, label: "Miller and Sanjurjo reopen the hot hand" },
+          ],
+          caption: "The mathematics came first; the psychology of how we misread it came two centuries later.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Jacob Bernoulli and Poisson?",
+          md: md`**Jacob Bernoulli** (1655 to 1705) was the eldest mathematician of the Basel family you met in lesson 2 and professor of mathematics at the University of Basel in Switzerland. Europe was just discovering that chance could be measured: insurance, life annuities and the first population statistics were appearing. He spent about twenty years on what he called his "golden theorem", that observed frequencies settle towards the true chance as trials grow. His book *Ars Conjectandi* ("The Art of Conjecturing") was published in 1713 by his nephew Nicolaus, eight years after his death. **Siméon Denis Poisson** (1781 to 1840), a leading French mathematician of the Napoleonic era, gave it the name "law of large numbers" in an 1837 book on the probability of court judgements. **Why it matters here:** this theorem is why insurance, polls and quality control work at all.`,
         },
         {
           kind: "md",
@@ -68,22 +91,33 @@ const lesson: Lesson = {
 ### 2. The law of small numbers
 
 - **Memorise:** Small samples are noisy, so the most extreme results, best and worst, come from the smallest groups.
-- **Origin:** Amos Tversky and Daniel Kahneman, "Belief in the law of small numbers" (*Psychological Bulletin*, 1971), about research psychologists who trusted small samples too much. Their 1974 *Science* paper gave the hospital problem: a large hospital has about 45 births a day, a small one about 15. Which records more days when over 60 % of babies are boys? Most people say "about the same". The small hospital does, by far.
+- **Origin:** Amos Tversky and Daniel Kahneman (the Israeli psychologists introduced in lesson 1), "Belief in the law of small numbers" (*Psychological Bulletin*, 1971), about research psychologists who trusted small samples too much. Their 1974 *Science* paper gave the hospital problem: a large hospital has about 45 births a day, a small one about 15. Which records more days when over 60 % of babies are boys? Most people say "about the same". The small hospital does, by far.
 - **Why it holds:** By the standard error above, a 15-birth day swings much more than a 45-birth day. Exact binomial calculation: the chance of more than 60 % boys is about **15 %** on a 15-birth day and about **7 %** on a 45-birth day.
 - **Evidence strength:** **Solid.** The statistics are certain; the human tendency to ignore sample size replicates well.
 - **Limits:** A small sample can still be informative if the effect is very large.
-- **Example:** Kahneman retells (from Howard Wainer's work) that the US counties with the lowest kidney-cancer rates are mostly rural and sparsely populated, and so are the counties with the highest: small populations produce extreme rates both ways.
+- **Example:** Kahneman retells (from the work of Howard Wainer, an American statistician) that the US counties with the lowest kidney-cancer rates are mostly rural and sparsely populated, and so are the counties with the highest: small populations produce extreme rates both ways.
 - **Say it well:** "It is a small sample, so I would expect it to look extreme either way."
 
 ### 3. The gambler's fallacy (and the hot hand)
 
 - **Memorise:** A coin has no memory. After five reds, black is not "due".
-- **Origin:** Pierre-Simon Laplace described it in his *Philosophical Essay on Probabilities* (1814), including expectant fathers who worried that a run of boys born in their town that month made a girl more likely for them. Tversky and Kahneman's 1971 paper linked it to the law of small numbers: people expect even short runs to look balanced.
+- **Origin:** Pierre-Simon Laplace (the French mathematician from lesson 1) described it in his *Philosophical Essay on Probabilities* (1814), including expectant fathers who worried that a run of boys born in their town that month made a girl more likely for them. Tversky and Kahneman's 1971 paper linked it to the law of small numbers: people expect even short runs to look balanced.
 - **Why it holds:** The law of large numbers works by **dilution**, not correction. A run of five reds is not compensated by future blacks; it simply becomes a smaller share of a growing total.
-- **Evidence strength:** **Solid** for independent events. The mirror belief, the **hot hand** (a player who has scored is more likely to score again), was called a fallacy by Gilovich, Vallone and Tversky (1985); Joshua Miller and Adam Sanjurjo (2018) found a subtle bias in that analysis, and corrected data suggest a modest real hot hand in basketball shooting. So: **contested** for skilled performance.
+- **Evidence strength:** **Solid** for independent events. The mirror belief, the **hot hand** (a player who has scored is more likely to score again), was called a fallacy by psychologists Thomas Gilovich, Robert Vallone and Amos Tversky (1985), who studied the shooting records of American professional basketball players; economists Joshua Miller and Adam Sanjurjo (2018) found a subtle bias in that analysis, and corrected data suggest a modest real hot hand in basketball shooting. So: **contested** for skilled performance.
 - **Limits:** Only for independent events. Where outcomes have memory (a fatigued crew, a supplier who has missed two deliveries, card games without reshuffling), the past does inform the future.
 - **Example:** "We have had three dusty weeks, so next week must be clear." Weather has some persistence, but there is no ledger that has to balance.
 - **Say it well:** "The dice do not know what happened last time."`,
+        },
+        {
+          kind: "explain",
+          prompt: "How can the average of many coin tosses settle towards 50 % if a run of five reds is never 'corrected' by extra blacks later?",
+          answer: "The streak is not cancelled; it is diluted. Five extra reds out of 10 tosses is a big share, but the same five out of 10,000 tosses is almost nothing. Future tosses are still 50:50, so as the total grows the old streak becomes a smaller and smaller part of it and the average drifts towards 50 %. No future toss 'owes' anything to the past.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What is Monte Carlo?",
+          md: md`**Monaco** is a tiny independent principality on the Mediterranean coast between France and Italy. Its district of **Monte Carlo** opened a casino in the 1860s that became the most famous gambling house in Europe, visited by aristocrats and the newly rich. In 1913, the year before the First World War broke out, it was at the height of its glamour. Its name was later borrowed for **Monte Carlo simulation**, the method of running a model thousands of times with random inputs (module m08). **Why it matters here:** the casino is the setting of the most repeated story about the gambler's fallacy.`,
         },
         {
           kind: "callout",
@@ -92,11 +126,17 @@ const lesson: Lesson = {
           md: md`A widely repeated story says that at the Monte Carlo casino in August 1913 black came up 26 times in a row at roulette and gamblers lost heavily betting on red. It appears in many popular books, but this module could not confirm a primary source. Tell it as "a famous story" or check a contemporary source before stating it as fact.`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Francis Galton?",
+          md: md`**Francis Galton** (1822 to 1911) was an English scientist of the Victorian age, when Britain was at the height of its empire and wealthy gentlemen often did science privately. He was a half-cousin of **Charles Darwin**, and after Darwin's *On the Origin of Species* (1859) he turned to heredity, measuring thousands of people. He developed the ideas of **regression** and **correlation**, helped make fingerprints usable for identification and published early weather maps. He also founded **eugenics**, the idea of "improving" human populations by controlling who has children, which later fed discriminatory laws in several countries and is now rejected. Historians see him both as a founder of modern statistics and as the source of that harmful movement. **Why it matters here:** regression to the mean was discovered in the heights of parents and children.`,
+        },
+        {
           kind: "md",
           md: md`### 4. Regression to the mean
 
 - **Memorise:** An extreme result is partly luck, so the next one tends to be closer to average, with no cause needed.
-- **Origin:** Francis Galton, "Regression towards mediocrity in hereditary stature" (1886): unusually tall parents tended to have children shorter than themselves, and unusually short parents taller children. Kahneman tells how, teaching Israeli Air Force flight instructors, he was told that praise for a good landing was followed by a worse one and criticism of a bad landing by a better one; regression explains both with no effect of the feedback.
+- **Origin:** Francis Galton, "Regression towards mediocrity in hereditary stature" (1886): unusually tall parents tended to have children shorter than themselves, and unusually short parents taller children. Kahneman tells how, as a young psychologist in Israel in the 1960s teaching Israeli Air Force flight instructors, he was told that praise for a good landing was followed by a worse one and criticism of a bad landing by a better one; regression explains both with no effect of the feedback.
 - **Why it holds:** Any measured performance is skill plus luck. Selecting the top (or bottom) selects for good (or bad) luck too, and luck does not repeat. With correlation $r$ between periods, only the share $r$ of the deviation is expected to persist:`,
         },
         { kind: "equation", formula: "pl02-regression" },
@@ -104,10 +144,29 @@ const lesson: Lesson = {
           kind: "md",
           md: md`- **Evidence strength:** **Solid** (a statistical necessity whenever $r < 1$).
 - **Limits:** It is about prediction for a group, not a law that each individual must decline; and it does not mean everyone converges to the average over time (the spread of the whole population stays the same).
-- **Example:** The "Sports Illustrated cover jinx": athletes appear on the cover after an exceptional run, which is usually followed by a more ordinary one.
-- **Say it well:** "Some of that was a good year; I would expect it to come back a bit either way."
-
-### 5. Survivorship bias
+- **Example:** The "Sports Illustrated cover jinx" (*Sports Illustrated* is a long-running American sports magazine): athletes appear on the cover after an exceptional run, which is usually followed by a more ordinary one.
+- **Say it well:** "Some of that was a good year; I would expect it to come back a bit either way."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why do the worst-performing teams or substations tend to improve the next year even if nothing is done?",
+          answer: "Every measured result is part skill and part luck. When you pick the worst performers, you pick the ones with poor underlying quality and also the ones that had an unlucky year. The bad luck does not repeat, so on average their next result moves back towards the mean. Only the share r of their deviation, set by the year-to-year correlation, is expected to persist.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the bombing war over Europe?",
+          md: md`The **Second World War** (1939 to 1945) was fought between the **Allies** (mainly Britain, the Soviet Union and, from December 1941, the United States) and the **Axis** (mainly Nazi Germany, Italy and Japan). From 1942 and 1943, British and American bombers flew from airfields in England over Germany and occupied Europe to destroy factories, railways and cities: the British mostly by night, the Americans mostly by day. Losses were terrible. On the worst raids, around one bomber in five did not come back, and Britain's Bomber Command alone lost about 55,000 aircrew during the war. The bombing of cities also killed very many civilians and is still debated by historians. Armour was heavy, so every kilogram added cost speed, range or bombs. **Why it matters here:** where to put the armour was a life-and-death question, and the only data came from the aircraft that returned.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Abraham Wald?",
+          md: md`**Abraham Wald** (1902 to 1950) was born to a Jewish family in Kolozsvár, then in the Austro-Hungarian Empire and now Cluj-Napoca in Romania. He studied mathematics in Vienna, but as a Jew he could not get a university post there and worked on economics instead. When Nazi Germany annexed Austria in 1938 he emigrated to the United States; most of the family he left behind were killed in the Holocaust. At **Columbia University** in New York he joined the **Statistical Research Group**, a wartime team of leading statisticians (Milton Friedman, later a Nobel economist, was another) who solved military problems with data. There he also created **sequential analysis**, a method for deciding how many tests are enough. He died in a plane crash in India in 1950. **Why it matters here:** his work on damaged aircraft is the classic case of survivorship bias, and he is a real person whose story deserves to be told accurately.`,
+        },
+        {
+          kind: "md",
+          md: md`### 5. Survivorship bias
 
 - **Memorise:** If you only look at the survivors, you only learn what survivors have in common, which may be nothing to do with why they survived.
 - **Origin:** The classic case is **Abraham Wald**, a statistician at the Statistical Research Group at Columbia University during the Second World War. He wrote memoranda (1943) on estimating how vulnerable different parts of an aircraft were, using only the damage on aircraft that came back. The key insight: hits on the returning aircraft show where an aircraft **can** be hit and survive; the parts with few holes are where hits brought aircraft down.
@@ -130,6 +189,11 @@ const lesson: Lesson = {
             { label: "Failures with it", detail: "Invisible, and the cell that decides whether the trait matters" },
           ],
           caption: "You need all four cells to judge a trait. Success stories show only the top row, mostly the top-right cell.",
+        },
+        {
+          kind: "explain",
+          prompt: "Why did the parts of returning aircraft with few bullet holes deserve the armour, rather than the parts with many?",
+          answer: "Hits were spread over the whole aircraft, but only aircraft that survived came back to be counted. Many holes in a part show that aircraft can be hit there and still return. Few holes in a part mean the aircraft hit there tended not to return, so those hits were the deadly ones. The missing aircraft carry the information, and the gaps in the data point to it.",
         },
         { kind: "sources", refs: ["pl02-r4", "pl02-r5", "pl02-r7"] },
       ],
@@ -318,15 +382,18 @@ const lesson: Lesson = {
   flashcards: [
     { id: "pl02-l03-f1", front: "Law of large numbers: who and when?", back: "Jacob Bernoulli, Ars Conjectandi (1713, posthumous); named by Poisson in 1837.", concepts: ["pl02.law-of-large-numbers"] },
     { id: "pl02-l03-f2", front: "Standard error of an average", back: md`$\sigma/\sqrt{n}$: four times the data halves the error.`, concepts: ["pl02.law-of-large-numbers"] },
-    { id: "pl02-l03-f3", front: "Law of small numbers", back: "Tversky and Kahneman, 1971: people expect small samples to look like the population. Small groups give the most extreme results.", concepts: ["pl02.small-numbers"] },
+    { id: "pl02-l03-f3", front: "Law of small numbers (Tversky and Kahneman, 1971)", back: "The mistaken belief that small samples look like the population; in fact small groups give the most extreme results.", concepts: ["pl02.small-numbers"] },
     { id: "pl02-l03-f4", front: "Gambler's fallacy", back: "Believing an independent event is 'due' after a streak. Large numbers dilute streaks; they do not correct them.", concepts: ["pl02.gamblers-fallacy"] },
-    { id: "pl02-l03-f5", front: "Hot hand: current status", back: "Contested: called a fallacy in 1985 (Gilovich, Vallone, Tversky); Miller and Sanjurjo (2018) found a bias in that analysis and a modest real effect.", concepts: ["pl02.gamblers-fallacy"] },
+    { id: "pl02-l03-f5", front: "Hot hand in basketball: current status", back: "Contested: called a fallacy in 1985, but a 2018 reanalysis (Miller and Sanjurjo) suggests a modest real effect.", concepts: ["pl02.gamblers-fallacy"] },
     { id: "pl02-l03-f6", front: "Regression to the mean: origin", back: "Francis Galton, 1886, on the heights of parents and children.", concepts: ["pl02.regression-to-mean"] },
     { id: "pl02-l03-f7", front: "Regression prediction", back: md`$\hat y = \bar y + r(x - \bar x)$: only the share $r$ of an extreme persists.`, concepts: ["pl02.regression-to-mean"] },
     { id: "pl02-l03-f8", front: "The flight-instructor trap", back: "Praise after a great landing is followed by a worse one, criticism after a bad one by a better one: regression, not feedback (Kahneman).", concepts: ["pl02.regression-to-mean"] },
-    { id: "pl02-l03-f9", front: "Wald's insight", back: "Holes on returning aircraft show where hits are survivable; armour the places where returning aircraft show few hits.", concepts: ["pl02.survivorship-bias"] },
-    { id: "pl02-l03-f10", front: "Caveat on the Wald story", back: "The red-dot image is modern; the dramatic meeting is not documented. See Mangel and Samaniego, 1984.", concepts: ["pl02.survivorship-bias"] },
+    { id: "pl02-l03-f9", front: "Abraham Wald's insight about damaged bombers", back: "Holes on returning aircraft show where hits are survivable; armour the places where returning aircraft show few hits.", concepts: ["pl02.survivorship-bias"] },
+    { id: "pl02-l03-f10", front: "Caveat on the Abraham Wald bomber story", back: "The red-dot aircraft image is modern, and the dramatic meeting with officers is not documented.", concepts: ["pl02.survivorship-bias"] },
     { id: "pl02-l03-f11", front: "Say it well: survivorship", back: "\"We are only hearing from the ones who made it.\"", concepts: ["pl02.survivorship-bias"] },
+    { id: "pl02-l03-f12", front: "Who was Abraham Wald, and when did he study bomber damage?", back: "A Jewish mathematician who fled Austria for the US in 1938; in 1943, during the Second World War, at Columbia's Statistical Research Group.", concepts: ["pl02.survivorship-bias"] },
+    { id: "pl02-l03-f13", front: "Why does regression to the mean happen?", back: "Extreme results are partly luck; selecting extremes selects the luck too, and luck does not repeat.", concepts: ["pl02.regression-to-mean"] },
+    { id: "pl02-l03-f14", front: "At work, when is it reasonable to expect a run of bad outcomes to continue (not the gambler's fallacy)?", back: "When the events have memory, for example a tired crew or a supplier who keeps missing deliveries.", concepts: ["pl02.gamblers-fallacy"] },
   ],
 };
 

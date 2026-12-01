@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "Negotiation and strategy: BATNA, the bargaining zone and Sun Tzu",
   summary:
     "Game theory at the negotiating table: your BATNA and its expected value, reservation prices and the zone of possible agreement, interests versus positions, the Nash bargaining solution (split the surplus), and Sun Tzu's Art of War as a vocabulary for strategy, used with care.",
-  minutes: 45,
+  minutes: 50,
+  takeaway: "Your power in a negotiation comes from your alternative: know your BATNA and theirs, trade on interests to grow the deal, aim for a fair split, and leave the other side a dignified way out.",
+  apply: "Before your next negotiation this week (a contractor claim, a price, a family arrangement), spend 20 minutes writing your BATNA, their BATNA, the ZOPA and two interests behind their position. Afterwards, compare the result with your written walk-away point.",
   objectives: [
     "You can work out your BATNA and its expected value, and theirs, before a negotiation.",
     "You can find the zone of possible agreement from two reservation prices and predict a fair split.",
@@ -31,6 +33,26 @@ const lesson: Lesson = {
           md: md`You negotiate all the time: contractor claims and variations at the ministry, your own salary and role, terms with investors and partners in a venture, even a car or a family arrangement. Most people walk in with a number and a mood. Walking in with your BATNA, theirs, and the bargaining zone written down is the single biggest improvement you can make, and Sun Tzu gives you a few lines that make the point memorably when you say them well.`,
         },
         {
+          kind: "timeline",
+          title: "From Sun Tzu to Getting to Yes",
+          events: [
+            { year: -500, label: "Sun Tzu in the state of Wu", detail: "Traditional date (about 500 BCE) for the general to whom The Art of War is attributed; the text itself is probably later." },
+            { year: -221, label: "Qin unifies China", detail: "The Warring States period ends when the state of Qin conquers its rivals." },
+            { year: 1910, label: "Giles's translation", detail: "Lionel Giles publishes the standard English translation of The Art of War." },
+            { year: 1950, label: "Nash's bargaining problem", detail: "Nash shows that a fair split under simple axioms gives each side half the surplus." },
+            { year: 1979, label: "Harvard Negotiation Project", detail: "Roger Fisher and William Ury found the project at Harvard." },
+            { year: 1981, label: "Getting to Yes", detail: "BATNA and interest-based negotiation reach a mass audience." },
+            { year: 1982, label: "Raiffa and Rubinstein", detail: "Raiffa's The Art and Science of Negotiation; Rubinstein shows that patience wins in alternating offers." },
+          ],
+          caption: "Two and a half thousand years separate the oldest and newest ideas in this lesson; the newest ones put numbers on what the oldest put in aphorisms.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Roger Fisher and William Ury?",
+          md: md`**Roger Fisher** (1922 to 2012) was an American lawyer and professor at Harvard Law School. He served as a weather reconnaissance officer in the US air forces during the Second World War and afterwards worked in Paris on the **Marshall Plan** (lesson 3) before turning to law, and he spent his career asking how conflicts could be settled without violence. **William Ury** (born 1953) is an American anthropologist who studied how disputes are handled in different cultures. In 1979, at a time when the Cold War, conflicts in the Middle East and bitter labour disputes made negotiation a pressing subject, they founded the **Harvard Negotiation Project** at Harvard University. Their short book *Getting to Yes* (1981) uses cases such as the 1978 **Camp David** talks, where American mediators helped Egypt and Israel agree a framework for peace, and became one of the best-selling books on negotiation ever written.`,
+        },
+        {
           kind: "md",
           md: md`### 1. BATNA
 
@@ -44,6 +66,12 @@ const lesson: Lesson = {
 - **Say it well:** "Before we go in, let's be honest about what we'll do if this doesn't work out, because that's our real floor."`,
         },
         { kind: "equation", formula: "pl06-expected-batna" },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Howard Raiffa?",
+          md: md`**Howard Raiffa** (1924 to 2016) was an American mathematician at Harvard who helped create **decision analysis**, the discipline of choosing well under uncertainty with tools such as decision trees and expected values. During the Cold War he was the first director (1972 to 1975) of the **International Institute for Applied Systems Analysis** (IIASA) near Vienna, set up so that scientists from the United States, the Soviet Union and other countries could work together on shared problems such as energy: a rare bridge between the two blocs. He later cofounded Harvard's Program on Negotiation. His 1982 book brought numbers (reservation prices, the bargaining zone, expected values) into negotiation teaching, which is why BATNA work today often looks like a small decision analysis.`,
+        },
         {
           kind: "md",
           md: md`### 2. Reservation price and ZOPA
@@ -69,6 +97,11 @@ const lesson: Lesson = {
 - **Say it well:** "Help me understand what matters most to you here, because there might be a way to get you that without either of us giving up what we need."`,
         },
         {
+          kind: "explain",
+          prompt: "Why does improving your BATNA before a negotiation change the deal you get, even if you never use the alternative?",
+          answer: "Your BATNA sets your reservation price: you will not accept anything worse. A better alternative raises that floor and makes your readiness to walk away credible, so the other side must offer more to close. The alternative works by changing what both sides expect, not by being used. That is why a second quote or a fallback plan is worth getting before the meeting.",
+        },
+        {
           kind: "md",
           md: md`### 4. The Nash bargaining solution
 
@@ -82,6 +115,12 @@ const lesson: Lesson = {
 - **Say it well:** "We both gain from doing this; it seems fair to split what we gain."`,
         },
         { kind: "equation", formula: "pl06-nash-bargaining" },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Sun Tzu, and what was the Warring States period?",
+          md: md`In the first millennium BCE, **China** was not one empire. The **Zhou** kings had lost real power and their lands broke into rival states. Historians call 771 to 476 BCE the **Spring and Autumn period** and 475 to 221 BCE the **Warring States period**, when seven large states fought almost constantly with huge armies, until the state of **Qin** conquered the rest in 221 BCE and unified China. It was also the age of Confucius (died 479 BCE), when Chinese thinkers argued about how to govern. **Sun Tzu** ("Master Sun") is said to have been a general serving the king of **Wu**, a state on the lower Yangtze River, around 500 BCE, but little about him can be confirmed, and the text attributed to him was probably compiled later, during the Warring States period. **Lionel Giles** (1875 to 1958), a British scholar at the British Museum, published the classic English translation in 1910.`,
+        },
         {
           kind: "md",
           md: md`### 5. Sun Tzu: a vocabulary for strategy
@@ -98,6 +137,11 @@ const lesson: Lesson = {
 - **Limits:** it is about war. In a ministry or a negotiation, the other side is usually a long-term partner, not an enemy; "deception" in particular does not translate into a repeated professional relationship.
 - **Example:** a contractor who is cornered (a claim rejected in full, penalties applied, public criticism) has every reason to escalate; offering a face-saving settlement is Sun Tzu's "outlet".
 - **Say it well:** "There's an old line from Sun Tzu: leave a surrounded army a way out. If we corner them, they'll fight; if we give them a dignified exit, we'll finish the project."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does Sun Tzu's advice to leave a surrounded army a way out apply to a cornered contractor, and which of his ideas does not transfer to the ministry?",
+          answer: "An opponent with no way out has nothing to lose by fighting, so it escalates; a face-saving exit makes settling its best response. The same logic holds for a contractor facing a full rejection, penalties and public criticism. His line that all warfare is based on deception transfers badly: with long-term partners in a repeated game, deception destroys the trust and reputation that future deals depend on.",
         },
         {
           kind: "flow",
@@ -132,6 +176,11 @@ const lesson: Lesson = {
             { md: md`**Interests:** if the contractor's real problem is cash flow, paying an agreed amount within 30 days may let the ministry settle nearer the bottom of the zone, because speed is worth more to the contractor than to the ministry.` },
           ],
           result: md`A settlement between 0.95 m and 1.25 m beats the dispute for both sides, and the midpoint 1.10 m is the natural fair point. In a real public contract, any settlement goes through the ministry's legal, financial and audit approvals; the numbers tell you whether to seek one, not how to approve it.`,
+        },
+        {
+          kind: "explain",
+          prompt: "In the contractor-claim example, why is the ZOPA exactly as wide as the two sides' combined dispute costs, and what does that tell you about going to dispute?",
+          answer: "Both sides expect the same award (1.1 m), so without process costs their reservation prices would meet at one point and settling would gain nothing. Each side's own costs (0.15 m) push the ministry's ceiling up and the contractor's floor down, opening a 0.30 m gap. That gap is value that settling saves and fighting destroys, so when both sides agree on the likely outcome, a dispute mostly hands money to the process.",
         },
         {
           kind: "worked",
@@ -375,12 +424,15 @@ Most family negotiations are long repeated games with strong relationships. Inte
     { id: "pl06-l04-f3", front: "Reservation price", back: "The worst deal you would still accept; set by your BATNA. Keep it private.", concepts: ["pl06.zopa"] },
     { id: "pl06-l04-f4", front: "ZOPA", back: "Zone of possible agreement: the overlap between both sides' reservation prices. No overlap, no rational deal (on that issue alone).", concepts: ["pl06.zopa"] },
     { id: "pl06-l04-f5", front: "Interests vs positions", back: "Position: what they demand. Interest: why. The orange story: one wanted the juice, the other the peel.", concepts: ["pl06.interests-positions"] },
-    { id: "pl06-l04-f6", front: "Fisher and Ury's four principles", back: "People vs problem; interests not positions; options for mutual gain; objective criteria.", concepts: ["pl06.interests-positions"] },
+    { id: "pl06-l04-f6", front: "Fisher and Ury: what to insist on when a price is disputed", back: "Objective criteria: contract rates, market quotes, precedent.", concepts: ["pl06.interests-positions"] },
     { id: "pl06-l04-f7", front: "Nash bargaining solution", back: md`Each gets its BATNA plus half the surplus; for price: $P^{*} = (r_s + r_b)/2$. Nash, *Econometrica*, 1950.`, concepts: ["pl06.nash-bargaining"] },
     { id: "pl06-l04-f8", front: "Rubinstein (1982)", back: "In alternating-offer bargaining, the more patient side gets the bigger share. Deadlines and cash pressure weaken you.", concepts: ["pl06.nash-bargaining"] },
     { id: "pl06-l04-f9", front: "Sun Tzu: win without fighting", back: "\"Supreme excellence consists in breaking the enemy's resistance without fighting.\" (Giles, chapter III)", concepts: ["pl06.sun-tzu"] },
     { id: "pl06-l04-f10", front: "Sun Tzu: the outlet", back: "\"When you surround an army, leave an outlet free. Do not press a desperate foe too hard.\" (Giles, chapter VII): the face-saving exit.", concepts: ["pl06.sun-tzu"] },
     { id: "pl06-l04-f11", front: "The Art of War: origin", back: "Attributed to Sun Tzu (Sun Wu), traditionally late 6th century BCE; scholars date the text to the Warring States period. Giles translation, 1910.", concepts: ["pl06.sun-tzu"] },
+    { id: "pl06-l04-f12", front: "Why does a better BATNA give you more negotiating power?", back: "You can credibly walk away, so the other side must offer more than your alternative to close the deal.", concepts: ["pl06.batna"] },
+    { id: "pl06-l04-f13", front: "How did China's Warring States period, the setting of The Art of War, end?", back: "In 221 BCE, when the state of Qin conquered its rivals and unified China.", concepts: ["pl06.sun-tzu"] },
+    { id: "pl06-l04-f14", front: "At the ministry, what does your BATNA analysis become on paper?", back: "The justification memo: a settlement of X is below our expected cost of dispute of Y, using contract rates as objective criteria.", concepts: ["pl06.batna"] },
   ],
 };
 
