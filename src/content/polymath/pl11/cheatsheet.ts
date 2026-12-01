@@ -61,6 +61,18 @@ const cheatSheet = md`# PL11 Using ideas well in conversation: cheat sheet
 | **Goodhart + Campbell + cobra** | Several measures, verified; a reward can create the problem it pays to remove |
 | **Janet's law + peak-end** | Add novelty; design the peaks and the ending |
 
+## Cross-field combinations (knowledge plus a tool)
+
+| Pair | Combined insight |
+|---|---|
+| **History + incentives** (rentier state) | Who pays whom? Oil instead of taxes changes the bargain; Kuwait's parliament shows the limit |
+| **Entropy + stocks and flows** | Wear is physical and constant; maintenance is the inflow; cuts show up after a delay |
+| **Money + game theory** (bank run) | Two equilibria; a believed guarantee keeps everyone waiting (Diamond and Dybvig 1983) |
+| **Growth + S-curve + Amara** | Slower than hype next year, bigger than sceptics in ten; ask the rate and the ceiling (rule of 70) |
+
+- **Historical analogy test** (Neustadt and May 1986): list likenesses and differences; known, unclear, presumed. One case is a warning, many cases are a base rate.
+- **Metaphor or mechanism?** Entropy in an inverter is mechanism; "entropy" in an office is metaphor. Metaphors explain, only mechanisms predict.
+
 - **Timebox arithmetic:** each minor task gets (total hours minus protected hours minus buffer) divided by the number of minor tasks. Example: (40 minus 24 minus 4) / 8 = 1.5 h.
 
 ## Honesty checks
@@ -86,6 +98,24 @@ const cheatSheet = md`# PL11 Using ideas well in conversation: cheat sheet
 | **Ministry** | Goodhart, Pareto, Brooks, Chesterton's fence, second order, repeated games, BATNA | Agree with the goal, mechanism, proposal; names rarely |
 | **Diwaniya** | Survivorship, incentives, commons, asabiyyah, base rates, steelmanning | Questions, not corrections; never correct an elder publicly |
 | **Investors** | Base rates, expected value and ruin, anchoring, BATNA, signalling | Numbers, honest evidence strength, never bluff |
+
+## Part 2 of the map: the knowledge modules
+
+| Module | Reach for it when... |
+|---|---|
+| **12 World history to 1900** | "Why the West won", rise and fall of empires, inventions that changed everything |
+| **13 Modern world** | The news needs a backstory; "this is 1914" or "this is Munich" |
+| **14 Arab and Islamic world** | Arab history in the diwaniya; Kuwait from pearls to oil; the rentier state |
+| **15 Physics** | Energy claims (first and second law, Carnot), "quantum" and "entropy" used loosely |
+| **16 Life and the brain** | Genes and environment, vaccines and trials, brain myths |
+| **17 Mathematics** | Growth rates and doubling, averages, proof, correlation |
+| **18 Technology and AI** | S-curves, Amara, Moore, what LLMs can and cannot do |
+| **19 Politics** | Legitimacy, separation of powers, great-power rivalry |
+| **20 Money** | Inflation, bank runs, Dutch disease, sovereign funds |
+| **21 Language and culture** | Arabic, art, buildings, the power and abuse of story |
+| **22 Meaning and belief** | Religions described fairly, meaning, happiness research, everyday ethics |
+| **23 Health** | Sleep, exercise, diet claims (relative vs absolute risk), stress |
+| **24 Law** | Hammurabi to Rome, Islamic law, common vs civil law, Rawls and Nozick |
 
 ## Keep it alive
 

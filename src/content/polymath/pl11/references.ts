@@ -11,6 +11,7 @@ const references: Reference[] = [
   { id: "pl11-r8", title: "A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management and Business (USC Business School talk, 1994), in Poor Charlie's Almanack", publisher: "Charles T. Munger, ed. Peter D. Kaufman; Stripe Press edition", date: "2023", url: "https://press.stripe.com/", type: "guide", note: "The latticework of mental models. Publisher root URL.", unverified: true },
   { id: "pl11-r9", title: "The misunderstood limits of folk science: an illusion of explanatory depth", publisher: "Leonid Rozenblit and Frank Keil, Cognitive Science (Wiley)", date: "2002", url: "https://onlinelibrary.wiley.com/", type: "academic", note: "The illusion of explanatory depth. Publisher root URL.", unverified: true },
   { id: "pl11-r10", title: "Intuition Pumps and Other Tools for Thinking", publisher: "Daniel C. Dennett, W. W. Norton", date: "2013", url: "https://wwnorton.com/", type: "guide", note: "Rapoport's rules for criticising an opponent's view. Publisher root URL.", unverified: true },
+  { id: "pl11-r11", title: "Thinking in Time: The Uses of History for Decision-Makers", publisher: "Richard E. Neustadt and Ernest R. May, Free Press", date: "1986", url: "https://www.simonandschuster.com/", type: "guide", note: "The likenesses-and-differences test for historical analogies, from case studies of American decisions. Publisher root URL (Free Press is now an imprint of Simon & Schuster).", unverified: true },
 ];
 
 export default references;

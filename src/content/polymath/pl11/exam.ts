@@ -122,6 +122,21 @@ So rather than stopping it, could we make it lighter? Thirty minutes instead of 
     concepts: ["pl11.integrated-use", "pl11.model-combination", "pl11.story-first"],
     difficulty: 3,
   },
+  {
+    id: "pl11-x10",
+    type: "multi",
+    prompt: "Which pairings of a situation with ideas from the wider map (modules 12 to 24) are sound? (Select all that apply.)",
+    options: [
+      "A friend says a new diet 'halves cancer risk': relative versus absolute risk (health, module 23) with confounders (evidence, module 8).",
+      "A consultant says AI will replace half the ministry's staff next year: the S-curve and Amara's law (technology, module 18), plus the limits of language models.",
+      "A rumour that a bank is in trouble spreads on WhatsApp: the bank run as a coordination game (money, module 20, with game theory, module 6).",
+      "A colleague says the left brain is logical and the right brain creative, so engineers cannot paint: Weber's types of legitimate authority (politics, module 19).",
+    ],
+    answer: [0, 1, 2],
+    explanation: md`The last claim is a neuromyth (module 16), not a question about the state. The first three each join a knowledge module to a thinking tool: risk and evidence, growth curves and timing, money and coordination.`,
+    concepts: ["pl11.wider-map", "pl11.cross-field-combination"],
+    difficulty: 2,
+  },
 ];
 
 export default exam;

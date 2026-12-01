@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "The review map and integrated scenarios",
   summary:
     "Every idea in the track on one map, organised by field, with the situation that calls for it. Two last ideas that keep you honest when you use them (the illusion of explanatory depth and Rapoport's rules), then three integrated scenarios: a KPI proposal at the ministry, a subsidy debate in a diwaniya and a pushy investor, and a final challenge in which you produce a two-minute contribution.",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "Find the idea by field and situation, check that you can explain its mechanism step by step, and restate the other side fairly before you disagree.",
+  apply:
+    "This week, before one meeting or diwaniya, pick the row of the review map that fits the likely topic and pick one idea from it. Explain its mechanism aloud to yourself in under a minute; if you stall, use it only as a question.",
   objectives: [
     "You can locate any idea from the track by field and name the situation that calls for it.",
     "You can test your own understanding of an idea with the explanatory-depth check before using it.",
@@ -15,7 +19,7 @@ const lesson: Lesson = {
   concepts: [
     { id: "pl11.explanatory-depth", name: "Illusion of explanatory depth", description: "People think they understand how things work much better than they do until asked to explain the mechanism step by step (Rozenblit and Keil, 2002).", competency: "pl-psychology", related: ["pl11.rapoport-rules", "pl11.integrated-use"] },
     { id: "pl11.rapoport-rules", name: "Rapoport's rules", description: "Before criticising: restate the other view so well its holder would thank you, list points of agreement, mention what you learned, and only then rebut (Dennett, 2013, after Anatol Rapoport).", competency: "pl-society", related: ["pl11.explanatory-depth", "pl11.integrated-use"] },
-    { id: "pl11.review-map", name: "Review map of the track", description: "The track's ideas organised by field (thinking, probability, biases, time, economics, strategy, systems, science, people, philosophy) with the kind of situation that calls for each.", competency: "pl-thinking", related: ["pl11.integrated-use"] },
+    { id: "pl11.review-map", name: "Review map of the track", description: "The track's ideas organised by field (thinking, probability, biases, time, economics, strategy, systems, science, people, philosophy, and in lesson 4 history, the Arab and Islamic world, physics, life, mathematics, technology, politics, money, culture, belief, health and law) with the kind of situation that calls for each.", competency: "pl-thinking", related: ["pl11.integrated-use"] },
     { id: "pl11.integrated-use", name: "Integrated use of ideas", description: "In a live situation: read the room, classify the problem, choose and combine two ideas, check your understanding and their evidence, then contribute story first with a proposal and a caveat.", competency: "pl-thinking", related: ["pl11.review-map", "pl11.explanatory-depth", "pl11.rapoport-rules"] },
   ],
   sections: [
@@ -31,7 +35,9 @@ const lesson: Lesson = {
         },
         {
           kind: "md",
-          md: md`### The review map
+          md: md`### The review map, part 1: the thinking tools
+
+This table covers the eleven modules that teach ways of thinking. Lesson 4 adds part 2: the thirteen knowledge modules (history, science, society), which give these tools something to work on.
 
 | Field (module) | Ideas | Reach for them when... |
 |---|---|---|
@@ -45,7 +51,13 @@ const lesson: Lesson = {
 | **Science and argument** (8) | Ibn al-Haytham and experiment; falsifiability (Popper) and the Duhem-Quine problem; paradigm shifts (Kuhn); correlation vs causation, confounders and Simpson's paradox; Bradford Hill considerations; replication crisis and the positive predictive value of a finding; Occam in depth; Hitchens's razor; Sagan standard; Brandolini's law; Sturgeon's law; steelmanning vs strawmanning; fallacies (ad hominem, false dilemma, slippery slope, appeal to authority, motte-and-bailey) | Someone makes a claim, cites a study, or argues badly (or you do) |
 | **People and influence** (9) | Cialdini's seven principles (reciprocity, commitment, social proof, authority, liking, scarcity, unity) and honest influence; Benjamin Franklin effect; Dunbar's number (debated); Matthew effect; Pygmalion and Golem effects; Maslow's hierarchy (weak evidence); Overton window; pluralistic ignorance; bystander effect (2019 reanalysis); spotlight effect | Persuading, leading, being persuaded, group behaviour |
 | **Philosophy and wisdom** (10) | Stoicism: dichotomy of control, judgements not events, the obstacle becomes the way, premeditatio malorum; Socratic method and Socratic ignorance; Aristotle's golden mean, practical wisdom and virtue by habit; Confucius on rectifying names; al-Ghazali's doubt and causation as habit; Ibn Rushd; Ibn Khaldun's asabiyyah and the dynastic cycle; Hume's is-ought gap; Kant, utilitarianism and the trolley problem; antifragility; Pascal's wager | Values, "should we?", stress and setbacks, institutions rising and falling |
-| **Using ideas well** (11) | Story first, name second; curse of knowledge; Grice's maxims; narrative transportation; concreteness effect; information gap; law of the instrument; "all models are wrong"; foxes and hedgehogs; explanatory depth; Rapoport's rules | Any time you are about to use one of the above |`,
+| **Using ideas well** (11) | Story first, name second; curse of knowledge; Grice's maxims; narrative transportation; concreteness effect; information gap; law of the instrument; "all models are wrong"; foxes and hedgehogs; explanatory depth; Rapoport's rules; historical analogies (likenesses and differences); metaphor versus mechanism; cross-field combinations | Any time you are about to use one of the above, or one from part 2 |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Rozenblit, Keil and Fernbach?",
+          md: md`**Frank Keil** is an American cognitive scientist at Yale University who studies how children and adults understand causes: why things happen and how they work. **Leonid Rozenblit** was his doctoral student. Their 2002 studies came just as the internet and search engines were becoming part of daily life, making it easier than ever to feel informed without having worked anything out. **Philip Fernbach**, a cognitive scientist at the University of Colorado, took the idea into politics in 2013, at a time of sharp polarisation in the United States over issues such as health care, and later wrote *The Knowledge Illusion* (2017) with Steven Sloman. It matters because it is the test you run on yourself before using any idea from the map.`,
         },
         {
           kind: "md",
@@ -60,6 +72,17 @@ const lesson: Lesson = {
 - **Say it well (to someone else):** "I'm curious how that would work, step by step. Walk me through it?" A genuine question, not a trap.`,
         },
         {
+          kind: "explain",
+          prompt: "In Fernbach's 2013 study, why did asking people to explain how a policy would work lower their confidence, while asking them for their reasons did not?",
+          answer: "Giving reasons lets you repeat what you already believe, so it feels like understanding and can even strengthen the view. Explaining how a policy works forces you through the causal chain step by step, and that is where the gaps appear: you discover you do not know what happens between the law being passed and the result. Seeing the gaps makes you less sure, which is why the same question is a useful, gentle tool with other people.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Daniel Dennett and Anatol Rapoport?",
+          md: md`**Daniel Dennett** (1942 to 2024) was an American philosopher at Tufts University near Boston, known for books on the mind, consciousness and evolution, and for many sharp public debates. **Anatol Rapoport** (1911 to 2007) was born in the Russian Empire, moved to the United States as a boy, trained as a concert pianist and then as a mathematician. During the Cold War he worked on game theory and peace research, at the University of Michigan and later in Toronto, and opposed the nuclear arms race. In 1980 his very short program, tit-for-tat, won Robert Axelrod's computer tournament on the prisoner's dilemma (module 6). Dennett credited these rules for arguing fairly to him. It matters because the man who showed that "nice but firm" wins repeated games also gave the rules for disagreeing without making enemies.`,
+        },
+        {
           kind: "md",
           md: md`### Honesty check 2: Rapoport's rules
 
@@ -70,6 +93,11 @@ const lesson: Lesson = {
 - **Limits:** with someone arguing in bad faith, or when time is short, compress it: one sentence of restatement, one point of agreement, one question.
 - **Example:** below, in the diwaniya.
 - **Say it well:** "Let me check I've understood you: ... Is that fair? I agree with you on ... Where I see it differently is ..."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does restating the other person's view first make a disagreement smaller and clearer rather than making your own case weaker?",
+          answer: "A fair restatement shows you have understood, so the other person stops defending and starts listening. It also checks that you are not attacking a strawman, and saying where you agree removes the parts that were never really in dispute. What is left is the real disagreement, stated precisely, and your counter-point lands on that instead of being lost in a general argument about who is right.",
         },
         {
           kind: "callout",
@@ -83,6 +111,12 @@ const lesson: Lesson = {
       layer: "applied",
       title: "Putting it together",
       blocks: [
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was William Stanley Jevons?",
+          md: md`**William Stanley Jevons** (1835 to 1882) was an English economist and logician. In 1865 Britain was the world's leading industrial power: its factories, railways and steamships all ran on coal, and people worried about what would happen when the coal ran out. In *The Coal Question* he argued that more efficient steam engines would not save coal: by making coal power cheaper, they would open new uses and raise total consumption. He later became one of the founders of marginal thinking in economics (module 5). It matters here because a guest in the diwaniya scenario invokes his "famous law", and you need to know its real strength.`,
+        },
         {
           kind: "worked",
           mode: "worked",
@@ -195,6 +229,7 @@ I should say I'm not sure of the full history of the rule; could someone who was
         { kind: "xref", to: "pl10-l03", note: "Ibn Khaldun's asabiyyah and the dynastic cycle, for diwaniya conversations on history." },
         { kind: "xref", to: "pl03-l01", note: "Anchoring and availability." },
         { kind: "xref", to: "pl09-l01", note: "Cialdini's principles of influence." },
+        { kind: "xref", to: "pl11-l04", note: "Part 2 of the review map: history, science and society, with cross-field scenarios." },
         { kind: "sources", refs: ["pl11-r9", "pl11-r10"] },
       ],
     },
@@ -362,14 +397,17 @@ I should say I'm not sure of the full history of the rule; could someone who was
   flashcards: [
     { id: "pl11-l03-f1", front: "Illusion of explanatory depth", back: "We think we understand mechanisms far better than we do until we explain them step by step (Rozenblit and Keil, 2002).", concepts: ["pl11.explanatory-depth"] },
     { id: "pl11-l03-f2", front: "Explanatory depth: the question to ask someone else", back: "\"How would that work, step by step? Walk me through it.\" (Genuinely curious, not a trap.)", concepts: ["pl11.explanatory-depth"] },
-    { id: "pl11-l03-f3", front: "Rapoport's rules (four steps)", back: "Restate so well they thank you; list agreements; say what you learned; only then rebut. Dennett, 2013.", concepts: ["pl11.rapoport-rules"] },
+    { id: "pl11-l03-f3", front: "Rapoport's rules: the first step, before any criticism", back: "Restate the other view so well that its holder says 'I wish I'd put it that way'.", concepts: ["pl11.rapoport-rules"] },
     { id: "pl11-l03-f4", front: "Rapoport compressed for a meeting or majlis", back: "One sentence of restatement, one sincere point of agreement, one question.", concepts: ["pl11.rapoport-rules"] },
-    { id: "pl11-l03-f5", front: "Ministry: first ideas from the map", back: "Goodhart and Campbell, Pareto, Brooks, Chesterton's fence, second-order thinking, repeated games, BATNA.", concepts: ["pl11.review-map"] },
-    { id: "pl11-l03-f6", front: "Diwaniya: first ideas and delivery", back: "Survivorship, incentives, commons, asabiyyah, base rates, steelmanning. Questions, not corrections.", concepts: ["pl11.review-map"] },
-    { id: "pl11-l03-f7", front: "Investors: first ideas and delivery", back: "Base rates, survivorship, expected value and ruin, anchoring, BATNA, signalling. Numbers, honesty, no bluffing.", concepts: ["pl11.review-map"] },
+    { id: "pl11-l03-f5", front: "Ministry meeting: three first ideas to reach for from the review map", back: "Goodhart's law, Chesterton's fence, repeated games.", concepts: ["pl11.review-map"] },
+    { id: "pl11-l03-f6", front: "Diwaniya: how should an idea from the map be delivered?", back: "As a question, not a correction; never correct an elder in public.", concepts: ["pl11.review-map"] },
+    { id: "pl11-l03-f7", front: "Investor meeting: three first ideas to reach for from the review map", back: "Base rates, survivorship bias, expected value with ruin avoidance.", concepts: ["pl11.review-map"] },
     { id: "pl11-l03-f8", front: "Removing a rule: the pair", back: "Chesterton's fence (why is it there?) plus second-order thinking (and then what?).", concepts: ["pl11.integrated-use"] },
     { id: "pl11-l03-f9", front: "How many ideas per contribution?", back: "One or two. The rest inform your thinking silently.", concepts: ["pl11.integrated-use"] },
-    { id: "pl11-l03-f10", front: "How to review the map", back: "Spaced: tomorrow, in three days, in a week, in a month. Use one idea a week in a real conversation.", concepts: ["pl11.review-map"] },
+    { id: "pl11-l03-f10", front: "How to review the map", back: "On a spaced schedule, with gaps that grow (tomorrow, then about three days, a week, a month).", concepts: ["pl11.review-map"] },
+    { id: "pl11-l03-f11", front: "Rapoport's rules: why agree before you disagree?", back: "People listen when they feel understood, and agreeing first shrinks the dispute to its real core.", concepts: ["pl11.rapoport-rules"] },
+    { id: "pl11-l03-f12", front: "Illusion of explanatory depth: when is it weakest?", back: "For facts and procedures, and for real experts inside their own field; it is strongest for causal mechanisms.", concepts: ["pl11.explanatory-depth"] },
+    { id: "pl11-l03-f13", front: "Rapoport's rules: who named them, and after whom?", back: "The philosopher Daniel Dennett (2013), after the game theorist Anatol Rapoport.", concepts: ["pl11.rapoport-rules"] },
   ],
 };
 

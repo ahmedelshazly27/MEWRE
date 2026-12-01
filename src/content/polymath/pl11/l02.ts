@@ -5,12 +5,16 @@ const lesson: Lesson = {
   title: "Choosing the right model, and combining models",
   summary:
     "Knowing many ideas is not the same as using the right one. Four ideas about models themselves (the law of the instrument, 'all models are wrong', the fox and the hedgehog, and Munger's latticework), a 2x2 for choosing a family of models from the shape of the situation, and six combinations that are stronger than either idea alone, starting with Pareto plus Parkinson for your own week.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Let the shape of the situation choose the model, use two that cover each other's blind spots (often from different fields), and say where each one breaks.",
+  apply:
+    "Pick one live problem at work this week. Answer the two questions (do others react? does it repeat?), list two candidate models, and write a three-sentence recommendation that combines them and states one limit.",
   objectives: [
     "You can classify a situation by two questions (do other players react? does it repeat?) and pick the family of models that fits.",
     "You can explain why one favourite model misleads (law of the instrument) and what Tetlock's forecasting research says about foxes and hedgehogs.",
     "You can combine two models into one practical recommendation, for example Pareto with Parkinson for time, or game theory with incentives for contractors.",
-    "You can state the limits of a model before someone else does.",
+    "You can state the limits of a model before someone else does, and combine an idea from a knowledge module (history, physics, money) with one from a thinking module.",
   ],
   concepts: [
     { id: "pl11.law-of-instrument", name: "Law of the instrument (Maslow's hammer)", description: "Over-reliance on a familiar tool or model: 'give a small boy a hammer and everything needs pounding' (Kaplan, 1964); 'if the only tool you have is a hammer...' (Maslow, 1966).", competency: "pl-thinking", related: ["pl11.latticework-selection", "pl11.fox-hedgehog"] },
@@ -25,10 +29,31 @@ const lesson: Lesson = {
       title: "Ideas about ideas: four rules for using models",
       blocks: [
         {
+          kind: "timeline",
+          title: "Ideas about models, from Archilochus to Tetlock",
+          events: [
+            { year: -650, label: "Archilochus: the fox and the hedgehog", detail: md`Approximate: he lived in the seventh century BCE.` },
+            { year: 1953, label: "Isaiah Berlin's essay The Hedgehog and the Fox" },
+            { year: 1964, label: "Kaplan: the boy with the hammer" },
+            { year: 1966, label: "Maslow: if the only tool you have is a hammer" },
+            { year: 1975, label: "Brooks's The Mythical Man-Month" },
+            { year: 1976, label: "Box: all models are wrong" },
+            { year: 1994, label: "Munger's latticework talk at USC" },
+            { year: 2005, label: "Tetlock's Expert Political Judgment" },
+          ],
+          caption: "One line of Greek poetry and a handful of twentieth-century thinkers: the rules for using models are older and simpler than the models themselves.",
+        },
+        {
           kind: "callout",
           tone: "why",
           title: "Why this matters for you",
           md: md`You enjoy named laws, which is exactly the risk: the newest or favourite idea starts to appear everywhere. In a ministry review or an investor meeting, the person who reaches for the right model, says where it stops working and combines it with a second one sounds like a senior thinker. The person who applies Pareto to everything sounds like someone who has just read a book.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Abraham Kaplan and Abraham Maslow?",
+          md: md`**Abraham Kaplan** (1918 to 1993) was an American philosopher, born in Odessa in the Russian Empire, who taught at universities including UCLA and the University of Michigan. In the 1960s American social science was booming: new survey methods, statistics and the first computers promised to make the study of society as rigorous as physics. His book *The Conduct of Inquiry* (1964) warned researchers against choosing a method because they happened to know it, which is where his boy with a hammer comes from. **Abraham Maslow** (1908 to 1970) was an American psychologist, best known for the hierarchy of needs (module 9) and for "humanistic psychology". In *The Psychology of Science* (1966) he criticised narrow scientific habits, and gave the hammer line its famous form. It matters because both were warning experts, not beginners.`,
         },
         {
           kind: "md",
@@ -43,6 +68,12 @@ const lesson: Lesson = {
 - **Say it well:** "I keep reaching for the same explanation; let me check it's not just my favourite hammer."`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who was George Box?",
+          md: md`**George E. P. Box** (1919 to 2013) was a British statistician. During the Second World War (1939 to 1945) he worked as a chemist for the British Army on defences against poison gas, had to analyse experiments with no statistical training, and taught himself. After the war he moved into statistics and later to the United States, where in 1960 he founded the statistics department at the University of Wisconsin. His working life was spent designing experiments and models for real industrial processes, such as chemical plants. It matters because "all models are wrong" comes from someone who built and relied on models every day: it is advice on how to use them, not a dismissal of them.`,
+        },
+        {
           kind: "md",
           md: md`### 2. All models are wrong, but some are useful
 
@@ -55,6 +86,12 @@ const lesson: Lesson = {
 - **Say it well:** "It's a simplification, but a useful one here, as long as we remember it assumes X."`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Archilochus, Isaiah Berlin and Philip Tetlock",
+          md: md`**Archilochus** was a Greek soldier-poet of the seventh century BCE from the island of Paros, when Greece was a patchwork of small, rival city-states; only fragments of his poems survive, one of them the line about the fox and the hedgehog. **Isaiah Berlin** (1909 to 1997), born in Riga, then part of the Russian Empire, came to Britain as a boy after the Russian Revolution and became an Oxford philosopher and historian of ideas. His 1953 essay used the line to describe **Tolstoy**, the Russian author of *War and Peace*, as a fox who wished he were a hedgehog. **Philip Tetlock** (born 1954) is a Canadian-American psychologist who began collecting expert forecasts in the 1980s, in the last years of the Cold War, when experts on all sides were confidently predicting events that then went otherwise, not least the collapse of the Soviet Union.`,
+        },
+        {
           kind: "md",
           md: md`### 3. Foxes and hedgehogs
 
@@ -65,6 +102,17 @@ const lesson: Lesson = {
 - **Limits:** hedgehogs make bold, memorable calls and are sometimes spectacularly right; in a debate a single clear theory can sound more convincing than a fox's "on the other hand".
 - **Example:** asked whether electricity demand in Kuwait will fall when tariffs rise, the hedgehog says "prices always win"; the fox mentions price response, subsidies, heat, population growth and efficiency standards, and gives a range.
 - **Say it well:** "I'd look at it from two or three angles before betting on one."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why did fox-like experts forecast better than hedgehogs in Tetlock's study, and why can a hedgehog still win the argument in a meeting?",
+          answer: "Real events come from several mechanisms at once. A fox weighs several models, notices when the evidence turns against one of them and updates, so his errors are smaller and he is better calibrated. A hedgehog fits everything to one theory and explains away misses, so he is confidently wrong more often. But in a meeting a single clear story sounds decisive, while 'on the other hand' sounds weak, which is why the fox must still say his view simply.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Charlie Munger?",
+          md: md`**Charlie Munger** (1924 to 2023) was an American lawyer turned investor and, for about half a century, **Warren Buffett's** partner at **Berkshire Hathaway**, a holding company in Omaha, Nebraska, that grew into one of the largest companies in the world. He was famous for blunt, wide-ranging talks drawing on psychology, biology and physics as much as on finance. In 1994, to students at the business school of the University of Southern California, he argued that a modest number of big models from different disciplines carries most of the weight in good judgement. It matters because the whole Polymath track is built on that idea, and this lesson adds the missing habit: choosing among the models.`,
         },
         {
           kind: "md",
@@ -89,7 +137,7 @@ const lesson: Lesson = {
             { label: "Probability and decisions", detail: "Base rates and Bayes, expected value, survivorship, black swans, sunk cost, Pareto, biases (modules 2, 3, 5)." },
             { label: "One-shot strategy", detail: "Payoff matrix, dominant strategy, Nash equilibrium, BATNA, anchoring, signalling, credible commitment (modules 3, 6)." },
           ],
-          caption: "Start here, then pick two or three candidates from the cell. Values questions (should we?) add module 10; questions about evidence (is it true?) add module 8.",
+          caption: "Start here, then pick two or three candidates from the cell. Values questions (should we?) add modules 10 and 22; questions about evidence (is it true?) add modules 8 and 17; for the background a situation sits in, add the history and science modules (lesson 4).",
         },
         {
           kind: "md",
@@ -104,7 +152,23 @@ Two models combine well when **one explains what matters and the other explains 
 | **Base rates + survivorship bias** | Start from how often things like this succeed, and check whether your sample only contains survivors. | Investor claims; "every successful X did Y"; supplier references |
 | **Chesterton's fence + second-order thinking** | Before removing a rule, find out why it exists (Chesterton), then ask what happens next and after that once it is gone (second order). | Changing a procedure; cutting an approval step |
 | **Goodhart + Campbell + cobra effect** | Any single metric under pressure gets gamed or corrupted; a reward can even create the problem it pays to remove. Use several measures and verify. | KPIs, bonuses, contractor dashboards |
-| **Janet's law + peak-end rule** | Years feel shorter as you age partly because fewer are new; memory keeps the peaks and the end. Add novelty and design a good ending. | Holidays, family events, the last day of a project, your own life |`,
+| **Janet's law + peak-end rule** | Years feel shorter as you age partly because fewer are new; memory keeps the peaks and the end. Add novelty and design a good ending. | Holidays, family events, the last day of a project, your own life |
+
+### Cross-field combinations: knowledge plus a thinking tool
+
+The thirteen knowledge modules (history, science, money, law and the rest) give you **mechanisms and cases**; the thinking modules give you **ways to reason about them**. The strongest combinations join one of each. Lesson 4 works through them.
+
+| Combination | The combined insight | Where you use it |
+|---|---|---|
+| **History + incentives** (rentier state, modules 14 and 20, with module 5) | Ask who pays whom. A state funded mainly by oil rather than taxes faces different incentives with its citizens (jobs, subsidies, a large public payroll); history then tests the theory, and Kuwait's elected parliament shows where its strong version fails. | Subsidy and tariff debates; reading any country's politics |
+| **Entropy + stocks and flows** (modules 15 and 7) | Physical equipment degrades by processes that run one way on their own (heat cycling, corrosion, wear), so its condition is a stock that drains all the time; maintenance is the inflow that keeps it level, and cutting it shows up only after a delay. | O&M budgets; ageing plants; "we can skip maintenance this year" |
+| **Money + game theory** (bank runs, modules 20 and 6) | A run is a coordination game with two equilibria: if others keep their deposits, waiting pays; if others run, running pays. A credible guarantee (central bank, deposit insurance) changes the payoffs so the good equilibrium holds. | Banks, and any shared confidence: a supplier rumour, a team losing faith in a project |
+| **Exponential growth + S-curves + Amara's law** (modules 17 and 18) | Early adoption looks slow, so people overestimate the next year and underestimate the next decade; then growth compounds; then it bends toward a ceiling. Forecast with a curve and a named ceiling, never a straight line. | Solar and EV adoption; startup growth claims; AI hype and AI fear |`,
+        },
+        {
+          kind: "explain",
+          prompt: "What makes two models combine into something stronger than either alone? Use history plus incentives (the rentier state) as your example.",
+          answer: "Two models combine well when one supplies a mechanism and the other covers its blind spot or tests it. The incentives model explains why a state paid by oil rather than taxes might buy consent with jobs and subsidies; on its own it predicts quiet politics everywhere. History supplies the cases that test it: in Kuwait an elected parliament with real powers survived the oil wealth, so the combination says 'the incentive is real, but institutions and history shape what it does', which is more accurate than either part.",
         },
         {
           kind: "callout",
@@ -118,6 +182,12 @@ Two models combine well when **one explains what matters and the other explains 
       layer: "applied",
       title: "Choosing and combining, step by step",
       blocks: [
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Fred Brooks?",
+          md: md`**Fred Brooks** (1931 to 2022) was an American computer scientist. In the 1960s he managed IBM's **System/360** family of computers and its operating system, OS/360, one of the largest software projects of its time; the software ran late and over budget even as IBM added more and more programmers. He later founded the computer science department at the University of North Carolina and in 1975 drew the lessons in *The Mythical Man-Month*. It matters because his law came from a specific kind of work, software that is hard to split, which is exactly the limit the example below tests.`,
+        },
         {
           kind: "worked",
           mode: "worked",
@@ -214,6 +284,11 @@ One limit: this assumes there are at least two qualified contractors in Kuwait f
         { kind: "xref", to: "pl04-l02", note: "Parkinson's law, Hofstadter's law and the planning fallacy." },
         { kind: "xref", to: "pl06-l02", note: "Repeated games and tit-for-tat: why the long-term contractor relationship changes the game." },
         { kind: "xref", to: "pl07-l03", note: "Brooks's law and its limits, from the worked example." },
+        { kind: "xref", to: "pl14-l05", note: "The rentier state and Kuwait's history, for the history plus incentives combination." },
+        { kind: "xref", to: "pl15-l02", note: "Entropy and the second law, and where entropy is only a metaphor." },
+        { kind: "xref", to: "pl20-l01", note: "Bank runs and the lender of last resort, for the money plus game theory combination." },
+        { kind: "xref", to: "pl18-l03", note: "S-curves of adoption and Amara's law." },
+        { kind: "xref", to: "pl11-l04", note: "The cross-field combinations worked through in full." },
         { kind: "sources", refs: ["pl11-r6", "pl11-r7", "pl11-r8"] },
       ],
     },
@@ -297,14 +372,18 @@ One limit: this assumes there are at least two qualified contractors in Kuwait f
   flashcards: [
     { id: "pl11-l02-f1", front: "Law of the instrument", back: "If the only tool you have is a hammer, everything looks like a nail. Kaplan (1964), Maslow (1966).", concepts: ["pl11.law-of-instrument"] },
     { id: "pl11-l02-f2", front: "All models are wrong...", back: "...but some are useful. George Box (1976 paper; full phrase 1987 with Draper). Ask: useful here? where does it break?", concepts: ["pl11.all-models-wrong"] },
-    { id: "pl11-l02-f3", front: "Fox vs hedgehog", back: "Fox knows many things, hedgehog one big thing (Archilochus, Berlin 1953). Tetlock (2005): foxes forecast better.", concepts: ["pl11.fox-hedgehog"] },
+    { id: "pl11-l02-f3", front: "Fox vs hedgehog: what did Tetlock's long study of expert forecasts (2005) find?", back: "Fox-like experts (many models, self-critical, updating) forecast better than hedgehogs organised around one big theory.", concepts: ["pl11.fox-hedgehog"] },
     { id: "pl11-l02-f4", front: "The two questions for choosing a model family", back: "Do other players react to my move? Is it one-off or repeated?", concepts: ["pl11.latticework-selection"] },
     { id: "pl11-l02-f5", front: "Players react + repeated: reach for", back: "Incentives (Goodhart, Campbell, cobra), repeated games and reputation (tit-for-tat), commons and Ostrom.", concepts: ["pl11.latticework-selection"] },
-    { id: "pl11-l02-f6", front: "Nobody reacts + one-off: reach for", back: "Base rates and Bayes, expected value, survivorship, black swans, sunk cost.", concepts: ["pl11.latticework-selection"] },
+    { id: "pl11-l02-f6", front: "Nobody reacts + one-off: reach for", back: "Base rates (with Bayes), expected value, survivorship bias.", concepts: ["pl11.latticework-selection"] },
     { id: "pl11-l02-f7", front: "Pareto + Parkinson", back: "Protect time for the vital few; timebox the rest, because small tasks expand to fill whatever time they get.", concepts: ["pl11.model-combination"] },
     { id: "pl11-l02-f8", front: "Game theory + incentives", back: "The payoff matrix predicts behaviour; incentive design changes the payoffs so cooperation becomes the best move.", concepts: ["pl11.model-combination"] },
-    { id: "pl11-l02-f9", front: "Brooks's law and its limit", back: "Adding people to a late software project makes it later (1975). Applies where work is hard to split; less where it divides easily.", concepts: ["pl11.all-models-wrong"] },
+    { id: "pl11-l02-f9", front: "Brooks's law: when does it fail?", back: "When the work divides easily into independent pieces, such as installing PV modules in separate blocks.", concepts: ["pl11.all-models-wrong"] },
     { id: "pl11-l02-f10", front: "When two models disagree", back: "Say so, and say what evidence would decide between them. It is usually the most useful part of the discussion.", concepts: ["pl11.model-combination"] },
+    { id: "pl11-l02-f11", front: "Fox and hedgehog: where does the image come from?", back: "A fragment of the Greek poet Archilochus, made famous by Isaiah Berlin's 1953 essay on Tolstoy.", concepts: ["pl11.fox-hedgehog"] },
+    { id: "pl11-l02-f12", front: "Brooks's law (Fred Brooks, 1975)", back: "Adding people to a late software project makes it later, because of ramp-up and coordination costs.", concepts: ["pl11.all-models-wrong"] },
+    { id: "pl11-l02-f13", front: "Why does the law of the instrument hold?", back: "A familiar model is cheap to use and feels like understanding, while the cost of using the wrong one stays invisible.", concepts: ["pl11.law-of-instrument"] },
+    { id: "pl11-l02-f14", front: "Money + game theory: why does deposit insurance stop bank runs?", back: "It changes the payoffs: if your deposit is safe whatever others do, waiting is always best, so nobody needs to run.", concepts: ["pl11.model-combination"] },
   ],
 };
 

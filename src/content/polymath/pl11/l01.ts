@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Story first, name second: bringing an idea into a conversation",
   summary:
     "Why named ideas so often fall flat in conversation, and how to bring them in so they land: five ideas about how listeners understand and remember (the curse of knowledge, Grice's maxims, narrative transportation, the concreteness effect and the information gap), and one method built on them: story, mechanism, name, so what, caveat.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Lead with a story or a puzzle and the mechanism in plain words; the idea's name comes late, lightly or not at all, followed by what it means and its limit.",
+  apply:
+    "In one meeting this week, bring in one idea from the track with the five moves (story, mechanism, name, so what, caveat), saying the name last or not at all. Afterwards, write one line on how the room reacted and one thing you would change.",
   objectives: [
     "You can explain why naming a theory first usually makes a point weaker, using the curse of knowledge and Grice's maxims.",
     "You can bring any idea from the track into a conversation with the five-step method: story, mechanism, name, so what, caveat.",
@@ -38,6 +42,25 @@ const lesson: Lesson = {
 A named idea is a **compression**: "Goodhart's law" stands for a story, a mechanism and a warning. To you, after studying it, the name unpacks instantly. To the listener it is an unfamiliar label that asks them to trust you. Five ideas explain why, and what to do instead.`,
         },
         {
+          kind: "timeline",
+          title: "Where the five ideas come from",
+          events: [
+            { year: 1967, label: "Grice's lectures on conversation at Harvard", detail: md`Published in 1975 as "Logic and Conversation".` },
+            { year: 1971, label: "Paivio's dual coding theory", detail: md`Why concrete words are remembered better.` },
+            { year: 1989, label: "Camerer, Loewenstein and Weber name the curse of knowledge" },
+            { year: 1990, label: "Elizabeth Newton's tapping study at Stanford" },
+            { year: 1994, label: "Loewenstein's information-gap theory of curiosity" },
+            { year: 2000, label: "Green and Brock measure narrative transportation" },
+          ],
+          caption: "All five come from the last sixty years of psychology, linguistics and economics: young ideas, so say their evidence strength honestly.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who named the curse of knowledge, and who tapped the songs?",
+          md: md`In the 1980s most economics still assumed that people are rational and that more information can only help them. **Colin Camerer** and **George Loewenstein**, two Americans who became founders of **behavioural economics** (the study of how real people depart from that model, building on Kahneman and Tversky's work on biases from module 3), ran laboratory experiments with the German economist **Martin Weber**. In 1989 they showed that better-informed traders could not "forget" what they knew when guessing what less-informed traders would think, and called this the curse of knowledge. The same Loewenstein proposed the information-gap theory (idea 5). In 1990 **Elizabeth Newton**, a psychology doctoral student at Stanford University in California, ran the tapping study for her dissertation. It became famous only in 2007, when the brothers **Chip and Dan Heath**, who write on business and communication, retold it in *Made to Stick*.`,
+        },
+        {
           kind: "md",
           md: md`### 1. The curse of knowledge
 
@@ -48,6 +71,12 @@ A named idea is a **compression**: "Goodhart's law" stands for a story, a mechan
 - **Limits:** weaker when you were a beginner yourself recently, or when you watch the listener's face and adjust.
 - **Example:** a PM tells a finance colleague "we're fine, the LD cap is 10 %" and is surprised the colleague still looks worried. He never said what liquidated damages are or what they protect.
 - **Say it well:** "Let me back up a step: I've been inside this for weeks and I may be skipping things."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Paul Grice?",
+          md: md`**H. Paul Grice** (1913 to 1988) was a British philosopher who taught at Oxford for most of his career and moved to the University of California, Berkeley, in 1967. In the 1950s and 1960s Oxford was the centre of **ordinary language philosophy**, which tried to settle old puzzles by looking closely at how people actually use words. Grice asked why we understand far more than is literally said. His own example: a reference letter for a philosophy job that praises only the candidate's excellent English and regular attendance tells the reader "he is not good", without saying it. His answer, given as the William James Lectures at Harvard in 1967, was the cooperative principle. It matters here because it explains why an unneeded theory in a meeting is heard as a message about you.`,
         },
         {
           kind: "md",
@@ -62,6 +91,17 @@ A named idea is a **compression**: "Goodhart's law" stands for a story, a mechan
 - **Say it well:** "I'll keep this to the part that matters for your decision."`,
         },
         {
+          kind: "explain",
+          prompt: "Using the curse of knowledge and Grice's relation maxim, explain why opening with \"That's Goodhart's law\" can make a correct point land worse than never mentioning the law.",
+          answer: "Because of the curse of knowledge, the name unpacks into a story, a mechanism and a warning for you, but it is only a label for the listener, so he receives a verdict without the reasons. Because of the relation maxim, he assumes you raised the theory for a reason; if he cannot see how it helps his decision, he concludes that you wanted to display it or to correct him. The same true point then arrives as a lecture and triggers defensiveness instead of thought.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Green and Brock, and why study stories?",
+          md: md`By the 1990s most research on persuasion, much of it in American psychology departments, studied **arguments**: how strong reasons and credible speakers change minds (for example the "elaboration likelihood model" of Richard Petty and John Cacioppo in the 1980s). Yet people are plainly moved by novels, films and news stories that contain no explicit argument at all. In 1993 the psychologist **Richard Gerrig** described readers as "transported" into a story's world. The American social psychologists **Melanie Green** and **Timothy Brock** built a questionnaire to measure that absorption and showed, in 2000, that the more transported readers were, the more their beliefs moved toward the story. It matters because it explains both the power of a story in a meeting and why it must be followed by honest numbers.`,
+        },
+        {
           kind: "md",
           md: md`### 3. Narrative transportation
 
@@ -72,6 +112,12 @@ A named idea is a **compression**: "Goodhart's law" stands for a story, a mechan
 - **Limits:** a story shows that something **can** happen, not how **often** (base rates, module 2). Sceptical audiences such as investors, auditors and engineers will want the numbers straight after it, and a story used to hide weak numbers is manipulation.
 - **Example:** one concrete account of a plant losing output in a single dust storm makes a room care about soiling; the yearly loss figure then tells them how much.
 - **Say it well:** "Let me give you one example, and then the numbers."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Allan Paivio?",
+          md: md`**Allan Paivio** (1925 to 2016) was a Canadian psychologist at the University of Western Ontario. In the 1950s psychology, especially in North America, was dominated by **behaviourism**, which studied only observable behaviour and treated the mind as a black box; talking about "mental images" was considered unscientific. In the 1960s the **cognitive revolution** brought the mind back as a subject of experiments, and Paivio was one of those who made imagery measurable: across many studies, lists of concrete words (apple, bridge) were recalled better than abstract ones (truth, policy). His book *Imagery and Verbal Processes* (1971) set out dual coding theory to explain why. It matters because it is the research behind "give a concrete example".`,
         },
         {
           kind: "md",
@@ -116,6 +162,11 @@ The five ideas give one rule: **story first, name second, never lecture.** The s
           caption: "If the room already knows the idea, you can start at step 3. If the name adds nothing, skip it: the mechanism does the work.",
         },
         {
+          kind: "explain",
+          prompt: "Why does the name come third in the five moves, after the story and the mechanism, rather than first?",
+          answer: "The story or puzzle opens an information gap and gives the listener a concrete picture, so he wants the answer. The mechanism then does the persuading, because it shows why the thing happens in his own case. By the time the name arrives it labels something he already understands, so it reads as a useful handle rather than an appeal to authority; and if it adds nothing, it can be dropped without losing anything.",
+        },
+        {
           kind: "md",
           md: md`| Instead of (lecture) | Say (conversation) |
 |---|---|
@@ -139,6 +190,12 @@ The five ideas give one rule: **story first, name second, never lecture.** The s
       layer: "applied",
       title: "Rewriting a lecture into a contribution",
       blocks: [
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Charles Goodhart and Marilyn Strathern?",
+          md: md`**Charles Goodhart** (born 1936) is a British economist who spent many years as an adviser at the **Bank of England**. In the mid-1970s Britain had inflation above 20 per cent, and the government and the Bank tried to control it by targeting measures of the money supply. Goodhart observed, in a 1975 paper, that a statistical relationship tends to break down once it is used as a target for control, because banks and borrowers change their behaviour around it. **Marilyn Strathern** (born 1941) is a British social anthropologist at Cambridge, known for fieldwork in Papua New Guinea. In 1997, writing about the new audits and rankings of British universities, she gave the idea its popular wording: "When a measure becomes a target, it ceases to be a good measure." It matters because the worked example below misattributes that sentence, as most people do.`,
+        },
         {
           kind: "worked",
           mode: "worked",
@@ -327,15 +384,19 @@ Could we put both options side by side for the next twelve months, cost, perform
   ],
   flashcards: [
     { id: "pl11-l01-f1", front: "The rule for using ideas in conversation", back: "Story first, name second, never lecture.", concepts: ["pl11.story-first"] },
-    { id: "pl11-l01-f2", front: "The five moves", back: "Story or puzzle, mechanism, name (optional), so what, caveat.", concepts: ["pl11.story-first"] },
+    { id: "pl11-l01-f2", front: "In the five-move method for bringing an idea into a conversation, what comes straight after the story or puzzle?", back: "The mechanism, in plain words: why it happens.", concepts: ["pl11.story-first"] },
     { id: "pl11-l01-f3", front: "Curse of knowledge (one sentence)", back: "Once you know something, you can hardly imagine not knowing it, so you explain too little, too abstractly, too fast.", concepts: ["pl11.curse-of-knowledge"] },
-    { id: "pl11-l01-f4", front: "Curse of knowledge: who named it, and the famous demonstration", back: "Camerer, Loewenstein and Weber (1989). Newton's tapping study (Stanford, 1990): predicted 50 %, actual 3 of 120.", concepts: ["pl11.curse-of-knowledge"] },
-    { id: "pl11-l01-f5", front: "Grice's four maxims", back: "Quantity (enough, no more), quality (what you have evidence for), relation (relevant), manner (clear, ordered). Grice, 1967 lectures, published 1975.", concepts: ["pl11.grice-maxims"] },
+    { id: "pl11-l01-f4", front: "Curse of knowledge: the famous tapping demonstration (Newton, Stanford, 1990)", back: "Tappers predicted listeners would name about half the songs; listeners named 3 of 120.", concepts: ["pl11.curse-of-knowledge"] },
+    { id: "pl11-l01-f5", front: "Grice's maxim of quantity", back: "Say as much as is needed, and no more.", concepts: ["pl11.grice-maxims"] },
     { id: "pl11-l01-f6", front: "Narrative transportation", back: "Absorbed in a story, people counter-argue less and shift beliefs toward it (Green and Brock, 2000). Follow the story with the numbers.", concepts: ["pl11.narrative-transportation"] },
-    { id: "pl11-l01-f7", front: "Concreteness effect and its classic explanation", back: "Concrete material is remembered better; Paivio's dual coding (1971): stored as words and images. Explanation debated (context availability).", concepts: ["pl11.concreteness"] },
+    { id: "pl11-l01-f7", front: "Concreteness effect: Paivio's classic explanation (dual coding, 1971)", back: "Concrete words are stored both as words and as images, so there are two routes back to them.", concepts: ["pl11.concreteness"] },
     { id: "pl11-l01-f8", front: "Information-gap theory", back: "Curiosity comes from a specific, closable gap between what we know and want to know (Loewenstein, 1994). Open with a puzzle.", concepts: ["pl11.information-gap"] },
     { id: "pl11-l01-f9", front: "\"When a measure becomes a target, it ceases to be a good measure\": whose wording?", back: "Marilyn Strathern (1997), summarising Goodhart's 1975 point about statistical regularities used for control.", concepts: ["pl11.grice-maxims"] },
     { id: "pl11-l01-f10", front: "Three times a name helps", back: "It gives the group a shared handle, it shows the pattern is well known, or the listener asks for it. Always after the substance.", concepts: ["pl11.story-first"] },
+    { id: "pl11-l01-f11", front: "Who coined the term 'curse of knowledge', and when?", back: "The economists Camerer, Loewenstein and Weber, in 1989.", concepts: ["pl11.curse-of-knowledge"] },
+    { id: "pl11-l01-f12", front: "Grice's maxim of quality", back: "Say only what you have evidence for (so say 'the evidence is mixed' when it is).", concepts: ["pl11.grice-maxims"] },
+    { id: "pl11-l01-f13", front: "Why does breaking a Grice maxim send a message of its own?", back: "Listeners assume you are cooperating, so they look for a reason: an irrelevant theory is read as showing off.", concepts: ["pl11.grice-maxims"] },
+    { id: "pl11-l01-f14", front: "Narrative transportation: when does a story mislead a ministry meeting?", back: "When it is used instead of numbers: a story shows that something can happen, not how often.", concepts: ["pl11.narrative-transportation"] },
   ],
 };
 

@@ -75,7 +75,7 @@ const en: KeyConcept[] = [
     definition: md`Two ideas combine well when one shows what matters and the other explains the force working against it: Pareto finds the vital few, Parkinson explains why the rest eats your time.`,
     explain: md`Pareto alone gives priorities but does not protect time. Parkinson alone caps time but does not say what deserves more. Together: protect large blocks for the few tasks that carry most value, timebox the rest, and keep a buffer because things take longer (Hofstadter).`,
     picture: md`A garden: Pareto tells you which few plants bear the fruit; Parkinson is the weeds that grow into any space you leave open.`,
-    why: md`Your weeks mix ministry work, ventures and family. Combining two simple models turns a vague intention ("focus") into a plan you can follow and explain to others.`,
+    why: md`Your weeks mix ministry work, ventures and family. Combining two simple models turns a vague intention ("focus") into a plan you can follow and explain to others. The same habit works across fields: entropy with stocks and flows answers "cut maintenance", money with game theory explains a rumour that makes itself true.`,
     example: md`40 hours, 10 tasks, top 2 give about 80 % of value: 12 h each for the top 2, 4 h buffer, the other 8 boxed at $(40-24-4)/8 = 1.5$ h each.`,
     confusion: md`80/20 is a rule of thumb for skewed distributions, not a law. Estimate or measure the skew before acting on it.`,
   },

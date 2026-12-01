@@ -24,6 +24,11 @@ const glossary: GlossaryTerm[] = [
   { id: "pl11-steelman", en: "Steelmanning", ar: "تقوية حجة المخالف قبل نقدها", definition: md`Stating the strongest version of a view you disagree with before responding; the opposite of a strawman.`, lesson: "pl11-l03", category: "pm" },
   { id: "pl11-rebound-effect", en: "Rebound effect (Jevons paradox)", ar: "أثر الارتداد (مفارقة جيفونز)", definition: md`Efficiency lowers the cost of using something, so use rises and part of the saving is lost; full backfire is the debated exception.`, lesson: "pl11-l03", category: "financial" },
   { id: "pl11-review-map", en: "Review map", ar: "خريطة المراجعة", definition: md`The track's ideas organised by field with the situation that calls for each, reviewed on a spaced schedule.`, lesson: "pl11-l03", category: "pm" },
+  // l04
+  { id: "pl11-historical-analogy", en: "Historical analogy", ar: "القياس التاريخي", definition: md`Comparing a present situation with a past one to guide a decision; persuasive, and risky when the differences are ignored.`, lesson: "pl11-l04", category: "technical" },
+  { id: "pl11-likeness-difference", en: "Likenesses and differences test", ar: "اختبار أوجه الشبه والاختلاف", definition: md`Neustadt and May's (1986) check: list what is alike and what is different between the past case and now, and what is known, unclear or presumed.`, lesson: "pl11-l04", category: "pm" },
+  { id: "pl11-metaphor-mechanism", en: "Metaphor versus mechanism", ar: "الاستعارة مقابل الآلية", definition: md`Checking whether a borrowed idea (entropy, evolution, equilibrium) actually operates in the new setting or is only a picture of it.`, lesson: "pl11-l04", category: "technical" },
+  { id: "pl11-cross-field", en: "Cross-field combination", ar: "الجمع بين أفكار من حقول مختلفة", definition: md`Joining an idea from a knowledge module (history, physics, money) with a thinking tool, so that one supplies the mechanism or case and the other the reasoning.`, lesson: "pl11-l04", category: "pm" },
 ];
 
 export default glossary;
