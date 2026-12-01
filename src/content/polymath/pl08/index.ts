@@ -20,7 +20,7 @@ const mod: Module = {
     "At the ministry you judge vendor claims, consultant studies and pilot results, often in front of people more senior than you; at a diwaniya you hear health, money and politics claims every week. This module gives you a small set of questions (what would prove it wrong, compared with what, how surprising is it, which version are you claiming) and the phrases to ask them calmly, so you can be the person in the room who is hard to fool and still easy to talk to.",
   competencies: ["pl-science"],
   prerequisites: [],
-  estimatedHours: 2.75,
+  estimatedHours: 3.08,
   lessons: [l01, l02, l03, l04],
   exam,
   glossary,

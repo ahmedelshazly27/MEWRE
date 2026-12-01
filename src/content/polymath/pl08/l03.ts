@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Razors and burdens: Occam, Hitchens, Sagan, Brandolini, Sturgeon",
   summary:
     "Five short rules for deciding what to believe and where to spend your attention: Occam's razor (prefer the explanation with fewer assumptions), Hitchens's razor (the burden of proof is on the claimant), the Sagan standard (extraordinary claims need extraordinary evidence, made precise with Bayes in odds form), Brandolini's law (refuting nonsense costs far more than producing it) and Sturgeon's law (most of everything is mediocre, so judge a field by its best).",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Check the ordinary explanation first, make the claimant carry the burden of proof, demand evidence in proportion to how surprising a claim is, pick your rebuttals by reach and harm, and judge a field by its best work.",
+  apply:
+    "This week, when someone offers you a surprising claim (a vendor, a forward, a news story), write down your rough prior and what independent evidence would move it to 50%. Then decide, using reach and harm, whether a reply is worth your time.",
   objectives: [
     "You can state each of the five rules with its origin, its mechanism and its limits.",
     "You can correct the common misattribution of the 'entities must not be multiplied' wording to Ockham.",
@@ -31,6 +35,34 @@ const lesson: Lesson = {
           md: md`Your attention is the scarcest thing you have. Vendors, consultants, social media and well-meaning relatives send you claims all day. These five rules tell you which explanation to prefer, who has to prove what, how much proof a surprising claim needs, when a rebuttal is worth the effort, and why a bad sample of a field should not put you off the whole field. They are also among the most quotable ideas in the whole track, so getting their origins right matters.`,
         },
         {
+          kind: "timeline",
+          title: "Where the five rules come from",
+          events: [
+            { year: 1320, label: "William of Ockham at work", detail: "Oxford and then Avignon, in the 1320s." },
+            { year: 1639, label: "John Punch's famous wording", detail: "'Entities must not be multiplied beyond necessity'." },
+            { year: 1748, label: "Hume's essay on miracles", detail: "Belief should be proportioned to the evidence." },
+            { year: 1958, label: "Sturgeon's law in print", detail: "Venture Science Fiction magazine." },
+            { year: 1978, label: "Truzzi: extraordinary claims, extraordinary proof", detail: "Two years before Sagan made the line famous." },
+            { year: 1980, label: "Carl Sagan's Cosmos", detail: "The Sagan standard reaches a mass audience." },
+            { year: 1998, label: "Wakefield's MMR paper", detail: "A false claim that took years to refute." },
+            { year: 2007, label: "Hitchens's God Is Not Great", detail: "The razor in its best-known setting." },
+            { year: 2013, label: "Brandolini's post", detail: "The bullshit asymmetry principle." },
+          ],
+          caption: "Rules of thought from a medieval friar, an Enlightenment philosopher, a science-fiction writer and a software consultant.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was William of Ockham?",
+          md: md`**William of Ockham** (about 1287 to 1347) was born in the village of Ockham in Surrey, England, and became a **Franciscan** friar, a member of the religious order founded by Francis of Assisi that took vows of poverty. He studied and taught at **Oxford** in the age of the **scholastics**, Christian scholars who used Aristotle's logic to reason about God and nature. In 1324 he was summoned to the papal court, then based at **Avignon** in France, to answer charges about his teaching. There he sided with Franciscan leaders in a bitter dispute with Pope John XXII over whether Christ and his followers owned property. In 1328 he fled to the protection of the Holy Roman Emperor, Louis of Bavaria, and lived in Munich until his death. His habit of cutting away unnecessary assumptions gave the razor its name centuries later.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Aristotle?",
+          md: md`**Aristotle** (384 to 322 BCE) was a Greek philosopher, a student of Plato in Athens and later tutor to the young Alexander the Great. He wrote on logic, physics, biology, ethics, politics and rhetoric, and for about two thousand years he was the starting point of learning. In Abbasid Baghdad his works were translated into Arabic and he became known as **al-Mu'allim al-Awwal**, the First Teacher; commentators such as Ibn Sina and Ibn Rushd shaped how medieval Europe later read him in Latin. So when this module says an idea "goes back to Aristotle", it means it sits at the root of both the Islamic and the European traditions of reasoning.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Occam's razor
 
@@ -41,9 +73,22 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid as a heuristic**, built into statistics and machine learning. **Misquoted** when stated as "the simplest explanation is usually right": the razor compares explanations that fit the evidence equally well, and it says nothing about nature being simple.
 - **Limits:** it is a tie-breaker, not a proof. Reality is often complicated (quantum mechanics replaced simpler classical physics because it fitted more evidence). Hanlon's razor, a cousin ("never attribute to malice what is adequately explained by stupidity", usually credited to Robert J. Hanlon in a 1980 joke book), is a useful default for colleagues but not a rule.
 - **Example:** an inverter trips every afternoon at 14:00 in July. Explanation A: overheating at peak ambient temperature. Explanation B: a grid operator deliberately targeting your plant. A needs one ordinary assumption; check it first.
-- **Say it well:** "Let's start with the boring explanation; if the data rules it out, we'll look further."
-
-### 2. Hitchens's razor
+- **Say it well:** "Let's start with the boring explanation; if the data rules it out, we'll look further."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why can a model with more adjustable parts fit last year's data better but predict next year's worse?",
+          answer: "Every extra adjustable part lets the model bend towards the particular ups and downs of the data it was fitted to, including the random noise. Noise does not repeat, so next year the model is following patterns that were never real and predicts badly. A simpler model cannot chase the noise, so if it fits the past almost as well, it usually predicts better. That is Occam's razor in statistical form.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Christopher Hitchens?",
+          md: md`**Christopher Hitchens** (1949 to 2011) was a British-born journalist and essayist who moved to the United States in 1981 and became a US citizen in 2007. He was known as a fierce debater and a sharp, often provocative writer on politics, literature and religion. After the attacks of 11 September 2001, he became one of a group of writers called the **New Atheists** (with Richard Dawkins, Sam Harris and Daniel Dennett) who argued publicly against religion; *God Is Not Great* (2007) was his best-selling book on the subject. Many religious thinkers and philosophers replied that faith is not offered as a laboratory claim, and that debate continues. The burden-of-proof principle he restated is much older: the Latin form, *quod gratis asseritur, gratis negatur*, comes from the medieval schools.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Hitchens's razor
 
 **Statement to memorise:** what can be asserted without evidence can be dismissed without evidence.
 
@@ -52,9 +97,23 @@ const lesson: Lesson = {
 - **Evidence strength:** a **normative rule** of argument, not an empirical finding; widely accepted in law, science and procurement ("the bidder must demonstrate compliance").
 - **Limits:** dismissing a claim is not the same as proving it false. And in safety matters, the burden can sensibly shift: if someone reports a gas smell, you check first and ask for evidence later. Hitchens used it in debates about religion; using it on someone's faith at a family gathering will end the conversation, not win it.
 - **Example:** a bidder writes "our modules suffer negligible degradation in desert conditions" with no test data. You do not need to prove otherwise; the claim simply does not score.
-- **Say it well:** "Happy to consider it once we see the data; until then, we can't count it."
-
-### 3. The Sagan standard
+- **Say it well:** "Happy to consider it once we see the data; until then, we can't count it."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Carl Sagan, and who was Truzzi?",
+          md: md`**Carl Sagan** (1934 to 1996) was an American astronomer at Cornell University who worked on NASA's missions to the planets, including the Viking landers on Mars and the Voyager probes, for which he helped design the Golden Record of sounds and images from Earth. His thirteen-part television series *Cosmos* (1980), shown on American public television and around the world, became one of the most watched science programmes ever and made him the best-known scientist on television. **Marcello Truzzi** (1935 to 2003) was an American sociologist who studied claims of the paranormal; he had helped found a sceptics' committee in 1976 but left it because he wanted claims investigated more openly. His 1978 line about extraordinary proof is the earliest close version of the Sagan standard.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Hume and Laplace?",
+          md: md`Both belong to the **Enlightenment**, the eighteenth-century movement in Europe that tried to base knowledge, politics and morals on reason and evidence rather than tradition. **David Hume** (1711 to 1776) was a Scottish philosopher in Edinburgh. In his essay "Of Miracles" (1748) he argued that a wise person proportions belief to the evidence, so testimony for an event that breaks the laws of nature must be weighed against all the experience that supports those laws; religious philosophers have argued against his conclusion ever since. **Pierre-Simon Laplace** (1749 to 1827) was a French mathematician and astronomer, briefly a minister under Napoleon, who built much of probability theory. He wrote that the weight of evidence for a claim should match its strangeness: the Sagan standard in mathematical spirit.`,
+        },
+        {
+          kind: "md",
+          md: md`### 3. The Sagan standard
 
 **Statement to memorise:** extraordinary claims require extraordinary evidence.
 
@@ -67,9 +126,28 @@ const lesson: Lesson = {
           md: md`- **Evidence strength:** **solid**, as it follows from probability theory. The judgement is in what counts as "extraordinary", which depends on how well the claim fits established knowledge.
 - **Limits:** it can protect existing errors if the prior is set by prejudice (continental drift looked extraordinary in 1912). Keep the door open: extraordinary evidence can and does arrive.
 - **Example:** a vendor claims a 30% yield gain from a coating, when typical soiling losses that a coating could address are a fraction of that. Their single in-house report is weak evidence; see the worked example.
-- **Say it well:** "That would be a huge result, so I'd want to see it measured independently before we plan on it."
-
-### 4. Brandolini's law (the bullshit asymmetry principle)
+- **Say it well:** "That would be a huge result, so I'd want to see it measured independently before we plan on it."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does a vendor's own test report barely move a claim you start at 1%, while two independent tests can move it a lot?",
+          answer: "Evidence moves you only by its likelihood ratio: how much more likely it is if the claim is true than if it is false. Vendors produce favourable reports for weak products too, so the ratio is small and the 1% becomes only about 5%. Independent tests are hard to obtain if the claim is false, so their ratios are large, and independent ratios multiply: two tests of 10 each move the odds a hundredfold. Extraordinary evidence means evidence that is very unlikely unless the claim is true.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Alberto Brandolini, and what was the Twitter study?",
+          md: md`**Alberto Brandolini** is an Italian software developer and consultant, known in the software world for a workshop method called EventStorming. In January 2013 he posted his "bullshit asymmetry principle" on **Twitter**, the short-message social network founded in 2006 (renamed X in 2023), and it spread widely. He was not reporting research; he was naming something everyone had felt. The research came later: in 2018 **Soroush Vosoughi, Deb Roy and Sinan Aral** at the Massachusetts Institute of Technology (MIT) published in *Science* an analysis of about 126,000 rumour cascades on Twitter between 2006 and 2017. False stories reached more people, faster, than true ones, mostly because people, not automated accounts, shared the novel and surprising ones.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the MMR scare?",
+          md: md`**MMR** is the combined childhood vaccine against measles, mumps and rubella. In 1998 a British doctor, **Andrew Wakefield**, and colleagues published a paper in *The Lancet* describing twelve children and suggesting a link between the vaccine and autism. The media coverage was huge, and vaccination rates in Britain fell; measles cases later rose. An investigative journalist, Brian Deer, found undisclosed financial conflicts and misreported data. *The Lancet* retracted the paper in 2010, and the same year Wakefield was struck off the UK medical register. Large studies of millions of children have found no link between MMR and autism. Yet the claim still circulates, which is Brandolini's law in its most costly form.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. Brandolini's law (the bullshit asymmetry principle)
 
 **Statement to memorise:** the energy needed to refute nonsense is an order of magnitude bigger than the energy needed to produce it.
 
@@ -78,9 +156,22 @@ const lesson: Lesson = {
 - **Evidence strength:** the "order of magnitude" is a **rule of thumb**, not a measured ratio; the direction is well supported. A classic case: Andrew Wakefield's 1998 paper linking the MMR vaccine to autism was retracted by *The Lancet* in 2010, yet the claim still circulates after years of costly refutation.
 - **Limits:** it is a reason to choose your battles, not to give up on correction. Prebunking (warning people about a technique before they meet it) and short, clear corrections help.
 - **Example:** in a ministry WhatsApp group, someone forwards "solar panels raise the temperature of the whole city". Writing a full rebuttal costs you an hour. A one-line reply with one reputable source, or a word in person, is usually the better trade.
-- **Say it well:** "I could spend the evening refuting this, but the short version is: there's no good evidence for it, and here's one source."
-
-### 5. Sturgeon's law
+- **Say it well:** "I could spend the evening refuting this, but the short version is: there's no good evidence for it, and here's one source."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does refuting a false claim cost so much more effort than making it?",
+          answer: "A false claim can be one vivid sentence with no evidence. A refutation must find the evidence, explain the context, show why the claim seemed plausible, and then reach the same people, who have already heard the more exciting version. Surprising false claims also travel faster than corrections. So the cost is lopsided, and you have to choose which claims are worth correcting.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Theodore Sturgeon?",
+          md: md`**Theodore Sturgeon** (1918 to 1985) was an American science-fiction writer, author of the novel *More Than Human* (1953) and of episodes of the original *Star Trek* television series. In the 1940s and 1950s, science fiction was published mostly in cheap "pulp" magazines, and literary critics looked down on the whole genre as rubbish. Sturgeon's reply was that most of everything is rubbish: most novels, most films, most poetry. The question is not the average but the best. He published the line, which he called his "revelation", in his column in *Venture Science Fiction* in March 1958.`,
+        },
+        {
+          kind: "md",
+          md: md`### 5. Sturgeon's law
 
 **Statement to memorise:** ninety percent of everything is crud.
 
@@ -314,12 +405,16 @@ Say aloud the rule and your one-line reply.
     { id: "pl08-l03-f2", front: "Ockham's own wording", back: "Numquam ponenda est pluralitas sine necessitate: plurality should never be posited without necessity. William of Ockham, c. 1287 to 1347.", concepts: ["pl08.occams-razor"] },
     { id: "pl08-l03-f3", front: "Why simpler models predict better", back: "Each assumption can be false; extra parameters fit noise (overfitting) and then predict badly.", concepts: ["pl08.occams-razor"] },
     { id: "pl08-l03-f4", front: "Hitchens's razor", back: "What can be asserted without evidence can be dismissed without evidence (Christopher Hitchens, 2003; God Is Not Great, 2007).", concepts: ["pl08.hitchens-razor"] },
-    { id: "pl08-l03-f5", front: "Sagan standard: origin", back: "Carl Sagan, Cosmos (1980); earlier Marcello Truzzi (1978), Laplace, Hume on miracles (1748).", concepts: ["pl08.sagan-standard"] },
+    { id: "pl08-l03-f5", front: "Who made 'extraordinary claims require extraordinary evidence' famous, and where?", back: "The astronomer Carl Sagan, in the television series Cosmos (1980).", concepts: ["pl08.sagan-standard"] },
     { id: "pl08-l03-f6", front: "Bayes in odds form", back: md`Posterior odds $=$ prior odds $\times$ likelihood ratio.`, concepts: ["pl08.sagan-standard"] },
     { id: "pl08-l03-f7", front: "1% prior: what likelihood ratio gets you to 50%?", back: "About 99 (prior odds 1:99).", concepts: ["pl08.sagan-standard"] },
     { id: "pl08-l03-f8", front: "Brandolini's law", back: "The energy needed to refute nonsense is an order of magnitude bigger than to produce it (Alberto Brandolini, 2013).", concepts: ["pl08.brandolini"] },
-    { id: "pl08-l03-f9", front: "Sturgeon's law and its lesson", back: "Ninety percent of everything is crud (Theodore Sturgeon; print 1958). Judge a field by its best work.", concepts: ["pl08.sturgeon"] },
+    { id: "pl08-l03-f9", front: "Sturgeon's law", back: "Ninety percent of everything is crud (Theodore Sturgeon, science-fiction writer; in print 1958).", concepts: ["pl08.sturgeon"] },
     { id: "pl08-l03-f10", front: "Hanlon's razor", back: "Never attribute to malice what is adequately explained by stupidity; a cousin of Occam, usually credited to Robert J. Hanlon (1980).", concepts: ["pl08.occams-razor"] },
+    { id: "pl08-l03-f11", front: "Sturgeon's law: how should you judge a field?", back: "By its best work, not by a random sample, which only shows you the mediocre average.", concepts: ["pl08.sturgeon"] },
+    { id: "pl08-l03-f12", front: "When does Occam's razor give the wrong answer?", back: "When the simpler explanation does not fit the evidence as well; the razor only breaks ties (quantum mechanics beat simpler classical physics).", concepts: ["pl08.occams-razor"] },
+    { id: "pl08-l03-f13", front: "Hitchens's razor: when should you act before the claimant proves anything?", back: "In safety matters: a reported gas smell is checked first, evidence asked for later.", concepts: ["pl08.hitchens-razor"] },
+    { id: "pl08-l03-f14", front: "In a ministry tender evaluation, what does Hitchens's razor look like?", back: "Unsupported claims in a bid do not score: the bidder must evidence compliance.", concepts: ["pl08.hitchens-razor"] },
   ],
 };
 

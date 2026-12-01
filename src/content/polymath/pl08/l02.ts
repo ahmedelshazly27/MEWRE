@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Evidence: correlation, confounders and the replication crisis",
   summary:
     "Why two things moving together is not proof that one causes the other, how a hidden third factor (a confounder) can even reverse a conclusion (Simpson's paradox), how epidemiologists judge causation without experiments (Bradford Hill), and why many published findings fail to replicate: low power, publication bias and p-hacking, with Ioannidis's arithmetic.",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "When two things move together, ask what else could explain it (a confounder, reverse causation or chance), and treat one significant study of a surprising idea as a hint until it replicates.",
+  apply:
+    "This week, take one chart or statistic from a report, a meeting or a WhatsApp forward and write the three rival explanations next to it (confounder, reverse causation, chance), then ask its author the one question that would tell them apart.",
   objectives: [
     "You can explain correlation vs causation and name the three alternatives: confounding, reverse causation and chance.",
     "You can compute success rates by group and recognise Simpson's paradox.",
@@ -31,6 +35,28 @@ const lesson: Lesson = {
           md: md`Every week someone shows you a chart where two lines move together: districts with new meters use less power, plants with a certain inverter have fewer faults, people who drink coffee live longer. Ministers and investors act on such charts. Knowing the three other explanations, and knowing that even peer-reviewed findings often fail to replicate, lets you ask the one or two questions that stop an expensive mistake, and lets you talk about health headlines at a family gathering without being either gullible or dismissive.`,
         },
         {
+          kind: "timeline",
+          title: "From correlation to the replication crisis",
+          events: [
+            { year: 1888, label: "Galton measures correlation", detail: "Victorian Britain: the first statistics of things that move together." },
+            { year: 1948, label: "First modern randomised trial", detail: "Streptomycin for tuberculosis, designed by Austin Bradford Hill." },
+            { year: 1950, label: "Doll and Hill link smoking to lung cancer", detail: "Observational studies in British hospitals." },
+            { year: 1951, label: "Simpson's paper on reversals", detail: "Pooled data can point the opposite way from every subgroup." },
+            { year: 1965, label: "Hill's considerations for causation", detail: "How to judge cause without an experiment." },
+            { year: 1986, label: "Kidney-stone study (Charig)", detail: "The classic medical Simpson's paradox." },
+            { year: 2005, label: "Ioannidis: why most findings are false", detail: "The arithmetic of false positives." },
+            { year: 2011, label: "Psychology's crisis of confidence", detail: "Bem's precognition paper and 'false-positive psychology'." },
+            { year: 2015, label: "Open Science Collaboration", detail: "Only 36 of 100 psychology findings replicated significantly." },
+          ],
+          caption: "The tools for reading evidence are older than the discovery of how often published evidence fails.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Galton and Pearson?",
+          md: md`**Francis Galton** (1822 to 1911) was a wealthy Victorian scientist and explorer, a half-cousin of Charles Darwin, working in Britain at the height of its empire. Fascinated by heredity, he measured the heights of thousands of parents and children and in 1888 described **correlation**, a way to measure how strongly two quantities move together. His student **Karl Pearson** (1857 to 1936) turned it into the formula still used today and in 1911 founded the world's first university department of statistics, at University College London. Both men also promoted **eugenics** (a word Galton coined), the idea of improving people by controlling who has children; it was later used to justify forced sterilisations and is now discredited. Their statistics outlived their politics.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Correlation is not causation
 
@@ -41,9 +67,23 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid**, and one of the most useful ideas in this track. The misuse is the opposite one: "correlation is not causation" used to dismiss strong observational evidence (smoking and lung cancer was established mostly from observational studies).
 - **Limits:** correlation is often the **first clue** to causation; the question is what else you need. See Bradford Hill below.
 - **Example:** ice-cream sales and drownings rise together; summer heat drives both. At the ministry: districts with smart meters use less electricity, but if the meters went first to newer, better-insulated houses, house age is a common cause.
-- **Say it well:** "They move together, but before we credit the meters, could it be that the newer houses got them first?"
-
-### 2. Confounders and Simpson's paradox
+- **Say it well:** "They move together, but before we credit the meters, could it be that the newer houses got them first?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What are Science, Nature, the BMJ and peer review?",
+          md: md`Scientists publish results as papers in **journals**. A few general journals carry special prestige: **Nature** (London, since 1869) and **Science** (United States, since 1880). In medicine, the **BMJ** (British Medical Journal, 1840) and **The Lancet** (London, 1823) are among the most respected. Before a paper is published, the editor normally sends it to independent experts for **peer review**, a practice that became standard in the second half of the twentieth century. Reviewers check whether the methods and reasoning look sound; they do **not** repeat the experiment. So "published in a top journal" means "passed expert reading", not "proven". That gap is exactly what the replication crisis exposed.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Yule and Simpson, and what was the kidney-stone study?",
+          md: md`**George Udny Yule** (1871 to 1951) was a British statistician who began as Karl Pearson's assistant; in 1903 he showed that combining groups could create misleading associations. **Edward Simpson** (1922 to 2019) had worked as a young man at **Bletchley Park**, Britain's secret codebreaking centre during the Second World War; in 1951 he published a short paper analysing the reversal, and in 1972 another statistician, Colin Blyth, attached Simpson's name to it. The famous medical example comes from a 1986 *BMJ* paper by a team of British surgeons led by C. R. Charig, comparing open surgery for kidney stones with **percutaneous nephrolithotomy**, a then new keyhole technique that removes the stone through a small cut in the back.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Confounders and Simpson's paradox
 
 **Statement to memorise:** a confounder affects both the cause and the effect; if the groups differ on it, the pooled numbers can point the opposite way from every subgroup.
 
@@ -52,9 +92,22 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid**, pure arithmetic. The hard part is knowing which variable to split by: that needs a causal story, not just more slicing.
 - **Limits:** you cannot fix confounding by splitting on every variable; splitting on a variable that is itself caused by the treatment (a mediator) can create bias.
 - **Example:** see the kidney-stone worked example below.
-- **Say it well:** "The total looks worse, but they got the harder cases; let's compare like with like."
-
-### 3. The Bradford Hill considerations
+- **Say it well:** "The total looks worse, but they got the harder cases; let's compare like with like."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Treatment A beat treatment B for small stones and for large stones, yet lost overall. How is that possible, and what single question would have exposed it?",
+          answer: "An overall success rate is a weighted average of the subgroup rates, and the weights are how many patients of each kind a treatment received. A was given mostly to large stones, the hard cases, so its average is pulled down even though it wins in each group. The question that exposes it is: what decided who got which treatment? If the answer is something that also affects the outcome, such as stone size, compare like with like.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Doll and Hill, and why was smoking so hard to prove?",
+          md: md`In the first half of the twentieth century, deaths from lung cancer in Britain rose steeply, and most adult men smoked. **Austin Bradford Hill** (1897 to 1991), a statistician at the London School of Hygiene and Tropical Medicine, had designed the 1948 trial of the antibiotic streptomycin for tuberculosis, usually called the first modern **randomised controlled trial**. With the doctor **Richard Doll** (1912 to 2005) he compared lung-cancer patients with other patients in London hospitals (1950), then followed tens of thousands of British doctors for decades. Nobody could randomly assign people to smoke, so critics, including the great statistician Ronald Fisher, argued that a hidden factor such as a gene might cause both smoking and cancer. Hill's 1965 considerations were in part an answer: how to judge cause when you cannot experiment.`,
+        },
+        {
+          kind: "md",
+          md: md`### 3. The Bradford Hill considerations
 
 **Statement to memorise:** when you cannot experiment, judge causation by strength, consistency, specificity, temporality, gradient, plausibility, coherence, experiment and analogy.
 
@@ -63,9 +116,28 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid as a guide**, widely used in epidemiology. Hill himself said they are not a checklist and none is required; only **temporality** (cause before effect) is essential.
 - **Limits:** they help judgement; they do not compute a probability. Plausibility depends on current knowledge, which can be wrong.
 - **Example:** smoking: a large relative risk, found in many countries, with a dose-response (more cigarettes, more cancer), exposure before disease, and supporting laboratory evidence.
-- **Say it well:** "Do we see it in more than one dataset, and does more of it give more of the effect? Those two would convince me more."
-
-### 4. The replication crisis
+- **Say it well:** "Do we see it in more than one dataset, and does more of it give more of the effect? Those two would convince me more."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why did Hill treat temporality (the cause comes before the effect) as essential, but not specificity or plausibility?",
+          answer: "If the supposed effect appears before the supposed cause, the cause cannot have produced it, so without temporality there is nothing to judge. The other considerations only make a causal story more or less convincing: smoking causes several diseases, so it fails specificity, yet it is clearly a cause; and plausibility depends on what biology knows at the time, which can be incomplete. That is why Hill called them viewpoints for judgement, not a checklist.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What happened in psychology around 2011?",
+          md: md`In 2011 three shocks hit psychology at once. **Daryl Bem**, a respected professor at Cornell University, published nine experiments in a leading journal that seemed to show **precognition** (people sensing the future); the methods were standard, so either the future leaks into the present or the standard methods were too weak. The same year, the Dutch social psychologist **Diederik Stapel** was found to have invented data in dozens of papers. And **Joseph Simmons, Leif Nelson and Uri Simonsohn** showed that, with ordinary flexible choices in analysis, they could "prove" that listening to a Beatles song made people younger. In response **Brian Nosek** at the University of Virginia organised about 270 researchers to repeat 100 published studies: the **Open Science Collaboration**, reported in *Science* in 2015.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What were ego depletion and power posing?",
+          md: md`Two of the best-known psychology findings of the 2000s. **Ego depletion** (Roy Baumeister and colleagues, 1998) claimed that willpower works like a muscle that tires: resist cookies now, and you give up sooner on a puzzle later. It inspired hundreds of studies and popular books, but a 2016 replication run in 23 laboratories with over 2,000 people found an effect close to zero. **Power posing** (Dana Carney, Amy Cuddy and Andy Yap, 2010) claimed that two minutes in an expansive "power pose" raised testosterone and lowered stress hormones; Cuddy's 2012 TED talk became one of the most watched ever. A larger 2015 study found no hormonal effect, and in 2016 Carney said she no longer believed the effect was real. Whether poses change how powerful people feel is still debated.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. The replication crisis
 
 **Statement to memorise:** many published findings, especially in psychology and biomedicine, do not hold up when other teams repeat them.
 
@@ -74,9 +146,17 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid**. Later large projects found similar patterns: Camerer and colleagues (2018) replicated 13 of 21 social-science experiments published in *Nature* and *Science*. Famous casualties include ego depletion (a 23-lab replication in 2016 found an effect near zero) and the hormonal claims of power posing.
 - **Limits:** it is not "science is broken". Replication is how science corrects itself, and physics, chemistry and many clinical trial areas replicate far better. Fields have responded with **pre-registration**, larger samples and open data.
 - **Example:** a popular productivity book cites one striking study with 40 students. Ask whether it has been replicated with a large sample.
-- **Say it well:** "Interesting study. Do you know if anyone has replicated it with a bigger sample?"
-
-### 5. Positive predictive value: why a significant result can still be wrong
+- **Say it well:** "Interesting study. Do you know if anyone has replicated it with a bigger sample?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is John Ioannidis, and who was Bayes?",
+          md: md`**John Ioannidis** (born 1965) is a Greek-American physician and researcher, raised in Athens, who has made a career of studying research itself ("meta-research"). In 2005, working at the University of Ioannina in Greece and at Tufts University in the United States, he published "Why Most Published Research Findings Are False" in *PLoS Medicine*, a free online journal; it became one of the most read scientific papers of its decade. He later moved to Stanford. His arithmetic rests on **Bayes' theorem**, named after **Thomas Bayes** (about 1701 to 1761), an English Presbyterian minister and amateur mathematician whose essay on updating probabilities with evidence was published after his death, in 1763.`,
+        },
+        {
+          kind: "md",
+          md: md`### 5. Positive predictive value: why a significant result can still be wrong
 
 **Statement to memorise:** whether a significant finding is true depends on how plausible the hypothesis was, how powerful the study was, and the significance threshold.
 
@@ -112,6 +192,11 @@ const lesson: Lesson = {
             { power: 0.95, prior10: 67.9, prior25: 86.4, prior50: 95.0 },
           ],
           caption: "Computed from PPV = power x prior / (power x prior + alpha x (1 - prior)). A long-shot idea tested in a small study is right less than half the time even when significant.",
+        },
+        {
+          kind: "explain",
+          prompt: "The significance threshold stays at 0.05, yet the chart shows the PPV falling as study power falls. Why?",
+          answer: "Among the false hypotheses, about 5% still come out significant whatever the study size, so the number of false positives stays roughly the same. Low power means fewer of the true effects are detected, so the true positives shrink. The significant results are then a mix in which false positives make up a larger share, so any single significant result is less likely to be true.",
         },
       ],
     },
@@ -309,12 +394,16 @@ At the ministry, use these on consultant reports, pilot results and benchmarking
     { id: "pl08-l02-f2", front: "What does randomisation do?", back: "Makes groups equal on average in everything except the treatment, so confounders cannot explain the difference.", concepts: ["pl08.correlation-causation"] },
     { id: "pl08-l02-f3", front: "Confounder", back: "A variable that affects both the supposed cause and the effect (summer heat for ice cream and drownings).", concepts: ["pl08.confounder"] },
     { id: "pl08-l02-f4", front: "Simpson's paradox", back: "A trend in every subgroup reverses when the groups are pooled, because the pooled rate weights groups differently (Yule 1903, Simpson 1951).", concepts: ["pl08.confounder"] },
-    { id: "pl08-l02-f5", front: "Kidney-stone numbers (Charig 1986)", back: "Overall A 78% vs B 83%; but A better for small (93% vs 87%) and large stones (73% vs 69%).", concepts: ["pl08.confounder"] },
-    { id: "pl08-l02-f6", front: "Bradford Hill (1965): the nine", back: "Strength, consistency, specificity, temporality, gradient, plausibility, coherence, experiment, analogy.", concepts: ["pl08.bradford-hill"] },
+    { id: "pl08-l02-f5", front: "Kidney-stone study (Charig, 1986): why did treatment A lose overall although it won for small and for large stones?", back: "A was given mostly to large, hard stones, so its pooled rate was weighted towards difficult cases (78% vs 83% overall).", concepts: ["pl08.confounder"] },
+    { id: "pl08-l02-f6", front: "Bradford Hill (1965): the one consideration he treated as essential", back: "Temporality: the cause must come before the effect.", concepts: ["pl08.bradford-hill"] },
     { id: "pl08-l02-f7", front: "Open Science Collaboration (2015)", back: "100 psychology replications: 97% of originals significant, 36% of replications; effects about half the size.", concepts: ["pl08.replication-crisis"] },
     { id: "pl08-l02-f8", front: "Three engines of false findings", back: "Low power, publication bias, and p-hacking (the garden of forking paths).", concepts: ["pl08.replication-crisis"] },
     { id: "pl08-l02-f9", front: "PPV formula", back: md`$\text{PPV} = \dfrac{(1-\beta)\,\pi}{(1-\beta)\,\pi + \alpha\,(1-\pi)}$; prior $\pi$, power $1-\beta$.`, concepts: ["pl08.ppv"] },
     { id: "pl08-l02-f10", front: "One line for a striking study", back: "\"Interesting. Do you know if anyone has replicated it with a bigger sample?\"", concepts: ["pl08.replication-crisis"] },
+    { id: "pl08-l02-f11", front: "What did Richard Doll and Austin Bradford Hill show from 1950 onwards?", back: "That smoking causes lung cancer, mainly from observational studies of British patients and doctors.", concepts: ["pl08.bradford-hill"] },
+    { id: "pl08-l02-f12", front: "When does 'correlation is not causation' become a mistake?", back: "When it is used to dismiss strong observational evidence that meets the Bradford Hill considerations, as with smoking.", concepts: ["pl08.correlation-causation"] },
+    { id: "pl08-l02-f13", front: "At the ministry, what confounder could make smart meters look better than they are?", back: "House age: if meters went first to newer, better-insulated homes, those homes use less power anyway.", concepts: ["pl08.confounder"] },
+    { id: "pl08-l02-f14", front: "Why does pre-registration reduce false findings?", back: "The hypothesis and analysis are fixed before the data are seen, so researchers cannot pick the analysis that happens to cross p < 0.05.", concepts: ["pl08.replication-crisis"] },
   ],
 };
 

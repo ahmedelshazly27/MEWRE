@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Arguing well: steelmanning and the common fallacies",
   summary:
     "How to disagree so that the best argument wins rather than the loudest person: steelmanning instead of strawmanning (Rapoport's rules), and five moves to recognise and answer calmly: ad hominem, false dilemma, slippery slope, appeal to authority and motte-and-bailey. Each comes with when it is NOT a fallacy, because most of them have a legitimate cousin.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Win arguments by stating the other side at its strongest, then answering a bad move with a better question rather than a Latin label; most fallacies have a legitimate cousin, so check before you accuse.",
+  apply:
+    "In your next meeting where you disagree with someone, restate their point first ('Let me check I have your point right...') and wait for their yes before giving yours. Afterwards, note one line on how the conversation changed.",
   objectives: [
     "You can steelman a view you disagree with using Rapoport's rules before rebutting it.",
     "You can recognise ad hominem, false dilemma, slippery slope, appeal to authority and motte-and-bailey in live conversation.",
@@ -32,6 +36,33 @@ const lesson: Lesson = {
           md: md`In a ministry meeting, a contractor dispute or a diwaniya debate, the person who argues best is rarely the one who names fallacies; it is the one who states the other side fairly, spots a bad move and answers it in one calm sentence. That combination makes you persuasive and respected, especially when you are younger than most of the room. These six ideas are the core toolkit, and each has a legitimate cousin you must not mistake for a fallacy.`,
         },
         {
+          kind: "timeline",
+          title: "Naming the moves of argument",
+          events: [
+            { year: -350, label: "Aristotle's Sophistical Refutations", detail: "About 350 BCE: the first catalogue of fallacies." },
+            { year: 1066, label: "Norman conquest of England", detail: "Motte-and-bailey castles spread across the country." },
+            { year: 1690, label: "Locke's Essay", detail: "Names ad hominem and ad verecundiam arguments." },
+            { year: 1980, label: "Rapoport's tit for tat wins", detail: "Axelrod's tournament of cooperation strategies." },
+            { year: 1992, label: "Walton's Slippery Slope Arguments", detail: "When a slope argument is reasonable." },
+            { year: 2005, label: "Shackel names the motte-and-bailey", detail: "In a critique of postmodernist writing." },
+            { year: 2013, label: "Dennett's Intuition Pumps", detail: "Rapoport's rules for criticising fairly." },
+            { year: 2014, label: "Scott Alexander popularises the motte", detail: "The term spreads online." },
+          ],
+          caption: "The catalogue is ancient; the best names for the moves are surprisingly recent.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Rapoport and Dennett?",
+          md: md`**Anatol Rapoport** (1911 to 2007) was born in the Russian Empire, moved to the United States as a boy, trained first as a concert pianist and then as a mathematician. He became a leading **game theorist**, the mathematics of strategy and cooperation, and a peace researcher who opposed the nuclear arms race of the Cold War; in 1970 he moved to the University of Toronto. In 1980 he won the political scientist Robert Axelrod's famous computer tournament with the simplest strategy entered, **tit for tat**: cooperate first, then copy what the other side did. **Daniel Dennett** (1942 to 2024) was an American philosopher at Tufts University who wrote on the mind, consciousness and evolution. In *Intuition Pumps* (2013) he set out four rules for criticising an opponent fairly and credited them to Rapoport.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Where did 'steelman' come from?",
+          md: md`The word grew up from about the late 2000s in online communities devoted to clear thinking and debate, often called the **rationalist** community (for example the discussion site LessWrong, started in 2009), as the deliberate opposite of the old "straw man": a figure of straw that looks like an opponent and is easy to knock down. Nobody is sure who first used it. You do not need the history to use the idea, but it helps to know that the word is recent and informal, so in a formal meeting "let me state your case at its strongest" may land better than "let me steelman you".`,
+        },
+        {
           kind: "md",
           md: md`### 1. Steelmanning vs strawmanning
 
@@ -42,9 +73,17 @@ const lesson: Lesson = {
 - **Evidence strength:** a **normative practice**, not an experimental finding; widely recommended in philosophy, law and negotiation.
 - **Limits:** do not steelman into a position the person does not hold, and do not spend so long on it that your own point is lost. Some claims are not worth steelmanning (Brandolini's law, lesson 3).
 - **Example:** a director says "solar is unreliable for Kuwait". Strawman: "So you think we should never build any solar?" Steelman: "Your concern, as I understand it, is that output collapses in dust storms and after sunset, exactly when the evening peak arrives, so the grid still needs firm capacity. Is that right?"
-- **Say it well:** "Let me check I have your point right before I respond..."
-
-### 2. Ad hominem
+- **Say it well:** "Let me check I have your point right before I respond..."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was John Locke?",
+          md: md`**John Locke** (1632 to 1704) was an English philosopher and doctor. As a boy he lived through the English Civil War, in which Parliament fought the king and King Charles I was executed in 1649. Suspected of plotting against a later king, he spent years in exile in the Netherlands and returned after the **Glorious Revolution** of 1688, when Parliament replaced King James II with William and Mary. In 1689 and 1690 he published his two most famous works: *Two Treatises of Government*, whose ideas of consent and natural rights later inspired the American Declaration of Independence (1776), and *An Essay Concerning Human Understanding*, on how we come to know things, where he named several kinds of argument, including *ad hominem* and *ad verecundiam*.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Ad hominem
 
 **Statement to memorise:** attacking the person instead of the argument does not show the argument is wrong.
 
@@ -53,9 +92,16 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid** as logic.
 - **Limits:** when you rely on someone's **testimony** (not their argument), their reliability and **conflict of interest** are relevant. "The consultant who wrote this is paid by the bidder" does not refute the analysis, but it is a good reason to check the numbers independently.
 - **Example:** "He is too young to understand electricity markets" is ad hominem; "his model has no evening-peak constraint" is an argument.
-- **Say it well:** "Leave who said it aside for a moment: is the number right?"
-
-### 3. False dilemma
+- **Say it well:** "Leave who said it aside for a moment: is the number right?"`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why is 'the consultant is paid by the bidder' a good reason to check his numbers, but not a refutation of them?",
+          answer: "Whether an argument is valid, or a number is right, does not depend on who produced it, so pointing at his employer leaves the analysis untouched. But when you rely on someone's testimony or work you cannot fully check, his incentives affect how much you should trust it without checking. So the conflict of interest changes how much verification you need, not whether the conclusion is true; the right response is an independent check.",
+        },
+        {
+          kind: "md",
+          md: md`### 3. False dilemma
 
 **Statement to memorise:** two options are offered as the only ones when others exist.
 
@@ -64,9 +110,17 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid** as logic.
 - **Limits:** some choices really are binary (a tender is awarded or cancelled; a vote is yes or no). The fallacy is pretending a range of options is a pair.
 - **Example:** "Either we sign with this EPC contractor this week or the project fails." Other options: a short extension, the second-ranked bidder, a revised scope.
-- **Say it well:** "Are those really the only two options? What would a third one look like?"
-
-### 4. Slippery slope
+- **Say it well:** "Are those really the only two options? What would a third one look like?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Douglas Walton?",
+          md: md`**Douglas Walton** (1942 to 2020) was a Canadian philosopher who spent his career on how people actually argue in everyday life, in law, politics and medicine, writing dozens of books. His central point was that many classic "fallacies" are reasonable arguments used badly: an appeal to an expert, or a warning about where a first step may lead, can be perfectly sensible if the right questions are answered. His 1992 book *Slippery Slope Arguments* set out those questions for slope arguments.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. Slippery slope
 
 **Statement to memorise:** claiming a first step will inevitably lead to an extreme outcome, without showing that each step is likely.
 
@@ -75,9 +129,22 @@ const lesson: Lesson = {
 - **Evidence strength:** the fallacious form is **solid** logic; the **reasonable form** exists: if each link is evidenced (precedent, incentives, legal mechanism), a slope argument can be sound.
 - **Limits:** do not dismiss every "this will lead to that" as fallacious; ask for the links.
 - **Example:** "If we allow one contract variation, every contractor will demand variations and the budget will explode." Ask: what mechanism makes the next step likely, and what controls exist (the variation procedure, the engineer's approval)?
-- **Say it well:** "What would have to happen at each step for us to end up there?"
-
-### 5. Appeal to authority
+- **Say it well:** "What would have to happen at each step for us to end up there?"`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why can a chain of steps that each sound plausible lead to an end point that is unlikely?",
+          answer: "For the end point to happen, every link has to happen, so their probabilities multiply. Five links at 70% each sound likely one by one, but together give about 17%. A slope argument usually presents each step vividly and never multiplies them, which makes the extreme outcome feel far more likely than it is. Asking 'how likely is each step, and which one do we control?' brings the arithmetic back.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What are the IEA and the IPCC?",
+          md: md`The **International Energy Agency (IEA)** was founded in Paris in 1974 by oil-importing industrial countries after the **1973 oil crisis**: during the Arab-Israeli war of October 1973, Arab oil producers, Kuwait among them, cut output and stopped shipments to the United States and some other countries, and oil prices roughly quadrupled. The IEA was set up to coordinate emergency oil stocks; today it is best known for its energy data and its annual *World Energy Outlook*. Its forecasts have been criticised, for example for underestimating how fast solar would grow. The **Intergovernmental Panel on Climate Change (IPCC)** was created in 1988 by two United Nations bodies; it does no research of its own but assesses thousands of published studies, and governments approve its summaries. Both are examples of expert bodies whose consensus is legitimate evidence, though not beyond question.`,
+        },
+        {
+          kind: "md",
+          md: md`### 5. Appeal to authority
 
 **Statement to memorise:** a claim is not true because an authority said it; it is fallacious when the authority is outside their field or against the consensus of experts.
 
@@ -86,9 +153,17 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid** as logic, with a crucial qualification: **relying on genuine expert consensus is reasonable**. You cannot check everything yourself; citing the IEA or IPCC on their subject is legitimate evidence, though defeasible.
 - **Limits:** the fallacy is (a) an authority outside their field (a famous surgeon on grid stability), (b) a lone expert against the consensus, (c) treating authority as final ("the minister said so, so it is technically correct").
 - **Example:** "A famous investor says hydrogen will replace batteries for everything" is an appeal to authority outside the evidence. "The IEA's analysis shows X, here is the reasoning" is a legitimate citation.
-- **Say it well:** "He's brilliant in his field; on this question, what do the energy-system studies say?"
-
-### 6. Motte-and-bailey
+- **Say it well:** "He's brilliant in his field; on this question, what do the energy-system studies say?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who named the motte-and-bailey, and what is the castle?",
+          md: md`A **motte-and-bailey castle** was a cheap, fast castle common in northern Europe in the eleventh and twelfth centuries and built all over England after the Norman conquest of 1066: a steep earth mound with a wooden tower on top (the **motte**) next to a fenced courtyard with houses, stables and workshops (the **bailey**). **Nicholas Shackel**, a British philosopher at Cardiff University, borrowed the image in 2005 to criticise some **postmodernist** writing, a late-twentieth-century movement in the humanities that was sceptical of claims to objective truth: bold claims such as "reality is a social construction" were, he argued, defended by retreating to truisms such as "our ideas about reality are shaped by society". The American psychiatrist **Scott Alexander**, through his blog *Slate Star Codex*, spread the term widely from 2014.`,
+        },
+        {
+          kind: "md",
+          md: md`### 6. Motte-and-bailey
 
 **Statement to memorise:** someone defends a bold claim by retreating to a modest one when challenged, then returns to the bold claim when the challenge passes.
 
@@ -98,6 +173,11 @@ const lesson: Lesson = {
 - **Limits:** people often hold the modest version sincerely and phrase it badly. Ask, do not accuse.
 - **Example:** bailey: "solar cannot work in Kuwait". Challenged with Shagaya's operating plants, motte: "well, dust reduces output". Everyone agrees with the motte; the bailey has quietly been abandoned, until it reappears next week.
 - **Say it well:** "I agree dust reduces output. So are we saying solar has costs to manage, rather than that it cannot work here?"`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does the motte-and-bailey let a speaker seem to win an argument without ever defending the bold claim?",
+          answer: "The bold and the modest claim are phrased in similar words, so when the critic attacks the bold one, the speaker defends the modest one, which nobody disputes. The critic appears to have been answered, and the audience remembers the bold claim as having survived the challenge. The fix is to separate the two in plain words: agree with the modest version and ask whether the bold one is still being claimed.",
         },
         {
           kind: "md",
@@ -340,7 +420,7 @@ const lesson: Lesson = {
   ],
   flashcards: [
     { id: "pl08-l04-f1", front: "Steelman vs strawman", back: "Steelman: restate the strongest version before answering. Strawman: attack a weakened caricature.", concepts: ["pl08.steelman"] },
-    { id: "pl08-l04-f2", front: "Rapoport's rules (Dennett, 2013)", back: "1. Restate fairly. 2. List agreements. 3. Say what you learned. 4. Only then rebut.", concepts: ["pl08.steelman"] },
+    { id: "pl08-l04-f2", front: "Rapoport's first rule (as set out by Dennett, 2013)", back: "Restate the other position so clearly and fairly that they wish they had put it that way.", concepts: ["pl08.steelman"] },
     { id: "pl08-l04-f3", front: "Ad hominem: three forms", back: "Abusive (insult), circumstantial (\"you would say that\"), tu quoque (\"you do it too\").", concepts: ["pl08.ad-hominem"] },
     { id: "pl08-l04-f4", front: "When is a person's credibility relevant?", back: "When you rely on their testimony, not their argument: then conflicts of interest matter.", concepts: ["pl08.ad-hominem"] },
     { id: "pl08-l04-f5", front: "Reply to a false dilemma", back: "\"Are those the only two options? What would a third one look like?\"", concepts: ["pl08.false-dilemma"] },
@@ -349,6 +429,10 @@ const lesson: Lesson = {
     { id: "pl08-l04-f8", front: "Motte-and-bailey", back: "Bold claim (bailey), retreat to a modest one (motte) when challenged, return later (Shackel, 2005).", concepts: ["pl08.motte-bailey"] },
     { id: "pl08-l04-f9", front: "Reply to a motte-and-bailey", back: "\"I agree with that version. Are we also saying the stronger one?\"", concepts: ["pl08.motte-bailey"] },
     { id: "pl08-l04-f10", front: "The fallacy fallacy", back: "A bad argument for a conclusion does not make the conclusion false.", concepts: ["pl08.steelman"] },
+    { id: "pl08-l04-f11", front: "Rapoport's rules: what is the last step, after restating, agreeing and acknowledging what you learned?", back: "Only then, rebut.", concepts: ["pl08.steelman"] },
+    { id: "pl08-l04-f12", front: "When is a slippery-slope argument reasonable?", back: "When each link in the chain is evidenced by a mechanism or a precedent.", concepts: ["pl08.slippery-slope"] },
+    { id: "pl08-l04-f13", front: "When is citing an authority legitimate rather than a fallacy?", back: "When it is the consensus of the relevant expert body on its own subject, treated as strong but revisable evidence.", concepts: ["pl08.appeal-authority"] },
+    { id: "pl08-l04-f14", front: "A contractor says 'approve the extension now or we stop work'. What is the calm reply to this false dilemma?", back: "Open a third option: submit the claim under the contract procedure, we review it in the contractual period, and work continues meanwhile.", concepts: ["pl08.false-dilemma"] },
   ],
 };
 
