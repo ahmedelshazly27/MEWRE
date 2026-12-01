@@ -5,7 +5,8 @@ import Link from "next/link";
 import { Markdown } from "@/components/Markdown";
 import { getStore } from "@/lib/store/store";
 import { useLearner } from "@/lib/store/react";
-import { reviewForecast, reviewQueue } from "@/lib/store/derive";
+import { localDay, reviewForecast, reviewQueue } from "@/lib/store/derive";
+import { DAILY_REVIEW_CAP } from "@/lib/method";
 import { gradeCard } from "@/lib/store/actions";
 import { loadContent, useContent } from "@/lib/useContent";
 import { newCard, previewIntervals } from "@/lib/srs";
@@ -48,7 +49,11 @@ export function ReviewSession() {
     const store = getStore();
     await store.load();
     const content = await loadContent(lang);
-    const raw = reviewQueue(store.derived(), content.cardOrder, store.settings().newCardsPerDay);
+    // minimum session (?min=1): due reviews only; and a daily cap so a backlog after a break is spread over days
+    const minimum = typeof window !== "undefined" && new URLSearchParams(window.location.search).get("min") === "1";
+    const raw = reviewQueue(store.derived(), content.cardOrder, minimum ? 0 : store.settings().newCardsPerDay);
+    const doneToday = store.derived().activity.get(localDay())?.reviews ?? 0;
+    raw.due = raw.due.slice(0, Math.max(0, DAILY_REVIEW_CAP - doneToday));
     const dto = (id: string): CardDto => {
       const c = content.cards[id];
       const state = store.derived().cards.get(id) ?? newCard(id);

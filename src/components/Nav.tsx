@@ -66,11 +66,18 @@ export function Icon({ name, className = "h-5 w-5" }: { name: string; className?
 
 function groups(due: number, errors: number, lang: Lang): { title: string; items: Item[] }[] {
   const study: Item[] = [
+    ...(lang === "ar" ? [] : [{ href: "/today", label: "Today", icon: "timer" }]),
     { href: "/", label: "Dashboard", icon: "home" },
     { href: "/review", label: "Daily review", icon: "cards", badge: due },
     { href: "/practice", label: "Practice & exams", icon: "target" },
     { href: "/errors", label: "Error log", icon: "alert", badge: errors },
     { href: "/diagnostic", label: "Diagnostic", icon: "stethoscope" },
+    ...(lang === "ar"
+      ? []
+      : [
+          { href: "/week", label: "Weekly review", icon: "flag" },
+          { href: "/plan", label: "My study plan", icon: "target" },
+        ]),
   ];
   // Arabic exists only for Track 0
   const tracks: Item[] =
@@ -244,13 +251,13 @@ export function MobileNav() {
   const { due, errors } = useBadges();
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
-  const { t, href } = useT();
+  const { t, href, lang } = useT();
   useEffect(() => setOpen(false), [pathname]);
   const tabs: Item[] = [
-    { href: href("/"), label: t("Home"), icon: "home" },
+    lang === "ar" ? { href: href("/"), label: t("Home"), icon: "home" } : { href: "/today", label: "Today", icon: "timer" },
     { href: href("/learn"), label: t("Learn"), icon: "book" },
     { href: href("/review"), label: t("Review"), icon: "cards", badge: due },
-    { href: href("/practice"), label: t("Practice"), icon: "target" },
+    lang === "ar" ? { href: href("/practice"), label: t("Practice"), icon: "target" } : { href: "/", label: "Home", icon: "home" },
   ];
   return (
     <>

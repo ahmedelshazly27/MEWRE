@@ -137,6 +137,10 @@ export interface Activity {
   seconds: number;
   answers: number;
   reviews: number;
+  /** Reviews of cards already seen before (due reviews, not first introductions). */
+  dueReviews?: number;
+  /** Of those, how many were recalled (rated Good or Easy): the honest retention measure. */
+  recalled?: number;
 }
 
 /** Latest written answer per question: the learner's portfolio of real drafts. */
@@ -198,7 +202,7 @@ export function derive(events: LearnEvent[], opts: { retention?: number; day?: (
   const act = (ts: number) => {
     const k = day(ts);
     let a = d.activity.get(k);
-    if (!a) d.activity.set(k, (a = { seconds: 0, answers: 0, reviews: 0 }));
+    if (!a) d.activity.set(k, (a = { seconds: 0, answers: 0, reviews: 0, dueReviews: 0, recalled: 0 }));
     return a;
   };
   const evidence = (concepts: string[] | undefined, score: number, source: string, at: number) => {
@@ -258,7 +262,12 @@ export function derive(events: LearnEvent[], opts: { retention?: number; day?: (
         const next = review(base, p.rating, now, retention, false);
         d.cards.set(p.card, { ...next, introducedAt: prev?.introducedAt ?? e.at });
         if (!prev) d.reviewDays.set(day(e.at), (d.reviewDays.get(day(e.at)) ?? 0) + 1);
-        act(e.at).reviews++;
+        const a = act(e.at);
+        a.reviews++;
+        if (prev) {
+          a.dueReviews = (a.dueReviews ?? 0) + 1;
+          if (p.rating >= 3) a.recalled = (a.recalled ?? 0) + 1;
+        }
         if (p.concepts?.length) evidence(p.concepts, ratingScore(p.rating), "card", e.at);
         break;
       }

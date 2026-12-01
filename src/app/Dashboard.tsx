@@ -9,6 +9,7 @@ import { competencyScores, readinessBand, readinessScore } from "@/lib/readiness
 import { useT } from "@/lib/useLang";
 import { fwd } from "@/lib/i18n";
 import { TrackCards } from "@/components/tracks";
+import { TodayCard } from "@/views/TodayView";
 import { Button, Card, EmptyState, MasteryBadge, Pill, ProgressBar, Stat, fmtDuration } from "@/components/ui";
 
 export function Dashboard() {
@@ -92,6 +93,8 @@ export function Dashboard() {
       </div>
 
 
+
+      {lang === "en" && <TodayCard />}
 
       {lang === "en" && (
         <section>

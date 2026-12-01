@@ -8,6 +8,7 @@ import { QuizRunner } from "@/components/quiz/QuizRunner";
 import { CompleteButton, LessonTimer, NotesPanel } from "@/components/lesson/LessonClient";
 import { TutorDrawer } from "@/components/lesson/TutorDrawer";
 import { Markdown } from "@/components/Markdown";
+import { LessonApply, LessonRecall } from "@/components/lesson/LessonMethod";
 import { Card, LAYER_HINT_GENERAL, LAYER_HINT_PERSONAL, LAYER_META, Pill } from "@/components/ui";
 import { UntranslatedNote } from "./UntranslatedNote";
 
@@ -47,6 +48,12 @@ export function LessonView({ moduleId, lessonId, lang }: { moduleId: string; les
         </div>
         <h1 className="text-3xl font-semibold tracking-tight">{lesson.title}</h1>
         <p className="mt-2 text-lg text-muted">{lesson.summary}</p>
+        {lesson.takeaway && (
+          <div className="mt-3 rounded-lg border-s-4 border-accent bg-accent-soft/30 px-3 py-2">
+            <div className="text-xs font-semibold uppercase tracking-wide text-accent">The one thing to remember</div>
+            <Markdown className="prose-compact font-medium [&_p]:my-0">{lesson.takeaway}</Markdown>
+          </div>
+        )}
       </header>
 
       <Card className="mb-8">
@@ -112,6 +119,8 @@ export function LessonView({ moduleId, lessonId, lang }: { moduleId: string; les
         </section>
       ))}
 
+      {lang === "en" && <LessonRecall lessonId={lesson.id} takeaway={lesson.takeaway} objectives={lesson.objectives} />}
+
       <section id="quiz" className="mb-10 scroll-mt-20">
         <div className="mb-2 flex items-center gap-2">
           <Pill tone="ok">{t(lang, "Retrieval practice")}</Pill>
@@ -123,6 +132,8 @@ export function LessonView({ moduleId, lessonId, lang }: { moduleId: string; les
           <CompleteButton lessonId={lesson.id} />
         </div>
       </section>
+
+      {lang === "en" && lesson.apply && <LessonApply lessonId={lesson.id} apply={lesson.apply} />}
 
       <section className="mb-10 grid gap-4 md:grid-cols-2">
         <Card>
