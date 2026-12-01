@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "Razors and the Feynman check: testing your own thinking",
   summary:
     "Two razors for cutting away bad explanations (Ockham's parsimony, Hanlon's charity), the illusion of explanatory depth that makes us think we understand more than we do (Rozenblit and Keil), the Feynman technique that exposes it, and a short routine that combines every tool in the module.",
-  minutes: 40,
+  minutes: 45,
+  takeaway: "Test the simple and the charitable explanation first, and never trust that you understand something until you have explained it out loud, step by step, in plain words.",
+  apply: "Before your next briefing or presentation this week, pick the one concept the decision depends on and explain it out loud to a colleague outside your team in two minutes. Write down every point where you stalled, and check those points before the meeting.",
   objectives: [
     "You can state Occam's razor accurately, including what Ockham did and did not write, and justify it with the conjunction rule.",
     "You can apply Hanlon's razor at work and name when it does not apply.",
@@ -30,6 +32,39 @@ const lesson: Lesson = {
           md: md`When something goes wrong at work, the room fills with explanations: a conspiracy by a rival department, a contractor out to cheat, a complicated technical theory. Most of the time the true explanation is simpler and less dramatic. The two razors help you choose the likely explanation and keep relationships intact. The Feynman check is the honest test of whether you understand something well enough to brief a minister on it, before you are in the room.`,
         },
         {
+          kind: "timeline",
+          title: "Seven centuries of testing explanations",
+          events: [
+            { year: 1324, label: "Ockham summoned to the pope's court at Avignon", detail: "His parsimony principles date from his writing in the 1320s." },
+            { year: 1639, label: "John Punch's 'entities must not be multiplied'", detail: "The famous Latin wording, wrongly credited to Ockham." },
+            { year: 1941, label: "Heinlein's 'Logic of Empire'", detail: "An early version of Hanlon's razor, in a science-fiction story." },
+            { year: 1974, label: "Feynman's 'Cargo Cult Science' address", detail: "\"You must not fool yourself.\"" },
+            { year: 1980, label: "Hanlon's razor in print", detail: "In Arthur Bloch's Murphy's Law Book Two." },
+            { year: 1989, label: "The self-explanation effect", detail: "Michelene Chi and colleagues: explaining to yourself improves learning." },
+            { year: 2002, label: "The illusion of explanatory depth", detail: "Rozenblit and Keil at Yale." },
+            { year: 2013, label: "Explaining policies moderates opinions", detail: "Fernbach and colleagues." },
+          ],
+          caption: "The razors are old rules of thumb; the evidence on why we overrate our understanding is recent.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was William of Ockham, and what was his world?",
+          md: md`**William of Ockham** (about 1287 to 1347) was an English friar of the **Franciscans**, a Catholic religious order founded by Francis of Assisi in the early 1200s and devoted to poverty. He studied and taught at Oxford in the age of **scholasticism**, when European scholars were trying to fit Christian theology together with Aristotle, whose works had reached Latin Europe in the 12th and 13th centuries, many through translations from Arabic along with the commentaries of Ibn Sina and Ibn Rushd. In 1324 he was summoned to the papal court, then based at **Avignon** in southern France, to answer charges about his teaching. In 1328 he fled after a bitter dispute with Pope John XXII over whether Christ and the apostles owned property, and spent his last years under the protection of the Holy Roman Emperor, Ludwig of Bavaria, in Munich, where he died. **John Punch** (about 1600 to 1661) was an Irish Franciscan who edited the works of earlier scholars.`,
+        },
+        {
+          kind: "callout",
+          tone: "unverified",
+          title: "Not certain: how Ockham died",
+          md: md`Ockham died in Munich in about 1347, the year the **Black Death** (the plague pandemic that killed perhaps a third or more of Europe's population between 1347 and 1351) began spreading through Europe. It is often said he died of it, but the sources do not confirm this, and the exact year of his death is itself uncertain.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Ptolemy and Einstein, in this story?",
+          md: md`**Ptolemy** (Claudius Ptolemaeus, about 100 to 170 CE) was a Greek-speaking astronomer and geographer in **Alexandria**, Egypt, then part of the Roman Empire. His *Almagest* (the name comes from its Arabic title, *al-Majisti*) was the standard astronomy textbook for about 1,400 years in both the Islamic world and Europe. **Albert Einstein** (1879 to 1955) needs little introduction as the physicist of relativity, but the date matters: his 1933 Herbert Spencer Lecture at Oxford was given months after Hitler took power in Germany, and Einstein, who was Jewish, never returned; he settled in Princeton in the United States.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Occam's razor
 
@@ -44,6 +79,12 @@ const lesson: Lesson = {
         },
         { kind: "equation", formula: "pl01-conjunction" },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Hanlon, Bloch, Heinlein and Goethe?",
+          md: md`Almost nothing is known about **Robert J. Hanlon** except that he sent his line to a joke book. **Arthur Bloch**'s *Murphy's Law* books (from 1977) were bestselling collections of humorous 'laws' of everyday failure, named after **Murphy's law**, 'anything that can go wrong will go wrong', which is linked to an American Air Force engineer, Edward Murphy, and rocket-sled tests in about 1949. **Robert Heinlein** (1907 to 1988) was one of the most famous American science-fiction writers; 'Logic of Empire' (1941) appeared in a pulp science-fiction magazine. **Johann Wolfgang von Goethe** (1749 to 1832) was Germany's greatest poet and writer, author of *Faust*; a passage about misunderstanding and neglect causing more trouble than malice is often quoted from his early novel *The Sorrows of Young Werther* (1774). The point: the razor is folk wisdom polished by many hands, not a research finding.`,
+        },
+        {
           kind: "md",
           md: md`### 2. Hanlon's razor
 
@@ -56,9 +97,22 @@ const lesson: Lesson = {
 - **Example:** your file has been waiting three weeks for a signature in another department. Malice explanation: they are blocking you. Hanlon explanation: the person who signs is travelling and nobody has a delegation. A polite call finds out in five minutes.
 - **Say it well:** "I doubt it's deliberate; they're probably overloaded. Let me call and ask."
 
-Soften "stupidity" when you say it aloud: "error", "overload" or "a misunderstanding" keeps it kind.
-
-### 3. The illusion of explanatory depth
+Soften "stupidity" when you say it aloud: "error", "overload" or "a misunderstanding" keeps it kind.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why is Hanlon's razor really Occam's razor applied to people?",
+          answer: "Malice needs several things to be true at once: a motive, a plan and concealment. Error needs only one: a busy or confused person. By the conjunction rule, a story with more assumptions is less likely, so the error explanation should be tested first. And because assuming malice damages the relationship, the cheaper and kinder hypothesis is also the more probable one.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Rozenblit, Keil and Fernbach?",
+          md: md`**Frank Keil** is a cognitive scientist at **Yale University** in the United States who studies how children and adults understand how the world works; **Leonid Rozenblit** was his doctoral student. Their 2002 paper appeared in *Cognitive Science*, a leading journal of the field. **Philip Fernbach** (University of Colorado) and his colleagues extended the idea to politics in 2013, at a time of sharp political division in the United States; asking people to explain step by step how policies such as a flat tax or a carbon trading scheme would work made their views less extreme. Fernbach and Steven Sloman later wrote a popular book on the theme, *The Knowledge Illusion* (2017).`,
+        },
+        {
+          kind: "md",
+          md: md`### 3. The illusion of explanatory depth
 
 > **Memorise:** "We think we understand how things work until we try to explain it step by step."
 
@@ -67,9 +121,23 @@ Soften "stupidity" when you say it aloud: "error", "overload" or "a misunderstan
 - **Evidence strength:** **solid**: replicated across devices, natural phenomena and policies, although the size of the effect varies by domain.
 - **Limits:** it is weaker for facts, procedures and stories than for causal mechanisms. Experts show it less inside their field, which is another way of describing the circle of competence.
 - **Example:** you are sure you understand how a power-purchase agreement's tariff indexation works, until a minister asks "so what happens to the price if inflation is 5 %?"
-- **Say it well:** "Let me try to explain it step by step; that's usually where I find what I don't really know."
-
-### 4. The Feynman technique
+- **Say it well:** "Let me try to explain it step by step; that's usually where I find what I don't really know."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Richard Feynman?",
+          md: md`**Richard Feynman** (1918 to 1988) was an American physicist from New York. In his twenties he worked at Los Alamos on the **Manhattan Project**, the wartime programme that built the atomic bomb (see lesson 2). He shared the 1965 Nobel Prize in Physics for work on how light and electrons interact (quantum electrodynamics). From 1950 he taught at the **California Institute of Technology** (Caltech) in Pasadena, where his lectures for first-year students became *The Feynman Lectures on Physics*. He became famous with the public through his funny memoir *Surely You're Joking, Mr. Feynman!* (1985) and in 1986, on the commission investigating the explosion of the space shuttle *Challenger*, when he dipped a rubber seal in iced water on television to show how cold made it fail. **James Gleick** is a science writer who wrote his biography; **David Goodstein** was a Caltech physicist and colleague.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What is a 'cargo cult'?",
+          md: md`During and after the Second World War, American and Japanese forces flew huge amounts of supplies into islands of Melanesia in the south-west Pacific. Afterwards some islanders built imitation runways, control towers and radio headsets from wood and straw, hoping planes with cargo would return. Feynman used this image in 1974 for research that copies the outward form of science without its substance. Anthropologists point out that real cargo movements were complex religious and political responses to colonial rule, so the popular story is a simplification; Feynman used it as a metaphor, and that is how to use it too.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. The Feynman technique
 
 > **Memorise:** "If you cannot explain it simply, you do not understand it well enough yet: explain, find the gap, go back, simplify."
 
@@ -90,6 +158,11 @@ Soften "stupidity" when you say it aloud: "error", "overload" or "a misunderstan
             { label: "4. Simplify and test", detail: "Rebuild with an analogy, then explain to a real person and watch for confusion" },
           ],
           caption: "Step 3 is the point. A smooth first explanation usually means you skipped the hard part.",
+        },
+        {
+          kind: "explain",
+          prompt: "Why does explaining a concept out loud expose gaps that rereading it does not?",
+          answer: "Rereading builds familiarity: you recognise the words, which feels like understanding. Explaining forces you to produce the causal chain yourself, step by step, and every missing link shows up as a stall or a piece of jargon. That is exactly the illusion of explanatory depth being broken, which is why the gap-finding step is the heart of the Feynman technique.",
         },
         {
           kind: "md",
@@ -339,10 +412,13 @@ You will not run all eight steps on every decision. For a big one, they take abo
     { id: "pl01-l04-f5", front: "Hanlon's razor: sources", back: "Robert J. Hanlon in Bloch's Murphy's Law Book Two (1980); earlier Heinlein, 'Logic of Empire' (1941).", concepts: ["pl01.hanlons-razor"] },
     { id: "pl01-l04-f6", front: "When Hanlon's razor fails", back: "Real adversaries (fraud, negotiation, security) and repeated 'errors' that always favour the same side.", concepts: ["pl01.hanlons-razor"] },
     { id: "pl01-l04-f7", front: "Illusion of explanatory depth", back: "Rozenblit and Keil (2002): confidence in understanding drops when people try to explain the mechanism step by step.", concepts: ["pl01.explanatory-depth"] },
-    { id: "pl01-l04-f8", front: "Feynman technique: four steps", back: "Choose a concept; explain it simply; find the gaps and go back to the source; simplify with an analogy and test on a listener.", concepts: ["pl01.feynman-technique"] },
+    { id: "pl01-l04-f8", front: "Feynman technique: which step does the real work?", back: "Finding the gaps: the points where you stall, wave your hands or use jargon, which send you back to the source.", concepts: ["pl01.feynman-technique"] },
     { id: "pl01-l04-f9", front: "Feynman, 'Cargo Cult Science' (Caltech, 1974)", back: "\"The first principle is that you must not fool yourself, and you are the easiest person to fool.\"", concepts: ["pl01.feynman-technique"] },
     { id: "pl01-l04-f10", front: "Say it well: Occam", back: "\"Before we go for the complicated theory, let's rule out the simple one.\"", concepts: ["pl01.occams-razor"] },
     { id: "pl01-l04-f11", front: "Say it well: Hanlon", back: "\"I doubt it's deliberate; they're probably overloaded. Let me call and ask.\"", concepts: ["pl01.hanlons-razor"] },
+    { id: "pl01-l04-f12", front: "When does Occam's razor fail?", back: "When the simple explanation does not fit all the evidence; it only chooses between explanations that fit equally well, and tells you what to test first, not what is true.", concepts: ["pl01.occams-razor"] },
+    { id: "pl01-l04-f13", front: "Why does the illusion of explanatory depth happen?", back: "We confuse familiarity (I can name it) with mechanism (I can say what causes what), and count what others know as if it were in our heads.", concepts: ["pl01.explanatory-depth"] },
+    { id: "pl01-l04-f14", front: "Did Feynman publish the 'Feynman technique'?", back: "No. It is a later packaging of his habits, such as his student 'Notebook of things I don't know about'.", concepts: ["pl01.feynman-technique"] },
   ],
 };
 

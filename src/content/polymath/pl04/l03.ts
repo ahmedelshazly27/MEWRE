@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Happiness and memory: peak-end, adaptation and forecasting",
   summary:
     "How the remembering self judges experiences (the peak-end rule and duration neglect), why good and bad changes wear off (hedonic adaptation, and where it does not), why we overrate what we are thinking about (the focusing illusion), and why we mispredict how we will feel (affective forecasting and the impact bias).",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "Memory keeps the peak and the end of an experience, and both good and bad changes fade faster than we predict, so design endings for others and judge big choices by an ordinary day.",
+  apply:
+    "Pick one meeting, presentation or visit you run this week and deliberately end it on its strongest moment rather than on admin; afterwards ask one participant what they remember most.",
   objectives: [
     "You can state the peak-end rule and duration neglect, the experiments behind them and their limits.",
     "You can compute a peak-end estimate and use it to design the end of a meeting, a visit or an occasion.",
@@ -31,6 +35,28 @@ const lesson: Lesson = {
           md: md`People will remember your meetings, your presentations, your hospitality at home and the occasions you organise by their best or worst moment and by how they ended, not by how long they lasted. And your own big choices (a job, a salary, a house, a move abroad) are made by a mind that predicts feelings badly. These ideas let you design better experiences for others and make calmer decisions for yourself.`,
         },
         {
+          kind: "timeline",
+          title: "Fifty years of research on happiness and memory",
+          events: [
+            { year: 1971, label: "The hedonic treadmill", detail: "Brickman and Campbell." },
+            { year: 1978, label: "Lottery winners and accident victims", detail: "Brickman, Coates and Janoff-Bulman." },
+            { year: 1993, label: "The cold-water study", detail: "Kahneman and colleagues: peak-end and duration neglect." },
+            { year: 1996, label: "Colonoscopy patients", detail: "Redelmeier and Kahneman take peak-end into medicine." },
+            { year: 1998, label: "California and tenure studies", detail: "Focusing illusion; immune neglect." },
+            { year: 2006, label: "Beyond the hedonic treadmill", detail: "Diener, Lucas and Scollon: adaptation is often incomplete." },
+            { year: 2010, label: "Kahneman and Deaton on income", detail: "The USD 75,000 plateau claim." },
+            { year: 2020, label: "Swedish lottery study", detail: "Big wins raise life satisfaction durably." },
+            { year: 2023, label: "Adversarial collaboration", detail: "Killingsworth, Kahneman and Mellers revise the plateau." },
+          ],
+          caption: "Early striking studies with small samples, later corrected by large data sets: a common pattern in psychology.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who did the peak-end research, and what is a colonoscopy?",
+          md: md`You met **Daniel Kahneman** in lesson 2: the Israeli psychologist whose work on judgement won the 2002 Nobel prize in economics. In the 1990s, working in North America, he turned from how we judge probabilities to how we judge experiences. His partners included **Barbara Fredrickson**, an American psychologist of positive emotions, and **Donald Redelmeier**, a Canadian physician and researcher in Toronto. Redelmeier tested the idea in real medicine with **colonoscopy**: a doctor passes a thin camera through the bowel to look for disease, including cancer. In the studies, patients were awake and rated their pain minute by minute; it could be quite painful, and an unpleasant memory can put people off repeat checks. That is why the finding mattered: if a gentler ending makes people remember the procedure as less bad, more of them come back for checks that save lives.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 1: the peak-end rule and duration neglect
 
@@ -45,6 +71,11 @@ const lesson: Lesson = {
 | **Say it well** | "People remember the best moment and the ending, so let's make sure we finish this workshop on something strong, not on the admin." |`,
         },
         { kind: "equation", formula: "pl04-peak-end" },
+        {
+          kind: "explain",
+          prompt: "Why is the length of an experience largely lost when we remember it, and why does that make the ending so powerful?",
+          answer: "Memory does not keep a recording; it keeps a summary built from a few representative moments, mainly the most intense one and the last one. Duration is not a moment, so it barely enters the summary. The ending is always one of the moments kept, which is why changing only the last part (a slightly warmer 30 seconds, a gentler end to a procedure, a warm farewell) can change how the whole episode is remembered.",
+        },
         {
           kind: "chart",
           chart: "line",
@@ -71,6 +102,12 @@ const lesson: Lesson = {
           caption: "Illustrative ratings with the design of Kahneman and colleagues (1993); 0 after 60 s means the hand is out of the water. The long trial contains all the pain of the short one plus more, yet ends better: peak-end score 6.5 against 8.",
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who studied adaptation, and what is a panel study?",
+          md: md`**Philip Brickman** and **Donald Campbell** were American psychologists; in 1971, at a time when the United States was rich but argued about whether growth made people happier, they suggested that we judge everything against a moving baseline. In 1978 Brickman, with **Dan Coates** and **Ronnie Janoff-Bulman**, interviewed winners of the Illinois State Lottery and people paralysed in accidents. The later correction came from **panel studies**: surveys that ask the same people the same questions every year for decades, such as the German Socio-Economic Panel (running since 1984). They let researchers see each person before and after a marriage, a job loss or a disability, instead of comparing different people once. **Ed Diener** (1946 to 2021), an American psychologist nicknamed "Dr Happiness", and **Richard Lucas** led this work. The Swedish study used national lottery records, since Sweden keeps unusually complete data on its citizens.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 2: hedonic adaptation (the hedonic treadmill)
 
@@ -82,9 +119,17 @@ const lesson: Lesson = {
 | **Evidence strength** | **Real but overstated in its popular form.** The 1978 samples were small (22 winners). Large panel studies (Richard Lucas and colleagues; Diener, Lucas and Scollon, "Beyond the hedonic treadmill", 2006) show adaptation is often **incomplete**: after unemployment, disability or divorce many people stay below their earlier life satisfaction for years, while the boost from marriage fades to baseline within a few years on average. A large Swedish lottery study (Lindqvist, Östling and Cesarini, 2020) found big wins raised **life satisfaction** durably, with much smaller effects on day-to-day happiness. |
 | **Limits** | People do not adapt fully to some things: chronic pain, long commutes, noise, unemployment, loneliness. And it applies less to experiences that keep varying (friendships, learning, hobbies with progress). |
 | **Example** | The thrill of a promotion lasts weeks; the new salary feels normal within months, and the comparison moves to the next grade. |
-| **Say it well** | "I'll enjoy the new car, but I know it will feel normal in three months. I would rather spend on things that do not get old, like trips with family." |
-
-### Idea 3: the focusing illusion
+| **Say it well** | "I'll enjoy the new car, but I know it will feel normal in three months. I would rather spend on things that do not get old, like trips with family." |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Why California and the Midwest?",
+          md: md`**California** is the large state on the Pacific coast of the United States, with a sunny, mild climate and an image (Hollywood, beaches, Silicon Valley) of the good life. The **Midwest** is the band of states in the middle north of the country, such as Michigan and Ohio, with farmland, industrial cities and long, harsh winters. Americans commonly assume Californians are happier. In the late 1990s **David Schkade**, an American professor of management, and Kahneman tested that assumption on university students in both regions. The contrast was ideal for the question because the regions differ sharply in one vivid feature, the weather, while ordinary daily life (study, friends, family, money worries) is much the same.`,
+        },
+        {
+          kind: "md",
+          md: md`### Idea 3: the focusing illusion
 
 | | |
 |---|---|
@@ -94,9 +139,17 @@ const lesson: Lesson = {
 | **Evidence strength** | **Good**: the California result and related studies on income and happiness show the same pattern. |
 | **Limits** | Some features really do occupy attention all day (a long commute, a difficult manager, chronic pain), so their effect is not an illusion. |
 | **Example** | "If I worked in Dubai, I would be so much happier": the job title is in focus, the daily commute, the distance from family and the summer heat are not. |
-| **Say it well** | "Kahneman has a line I like: nothing is as important as you think it is while you are thinking about it. Let's ask what the day-to-day would actually look like." |
-
-### Idea 4: affective forecasting and the impact bias
+| **Say it well** | "Kahneman has a line I like: nothing is as important as you think it is while you are thinking about it. Let's ask what the day-to-day would actually look like." |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Gilbert and Wilson, and what is tenure?",
+          md: md`**Daniel Gilbert** is an American psychologist at Harvard, known to the public for his book *Stumbling on Happiness* (2006); **Timothy Wilson** is an American psychologist at the University of Virginia. From the 1990s they studied **affective forecasting**, how well we predict our own future feelings. Their tenure study needs one piece of background. In American universities, a young **assistant professor** works for about six years and is then judged: **tenure** means a permanent post for life; denial usually means leaving the university and often the city. It is one of the biggest career verdicts an academic ever receives, so it is a strong test of whether people overpredict how a setback will feel.`,
+        },
+        {
+          kind: "md",
+          md: md`### Idea 4: affective forecasting and the impact bias
 
 | | |
 |---|---|
@@ -107,6 +160,17 @@ const lesson: Lesson = {
 | **Limits** | Some events are under-predicted (the long grind of caring for a sick relative). People with experience of a kind of event forecast it better. |
 | **Example** | Before an exam result, you are sure a bad grade will ruin the year; a month later it is a story. |
 | **Say it well** | "I know I will feel this less than I think. Most people do. Let's decide as if I will be fine either way." |`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why do people predict that a setback (a rejected application, a lost promotion) will hurt more and for longer than it actually does?",
+          answer: "Two blind spots work together. Focalism: when you imagine the event, it fills the picture, and you forget the rest of life (family, work, friends) that will keep occupying your attention. Immune neglect: you forget how quickly you will cope, explain the setback to yourself and find meaning in it. Both amount to failing to predict your own hedonic adaptation, so the forecast is too strong and too long.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Deaton, Killingsworth and Mellers?",
+          md: md`**Angus Deaton** is a Scottish-born economist at Princeton University who won the Nobel prize in economics in 2015 for his work on consumption, poverty and well-being. **Matthew Killingsworth** is an American happiness researcher at the University of Pennsylvania who measured feelings by pinging people on their phones during the day. **Barbara Mellers**, also at Pennsylvania, is a decision scientist who acted as the neutral arbiter. An **adversarial collaboration** is a method Kahneman championed: researchers whose results disagree design a new study together, agree in advance what would settle it, and publish jointly. It is one of the cleanest ways science has to resolve a dispute.`,
         },
         {
           kind: "callout",
@@ -331,11 +395,15 @@ const lesson: Lesson = {
     { id: "pl04-l03-f3", front: "Cold-water study (1993)", back: "60 s at 14 °C vs the same plus 30 s slightly warmer: about two thirds chose to repeat the longer one.", concepts: ["pl04.peak-end"] },
     { id: "pl04-l03-f4", front: "Experiencing vs remembering self", back: "The one who lives the moments vs the one who keeps the story and makes the choices (Kahneman).", concepts: ["pl04.two-selves"] },
     { id: "pl04-l03-f5", front: "Hedonic treadmill: who named it", back: "Brickman and Campbell, 1971.", concepts: ["pl04.hedonic-adaptation"] },
-    { id: "pl04-l03-f6", front: "Where people adapt incompletely", back: "Unemployment, disability, chronic pain, loneliness, long commutes.", concepts: ["pl04.hedonic-adaptation"] },
+    { id: "pl04-l03-f6", front: "Do people fully adapt to losing their job?", back: "No: panel studies find many stay below their earlier life satisfaction for years after unemployment.", concepts: ["pl04.hedonic-adaptation"] },
     { id: "pl04-l03-f7", front: "Focusing illusion (Kahneman's line)", back: "\"Nothing in life is as important as you think it is while you are thinking about it.\"", concepts: ["pl04.focusing-illusion"] },
     { id: "pl04-l03-f8", front: "California study", back: "Schkade and Kahneman, 1998: similar satisfaction in the Midwest and California, but both predicted Californians happier.", concepts: ["pl04.focusing-illusion"] },
     { id: "pl04-l03-f9", front: "Impact bias", back: "Overestimating how strongly and how long future events will affect your feelings (Gilbert and Wilson).", concepts: ["pl04.impact-bias"] },
     { id: "pl04-l03-f10", front: "Income and happiness (2023 consensus)", back: "For most people happiness rises with log income; a plateau appears only in the least happy group.", concepts: ["pl04.hedonic-adaptation"] },
+    { id: "pl04-l03-f11", front: "Immune neglect (Gilbert and Wilson)", back: "Forgetting, when you predict your feelings, how quickly you will cope with and make sense of a setback.", concepts: ["pl04.impact-bias"] },
+    { id: "pl04-l03-f12", front: "When is the peak-end rule weakest?", back: "For long, varied experiences (a holiday, a year of work), where the trend and meaningful moments also shape the memory.", concepts: ["pl04.peak-end"] },
+    { id: "pl04-l03-f13", front: "Why is the focusing illusion not an illusion for a long daily commute?", back: "Because the commute really does take your attention every day, so its effect on happiness is real.", concepts: ["pl04.focusing-illusion"] },
+    { id: "pl04-l03-f14", front: "Running a ministry workshop: what does the peak-end rule tell you to do?", back: "Move the admin to the middle and end on the strongest, most concrete moment, such as agreed actions or the best case study.", concepts: ["pl04.peak-end"] },
   ],
   scenarios: [
     {

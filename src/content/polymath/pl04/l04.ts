@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Perception and memory: Weber-Fechner, forgetting and spacing",
   summary:
     "Why we notice differences as ratios (Weber's law), why sensation grows with the logarithm of the stimulus (Fechner's law) and how Stevens corrected it, then how memory decays (Ebbinghaus's forgetting curve) and the two best-supported ways to beat it: spacing and retrieval practice. The lesson ends with the system you will use to memorise this track.",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "We feel change as a ratio of what we already have, and we forget most new material within days unless we recall it again at spaced intervals.",
+  apply:
+    "For the next seven days, spend ten minutes each morning answering this module's flashcards out loud before flipping them, in a spaced scheduler; on day 7, retell two ideas in a minute each without notes.",
   objectives: [
     "You can state Weber's law, Fechner's law and Stevens's power law, with origins, and compute a just-noticeable difference.",
     "You can explain why prices, salaries and decibels are felt in ratios, and connect it to Janet's law.",
@@ -32,6 +36,27 @@ const lesson: Lesson = {
           md: md`You want to carry dozens of named ideas, with their origins and a good sentence for each, and you are busy and easily distracted. The forgetting curve says most of what you read today will be gone in a week unless you act; the spacing and testing effects tell you exactly how to act, in minutes a day. Weber and Fechner, meanwhile, explain why a KWD 50 raise feels like a lot on one salary and nothing on another, why Janet's law has a logarithm in it, and how to frame numbers in negotiations.`,
         },
         {
+          kind: "timeline",
+          title: "From weights in Leipzig to flashcard software",
+          events: [
+            { year: 1834, label: "Weber's De Tactu", detail: "Touch and lifted weights: the just-noticeable difference." },
+            { year: 1860, label: "Fechner's Elements of Psychophysics", detail: "Sensation grows with the logarithm of the stimulus." },
+            { year: 1879, label: "Wundt's laboratory in Leipzig", detail: "Experimental psychology becomes a discipline." },
+            { year: 1885, label: "Ebbinghaus's Memory", detail: "The forgetting curve and the first hint of spacing." },
+            { year: 1957, label: "Stevens's power law", detail: "Direct magnitude estimates replace Fechner's logarithm." },
+            { year: 1987, label: "SM-2 algorithm", detail: "Woźniak's SuperMemo schedules reviews by computer." },
+            { year: 2006, label: "Testing effect study; spacing meta-analysis", detail: "Roediger and Karpicke; Cepeda and colleagues." },
+            { year: 2015, label: "Ebbinghaus replicated", detail: "Murre and Dros obtain a very similar curve." },
+          ],
+          caption: "Psychology's oldest laws came from Leipzig and Berlin in the nineteenth century; the tools to use them came with computers.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Weber, and what was Germany like in 1834?",
+          md: md`**Ernst Heinrich Weber** (1795 to 1878) was a professor of anatomy and physiology at the University of Leipzig. In 1834 there was no single German state: Germany was a patchwork of kingdoms and duchies, and Leipzig belonged to the Kingdom of Saxony. Unification came only in 1871. But German universities were becoming the world's leaders in experimental science, and physiology, the study of how the body works, was moving from description to measurement. Weber asked a simple measurable question: how much heavier must a weight be before a blindfolded person notices the difference? His answer, a fixed fraction rather than a fixed amount, was one of the first quantitative laws about the mind, and Leipzig became the birthplace of experimental psychology.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 1: Weber's law
 
@@ -46,6 +71,18 @@ const lesson: Lesson = {
 | **Say it well** | "It is Weber's law with money: fifty dinars on a small price feels huge, on a big contract nobody notices." |`,
         },
         { kind: "equation", formula: "pl04-weber" },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Fechner?",
+          md: md`**Gustav Theodor Fechner** (1801 to 1887) was a physicist at the University of Leipzig, where he had studied medicine while Weber taught there. Around 1840, after damaging his eyes in experiments on afterimages (which included looking at the sun), he fell into a long illness and gave up his chair. He emerged with a philosophical mission: to show that mind and matter are two sides of one reality, and to measure the link between them. **Psychophysics**, his name for that project, was the result. His *Elemente der Psychophysik* (1860) inspired Wilhelm Wundt, who opened the first psychology laboratory in Leipzig in 1879, and Hermann Ebbinghaus, who used Fechner's methods to measure memory. Without Fechner, psychology might have stayed a branch of philosophy for much longer.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Dehaene and the Mundurucu?",
+          md: md`**Stanislas Dehaene** is a French cognitive neuroscientist at the Collège de France in Paris who studies how the brain handles numbers. The **Mundurucu** are an Indigenous people of the Amazon rainforest in Brazil; their language has exact number words only up to about five, and many adults have had little schooling. That makes them a natural test of a deep question: is our sense of number logarithmic by nature, with school teaching us the evenly spaced number line? Their result, below, suggests that the logarithm may be where we start.`,
+        },
         {
           kind: "md",
           md: md`### Idea 2: Fechner's law
@@ -62,6 +99,17 @@ const lesson: Lesson = {
         },
         { kind: "equation", formula: "pl04-fechner" },
         {
+          kind: "explain",
+          prompt: "Why does Weber's law (you notice a fixed fraction) lead to Fechner's logarithm (equal ratios feel like equal steps)?",
+          answer: "If each just-noticeable step is the same fraction of the current level, then climbing from one level to another takes a number of steps that depends only on the ratio between them, not the difference. Counting those equal-feeling steps from the threshold upwards gives a logarithm of the intensity. That is why going from 1,000 to 1,500 feels like the same step as going from 2,000 to 3,000: both are a factor of 1.5. It is the same mathematics as Janet's law, with intensity in place of age.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Stevens?",
+          md: md`**Stanley Smith Stevens** (1906 to 1973) was an American psychologist at Harvard. In the 1950s, when American psychology was building precise measurement methods after the Second World War, he challenged Fechner by simply asking people to put numbers on how strong a sensation felt. He is also known for the classification of measurement scales (nominal, ordinal, interval, ratio) still taught in statistics courses.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 3: Stevens's power law
 
@@ -76,6 +124,12 @@ const lesson: Lesson = {
 | **Say it well** | "Stevens later showed it is more a power law than a log, but the point stands: what we feel is not proportional to what is there." |`,
         },
         { kind: "equation", formula: "pl04-stevens" },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Ebbinghaus?",
+          md: md`**Hermann Ebbinghaus** (1850 to 1909) was a German psychologist who, after serving in the Franco-Prussian War of 1870 to 1871 and finishing a doctorate in philosophy, decided to do for memory what Fechner had done for sensation: measure it. At the time, most scholars believed the "higher" mind could only be studied by reflection. With no laboratory and no assistants, he spent years memorising thousands of lists of **nonsense syllables** (such as "DAX" or "BOK"), chosen so that meaning and prior knowledge would not distort the results, and timed himself relearning them after different delays. *Über das Gedächtnis* (1885), written while he taught at the University of Berlin, was the first experimental study of memory, and his curve is still reproduced today.`,
+        },
         {
           kind: "md",
           md: md`### Idea 4: the Ebbinghaus forgetting curve
@@ -111,6 +165,12 @@ const lesson: Lesson = {
         },
         { kind: "equation", formula: "pl04-forgetting" },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who are the modern memory researchers?",
+          md: md`Ebbinghaus worked alone in the 1880s; today memory is studied by large university teams. **Jaap Murre** and **Joeri Dros** are Dutch psychologists at the University of Amsterdam who in 2015 repeated his self-experiment. **Nicholas Cepeda** and colleagues, working in North America, pooled hundreds of spacing experiments in 2006. **Henry Roediger** and **Jeffrey Karpicke** were psychologists at Washington University in St Louis, in the United States, when they ran the 2006 testing study. **John Dunlosky** led a 2013 review of ten popular study techniques for teachers and students. This research matters to schools because, for a century, students had mostly been told to reread and highlight, the two techniques that turned out to work least well.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 5: the spacing effect
 
@@ -135,6 +195,11 @@ const lesson: Lesson = {
 | **Limits** | Works best with feedback (check the answer). Feels harder and less fluent than rereading, so people underrate it. |
 | **Example** | Flashcards answered out loud before you flip them, not read front and back. |
 | **Say it well** | "Rereading feels productive but testing yourself is what actually works; the research on that is very consistent." |`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does testing yourself beat rereading for long-term memory, even though rereading feels more productive?",
+          answer: "Rereading makes the text look familiar, and familiarity feels like knowing, but it does not exercise the path you will need later. Recalling forces you to rebuild the memory from cues, and that effortful retrieval strengthens it; failed attempts also show you exactly what you do not know. Spacing the tests adds to the effect, because a partly forgotten item takes more effort to retrieve. That is why Roediger and Karpicke's rereaders looked slightly better after five minutes but much worse after a week.",
         },
         {
           kind: "callout",
@@ -176,6 +241,12 @@ const lesson: Lesson = {
             { md: md`$t = 2.6$ days.`, hidden: true, check: { prompt: "Days until recall falls to 0.9", answer: 2.6, unit: "days", tolerance: { abs: 0.1 } } },
           ],
           result: md`Higher stability means longer safe gaps. Spaced-repetition software automates exactly this: it schedules each card shortly before you are likely to forget it.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who built spaced-repetition software?",
+          md: md`In the 1980s, personal computers were new and **Piotr Woźniak**, a Polish student in Poznań, wanted to learn English and biology faster. He began scheduling his own flashcard reviews by hand, then wrote a program, **SuperMemo**, to do it; his 1987 version of the scheduling rule is called **SM-2**. **Anki**, a free flashcard program that appeared in the 2000s and is now widely used by medical and language students, adopted a version of SM-2. In 2023 Anki added **FSRS**, a newer scheduler fitted to millions of real reviews. You do not need to know the algorithms; you need to know that they put the spacing effect on autopilot.`,
         },
         {
           kind: "md",
@@ -380,6 +451,8 @@ Five successful reviews cover about five months. A card you forget drops back to
     { id: "pl04-l04-f10", front: "Testing effect: landmark study", back: "Roediger and Karpicke, 2006: after a week, tested students recalled far more than rereaders.", concepts: ["pl04.testing-effect"] },
     { id: "pl04-l04-f11", front: "Two highest-utility study techniques (Dunlosky et al., 2013)", back: "Practice testing and distributed practice.", concepts: ["pl04.testing-effect", "pl04.spacing-effect"] },
     { id: "pl04-l04-f12", front: "SM-2 default review gaps", back: "1 day, 6 days, then each gap times 2.5 (15, 37.5, about 94 days).", concepts: ["pl04.spacing-effect"] },
+    { id: "pl04-l04-f13", front: "Why does spacing out study beat cramming for long-term memory?", back: "A partly forgotten item takes effort to retrieve, and effortful retrieval strengthens the memory more than easy repetition.", concepts: ["pl04.spacing-effect"] },
+    { id: "pl04-l04-f14", front: "Why does a KWD 50 raise feel big on KWD 600 a month but barely register on KWD 1,500 (Weber)?", back: "We notice change as a fraction of the base: about 8 % of 600, but only about 3 % of 1,500.", concepts: ["pl04.weber-law"] },
   ],
 };
 

@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "Mental models, the latticework and the map",
   summary:
     "What a mental model is (Craik), why Munger argued for a latticework of models from many fields, why a single favourite model distorts what you see (the law of the instrument), and why every model is a simplified map that must never be confused with the territory (Korzybski, Box).",
-  minutes: 40,
+  minutes: 45,
+  takeaway: "Every idea in your head is a simplified map; judge with several maps from different fields, and always ask what your favourite one leaves out.",
+  apply: "Before your next steering or project meeting, write down the problem on the agenda and three lenses (for example engineering, incentives, people) with what each predicts. In the meeting, say the one-line three-lens version and note how the discussion changed.",
   objectives: [
     "You can state Craik's idea of a mental model and Munger's latticework in one sentence each, with origin and date.",
     "You can explain the law of the instrument and spot it in a meeting (including in yourself).",
@@ -30,6 +32,33 @@ const lesson: Lesson = {
           md: md`You already collect named laws and effects. The difference between a collector and a polymath is **use**: knowing which idea fits the situation in front of you, what it leaves out, and how to say it in one natural sentence. At the ministry you sit between engineers, finance people, lawyers and officials, each with their own favourite model. The person who can see a problem through several of those lenses, and say so calmly, is the person whose summary gets adopted.`,
         },
         {
+          kind: "timeline",
+          title: "Where the five ideas came from",
+          events: [
+            { year: 1893, label: "Lewis Carroll's mile-to-the-mile map", detail: "A joke about a perfect, useless map in *Sylvie and Bruno Concluded*." },
+            { year: 1931, label: "Korzybski: the map is not the territory", detail: "Paper at a scientific meeting in New Orleans; book *Science and Sanity* in 1933." },
+            { year: 1943, label: "Craik: the mind runs small-scale models", detail: "*The Nature of Explanation*, written in Cambridge during the Second World War." },
+            { year: 1953, label: "Isaiah Berlin: the hedgehog and the fox", detail: "An essay on Tolstoy that gave Tetlock his two types of expert." },
+            { year: 1964, label: "Kaplan: the boy with a hammer", detail: "*The Conduct of Inquiry*; Maslow's version followed in 1966." },
+            { year: 1976, label: "Box: all models are wrong", detail: "The full 'but some are useful' wording came in 1979." },
+            { year: 1994, label: "Munger's latticework talk", detail: "To business students at the University of Southern California." },
+            { year: 2005, label: "Tetlock: foxes beat hedgehogs", detail: "*Expert Political Judgment*, about two decades of expert forecasts." },
+          ],
+          caption: "Read it left to right: a century of people, from a children's author to an investor, saying the same thing in different ways. Models are useful simplifications, and one model is not enough.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the Second World War?",
+          md: md`Several ideas in this module were born during it, so here is the frame. The **Second World War** (1939 to 1945) was the largest war in history. On one side were the **Axis** powers, mainly Nazi Germany, Italy and Japan; on the other the **Allies**, mainly Britain and its empire, the Soviet Union, the United States and China. It began when Germany invaded Poland in September 1939 and ended in 1945 with Germany's surrender in May and Japan's in August, after the United States dropped atomic bombs on Hiroshima and Nagasaki. Roughly 70 to 85 million people died. Governments drafted scientists into the war effort: radar, code-breaking, gunnery, operations research and the atomic bomb. That pressure to solve real problems fast shaped how many thinkers in this module worked.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Kenneth Craik?",
+          md: md`**Kenneth Craik** (1914 to 1945) was a young Scottish psychologist and philosopher at the University of **Cambridge**, England. He wrote *The Nature of Explanation* in 1943, in the middle of the Second World War, while working on practical military problems such as how soldiers and pilots see, aim and tire. His idea that the brain builds a small working model of the world, and tests actions on it before acting, came decades before computers made the idea of 'simulation' familiar. He died in 1945, aged 31, after a cycling accident in Cambridge. Later cognitive scientists, notably **Philip Johnson-Laird** (a British psychologist who worked at Cambridge and then Princeton University in the United States), turned his short book into a whole research programme. That is why the term 'mental model' starts with him.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Mental model
 
@@ -40,9 +69,23 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid** as a description of cognition (a large research programme on reasoning with mental models). The popular claim that "learning 100 models makes you wise" is **not tested**: treat it as practitioner advice.
 - **Limits:** a model is only as good as its fit. A wrong model run confidently is worse than no model, because it feels like knowledge.
 - **Example:** you predict that a PV tender will attract fewer bids if the bid bond is raised. You did not run the tender twice: you ran a model of bidder behaviour.
-- **Say it well:** "My mental model here is simple: if we make bidding more expensive, fewer people bid. Does anyone see it differently?"
-
-### 2. The latticework of mental models
+- **Say it well:** "My mental model here is simple: if we make bidding more expensive, fewer people bid. Does anyone see it differently?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Charlie Munger, and what is Berkshire Hathaway?",
+          md: md`**Charlie Munger** (1924 to 2023) was an American lawyer turned investor. For about 45 years he was the partner and vice chairman of **Warren Buffett** at **Berkshire Hathaway**, a company based in Omaha, Nebraska, in the middle of the United States. Buffett took control of it in 1965 when it was a failing textile mill and turned it into one of the world's largest companies, owning insurers, a railway, energy utilities and large stakes in firms such as Coca-Cola and Apple. Munger was famous for blunt, funny talks on how to think, drawing on psychology, biology, physics and history rather than only finance. His 1994 talk was given to students at the **University of Southern California** (USC), a private university in Los Angeles. He died in November 2023, a few weeks before turning 100.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Philip Tetlock and Isaiah Berlin?",
+          md: md`**Philip Tetlock** (born 1954) is a Canadian-American psychologist, now at the University of Pennsylvania. Starting in the 1980s, during the **Cold War** (the long rivalry, from about 1947 to 1991, between the United States and the Soviet Union, fought through arms races and proxy wars rather than direct battle), he asked several hundred experts to make tens of thousands of checkable predictions about politics and economics, then scored them years later. Most experts did little better than simple rules. **Isaiah Berlin** (1909 to 1997) was a philosopher born in Riga (today Latvia, then part of the Russian Empire) who fled the Russian Revolution as a child and taught at Oxford. His 1953 essay borrowed a line from the ancient Greek poet Archilochus: 'the fox knows many things, but the hedgehog knows one big thing.' Tetlock used Berlin's two animals to name his two kinds of thinker.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. The latticework of mental models
 
 > **Memorise:** "Hang your experience on the big models from many disciplines, not on one."
 
@@ -51,9 +94,22 @@ const lesson: Lesson = {
 - **Evidence strength:** **mixed, but supportive.** There is no experiment on the latticework itself. The closest evidence is Philip **Tetlock**'s *Expert Political Judgment* (2005): over about two decades of forecasts, experts who drew on many ideas ("foxes", after Isaiah Berlin's essay *The Hedgehog and the Fox*, 1953) forecast better than experts who organised everything around one big idea ("hedgehogs").
 - **Limits:** breadth without depth is trivia. Munger also insisted on mastering the basics of each model, and on staying inside your circle of competence (lesson 3).
 - **Example:** a director asks why a contractor's schedule keeps slipping. Engineering says: the critical path. Economics says: the delay penalty is capped, so speed is not worth paying for. Psychology says: the planning fallacy. All three are true, and the fix needs all three.
-- **Say it well:** "I tried looking at this from three angles: the technical one, the incentives, and plain human optimism. They point the same way."
-
-### 3. The law of the instrument (the man with a hammer)
+- **Say it well:** "I tried looking at this from three angles: the technical one, the incentives, and plain human optimism. They point the same way."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why would an expert who draws on many ideas forecast better than one who organises everything around one big idea?",
+          answer: "One big idea makes confident predictions that fit the idea, even when the situation is different. Several ideas give several predictions; when they disagree, the fox becomes more cautious, and when they agree, the forecast is more likely to be right. Each model catches errors the others miss, so the mix is better calibrated. This is why Tetlock's foxes beat the hedgehogs.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Abraham Kaplan and Abraham Maslow?",
+          md: md`Two American scholars of the 1960s, a decade when the social sciences in the United States were growing fast and arguing about their methods. **Abraham Kaplan** (1918 to 1993) was a philosopher, born in Odessa (then in the Russian Empire, today in Ukraine) and raised in the United States; *The Conduct of Inquiry* (1964) was a widely used book on how to do research in the behavioural sciences, and his hammer line was a warning to researchers who pick a method first and a question second. **Abraham Maslow** (1908 to 1970) was a psychologist, best known for his 'hierarchy of needs' (1943), the pyramid from food and safety up to self-fulfilment that management courses still teach. Both were criticising their own fields: experts, not amateurs, are the ones most tempted by one favourite tool.`,
+        },
+        {
+          kind: "md",
+          md: md`### 3. The law of the instrument (the man with a hammer)
 
 > **Memorise:** "If the only tool you have is a hammer, everything looks like a nail."
 
@@ -62,9 +118,23 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid as an observation** (related findings on functional fixedness and the Einstellung effect, where a learned method blocks a better one). The aphorism itself is not a measured law.
 - **Limits:** sometimes the hammer really is the right tool. Specialists are valuable precisely because they have a very good hammer. The problem is having only one.
 - **Example:** a finance analyst treats every project as an NPV question; an engineer treats every delay as a technical problem; a lawyer treats every dispute as a contract clause. In a steering committee you can hear all three at once.
-- **Say it well:** "I might be the man with a hammer here, since I am an engineer, so let me ask finance how they see it."
-
-### 4. The map is not the territory
+- **Say it well:** "I might be the man with a hammer here, since I am an engineer, so let me ask finance how they see it."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Alfred Korzybski?",
+          md: md`**Alfred Korzybski** (1879 to 1950) was born into a noble family in Warsaw, at a time when Poland did not exist as a state and Warsaw belonged to the Russian Empire. He trained as an engineer. In the **First World War** (1914 to 1918, fought mainly between Germany and Austria-Hungary on one side and France, Britain and Russia on the other) he served in the Russian army, was wounded, and was sent to North America on military business. He stayed in the United States and spent the rest of his life on what he called **general semantics**: how the words and models we use shape, and distort, what we think. He founded an institute for it in Chicago in 1938. The **AAAS** (American Association for the Advancement of Science, founded 1848) is the largest scientific society in the United States, so the 1931 meeting was a serious scientific audience.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Lewis Carroll and Jorge Luis Borges?",
+          md: md`Two fiction writers who made the map point as a joke. **Lewis Carroll** was the pen name of Charles Dodgson (1832 to 1898), a mathematics lecturer at Oxford in Victorian England, when Britain ruled the largest empire of the age. He is famous for *Alice's Adventures in Wonderland* (1865). In a later novel, a character boasts that his country made a map 'on the scale of a mile to the mile', which was never unfolded because farmers complained it would block the sunlight. **Jorge Luis Borges** (1899 to 1986) was an Argentine writer from Buenos Aires, known for very short stories full of puzzles about infinity, libraries and mirrors; he later directed Argentina's national library while going blind. His one-paragraph story describes an empire whose mapmakers built a map as big as the empire itself, which later generations left to rot in the desert.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. The map is not the territory
 
 > **Memorise:** "A map is not the territory it represents, but if correct, it has a similar structure, which is what makes it useful."
 
@@ -73,9 +143,17 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid** as a logical point; it is a principle, not an empirical finding.
 - **Limits:** "the map is not the territory" is not an excuse to ignore maps. Without the model you have nothing to check reality against.
 - **Example:** a PV yield report (the map) says 2,000 kWh/kWp; the plant (the territory) has dust storms, inverter trips and a grid that curtails at noon. A dashboard showing 100 % of KPIs green is a map; the contractor's site is the territory.
-- **Say it well:** "The report is a good map, but let's go and look at the territory before we sign."
-
-### 5. All models are wrong, but some are useful
+- **Say it well:** "The report is a good map, but let's go and look at the territory before we sign."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was George Box?",
+          md: md`**George E. P. Box** (1919 to 2013) was an English statistician. He trained as a chemist, and during the Second World War, as a young soldier working on experiments, he found he needed statistics to make sense of the results and taught himself. After the war he worked for **Imperial Chemical Industries** (ICI), then one of Britain's biggest companies, designing experiments to improve chemical plants. He moved to the United States and in 1960 founded the statistics department at the University of Wisconsin in Madison. His career was spent building models of real industrial processes that had to work on a factory floor, not just in a textbook. That is why his famous line is practical: no model is exactly true, so the question is whether it is good enough to act on.`,
+        },
+        {
+          kind: "md",
+          md: md`### 5. All models are wrong, but some are useful
 
 > **Memorise:** "All models are wrong, but some are useful." (George Box)
 
@@ -85,6 +163,11 @@ const lesson: Lesson = {
 - **Limits:** "useful" is relative to a purpose. A model useful for a 20-year tariff decision may be useless for tomorrow's dispatch.
 - **Example:** a simple levelised-cost spreadsheet is "wrong" (it ignores curtailment and grid costs) but useful for ranking bids. It is not useful for deciding where to connect the plant.
 - **Say it well:** "It is a simplified model, like all of them; the question is whether it is good enough for this particular decision."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why is a map useful precisely because it is wrong somewhere, and what does Box add to Korzybski?",
+          answer: "A map helps because it leaves out detail you do not need; a map with every detail would be as big and confusing as the land itself, as Carroll and Borges joked. But anything left out can be the thing that matters, so every map is wrong somewhere. Korzybski warns you not to confuse the two. Box adds the practical test: do not ask whether a model is true, ask whether it is useful for this particular decision.",
         },
         {
           kind: "md",
@@ -137,6 +220,11 @@ const lesson: Lesson = {
             { md: md`**Say it well, in under 30 seconds:** "I see three possible reasons: the technology, the economics for the household, and the hassle of applying. My guess is the economics matter most, but we can test it quickly: how many people started the application and did not finish?"` },
           ],
           result: md`Three lenses from three fields turned an engineer's instinct into a balanced answer with a test. Notice that you did not need to name Munger or Maslow: the models did the work, and the names stayed in your head.`,
+        },
+        {
+          kind: "explain",
+          prompt: "In the rooftop solar example, why was the first step to name your own hammer before looking through other lenses?",
+          answer: "Your default lens (engineering) feels like the obvious explanation, so you would reach for it without noticing. Naming it out loud turns an invisible habit into one hypothesis among several. Only then do the economic and psychological lenses get a fair hearing, each with its own prediction and test.",
         },
         {
           kind: "md",
@@ -300,12 +388,16 @@ For each, finish the sentence: "My default lens would be ..., so let me also che
     { id: "pl01-l01-f2", front: "Latticework of mental models: who, where, when?", back: "Charlie Munger, talk at the USC business school, 1994 ('A Lesson on Elementary, Worldly Wisdom').", concepts: ["pl01.latticework"] },
     { id: "pl01-l01-f3", front: "Munger: how many models carry most of the load?", back: "About 80 or 90 important models.", concepts: ["pl01.latticework"] },
     { id: "pl01-l01-f4", front: "Evidence for breadth of models", back: "Tetlock, Expert Political Judgment (2005): foxes (many ideas) forecast better than hedgehogs (one big idea).", concepts: ["pl01.latticework"] },
-    { id: "pl01-l01-f5", front: "Law of the instrument: two sources", back: "Kaplan, The Conduct of Inquiry (1964): the boy with a hammer. Maslow, The Psychology of Science (1966): if the only tool is a hammer...", concepts: ["pl01.law-of-instrument"] },
+    { id: "pl01-l01-f5", front: "Law of the instrument: Kaplan's 1964 version", back: "Abraham Kaplan, The Conduct of Inquiry (1964): \"Give a small boy a hammer, and he will find that everything he encounters needs pounding.\"", concepts: ["pl01.law-of-instrument"] },
     { id: "pl01-l01-f6", front: "The map is not the territory: who and when?", back: "Alfred Korzybski, AAAS meeting paper 1931, published in Science and Sanity (1933).", concepts: ["pl01.map-territory"] },
     { id: "pl01-l01-f7", front: "Korzybski's full sentence", back: "A map is not the territory it represents, but if correct, it has a similar structure to the territory, which accounts for its usefulness.", concepts: ["pl01.map-territory"] },
     { id: "pl01-l01-f8", front: "All models are wrong, but some are useful", back: "George Box: 'all models are wrong' 1976; full wording 1979. Test: useful for this decision?", concepts: ["pl01.map-territory"] },
     { id: "pl01-l01-f9", front: "The perfect 1:1 map story", back: "Borges, 'On Exactitude in Science' (1946); earlier Lewis Carroll's mile-to-the-mile map (1893).", concepts: ["pl01.map-territory"] },
     { id: "pl01-l01-f10", front: "Say it well: the three-lens line", back: "\"There are a few ways to look at this: the technical side, the incentives, and the human side.\"", concepts: ["pl01.latticework"] },
+    { id: "pl01-l01-f11", front: "Law of the instrument: Maslow's 1966 version", back: "Abraham Maslow, The Psychology of Science (1966): if the only tool you have is a hammer, it is tempting to treat everything as if it were a nail.", concepts: ["pl01.law-of-instrument"] },
+    { id: "pl01-l01-f12", front: "Why does drawing on models from several fields beat relying on one?", back: "Real problems mix engineering, money, psychology and law; each model catches errors the others miss, so their combined forecast is better calibrated.", concepts: ["pl01.latticework"] },
+    { id: "pl01-l01-f13", front: "When does the latticework fail?", back: "When breadth has no depth: knowing many model names without their mechanisms and limits is trivia, not judgement.", concepts: ["pl01.latticework"] },
+    { id: "pl01-l01-f14", front: "At the ministry, where does the law of the instrument bite?", back: "In steering committees: finance sees every delay as cash flow, engineers as design, lawyers as a contract clause. Ask: am I just using my own hammer?", concepts: ["pl01.law-of-instrument"] },
   ],
 };
 

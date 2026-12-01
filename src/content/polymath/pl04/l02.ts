@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Time at work: Parkinson, Hofstadter and the planning fallacy",
   summary:
     "Why work fills the time you give it (Parkinson's law), why everything takes longer than planned even when you allow for it (Hofstadter's law, the planning fallacy), the one cure with evidence behind it (reference-class forecasting), and what unfinished tasks do to your mind (the Zeigarnik effect, with its replication problems).",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "Work fills the time you give it and your own plans are always too hopeful, so take dates from how long similar past work actually took, and set milestones so the margin is not wasted.",
+  apply:
+    "Before you next give anyone a date this week, find how long at least three similar past tasks actually took, give an expected and a committed date from that, and note afterwards how the conversation went.",
   objectives: [
     "You can state Parkinson's law and Hofstadter's law with their exact origins and say what kind of claim each is.",
     "You can explain the planning fallacy, its mechanism (the inside view) and the evidence for it.",
@@ -31,6 +35,26 @@ const lesson: Lesson = {
           md: md`At the ministry you will be asked "when?" every week: when the specification will be ready, when the evaluation will finish, when the plant will connect. Every one of those answers is exposed to the planning fallacy, and every deadline you set yourself is exposed to Parkinson's law. These ideas also make good conversation because everyone recognises them; the edge you will have is knowing where they come from and which ones have real evidence.`,
         },
         {
+          kind: "timeline",
+          title: "Work and time: where the ideas come from",
+          events: [
+            { year: 1927, label: "Zeigarnik's interrupted tasks", detail: "Berlin, in Kurt Lewin's group." },
+            { year: 1955, label: "Parkinson's essay in The Economist", detail: "A satire on growing bureaucracy." },
+            { year: 1979, label: "Hofstadter's law; planning fallacy named", detail: "*Gödel, Escher, Bach*; Kahneman and Tversky's corrective procedure." },
+            { year: 1993, label: "Inside view versus outside view", detail: "Kahneman and Lovallo." },
+            { year: 1994, label: "The thesis study", detail: "Buehler, Griffin and Ross: 34 days predicted, about 56 taken." },
+            { year: 2002, label: "Deadlines experiment; Kahneman's Nobel", detail: "Ariely and Wertenbroch; Kahneman wins the economics Nobel." },
+            { year: 2023, label: "How Big Things Get Done", detail: "Flyvbjerg's database of about 16,000 projects." },
+          ],
+          caption: "A satire, a joke and a lab finding that turned out to describe the same problem.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was C. Northcote Parkinson, and what was the Admiralty?",
+          md: md`**Cyril Northcote Parkinson** (1909 to 1993) was a British historian of the Royal Navy who, in the 1950s, was a professor of history at the University of Malaya in Singapore. In 1955 Britain was ten years past the Second World War, financially exhausted and losing its empire: India had become independent in 1947, and other colonies were following. Yet government departments kept growing. The **Admiralty** was the department in London that ran the Royal Navy, once the largest navy in the world. Parkinson's joke was that it kept adding officials while its fleet shrank. *The Economist*, where the essay appeared, is a London weekly news magazine founded in 1843. Knowing this explains the tone: the law began as wit about a declining empire's bureaucracy, not as research on time management.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 1: Parkinson's law
 
@@ -42,9 +66,28 @@ const lesson: Lesson = {
 | **Evidence strength** | **The original is satire, not a study**, though Parkinson presented figures with mock precision. The **mechanism** has decent support: in Ariely and Wertenbroch's 2002 experiments, students given evenly spaced external deadlines did better work than those who set their own deadlines, who did better than those with one final deadline. |
 | **Limits** | Some work genuinely needs its time (approvals, curing concrete, a site survey in the right season). Tight deadlines on creative or safety-critical work can cut quality. The law describes a tendency, not a measure. |
 | **Example** | A report given two weeks takes two weeks; the same report "needed for the minister tomorrow" is done by tonight, and the extra eleven days mostly went on formatting and circulation. |
-| **Say it well** | "Parkinson's law is going to get us here: if we give this a month, it will take a month. Can we set a draft date in ten days?" |
-
-### Idea 2: Hofstadter's law
+| **Say it well** | "Parkinson's law is going to get us here: if we give this a month, it will take a month. Can we set a draft date in ten days?" |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Goldratt, Ariely and Wertenbroch?",
+          md: md`**Eliyahu Goldratt** (1947 to 2011) was an Israeli physicist who became a management thinker; his business novel *The Goal* (1984) about running a factory sold millions of copies, and *Critical Chain* (1997) applied the same thinking to projects. **Dan Ariely**, an Israeli-American behavioural economist at Duke University in the United States, and **Klaus Wertenbroch**, a marketing professor at INSEAD business school in France, ran the 2002 deadlines experiment with students. Behavioural economics, the field they belong to, grew from the 1980s onwards by testing how real people depart from the perfectly rational person of textbook economics. One caution: some of Ariely's other work has faced serious data-integrity questions (a 2012 paper on honesty was retracted in 2021), so check any single study before leaning on it.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does a distant deadline make work expand, and why do several spaced deadlines help more than one final one?",
+          answer: "With a far-off date there is no pressure today, so the real work starts late (the student syndrome) and the slack fills with polishing, meetings and extra reviewers. Each spaced deadline creates near-term pressure, so work starts sooner and the time cannot drift into low-value tasks. That is what Ariely and Wertenbroch found: evenly spaced external deadlines produced better work than one deadline at the end.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Douglas Hofstadter, and what is Gödel, Escher, Bach?",
+          md: md`**Douglas Hofstadter** (born 1945) is an American cognitive scientist, the son of a Nobel prize-winning physicist. In 1979, when computers filled rooms and personal computers were a hobby, he published *Gödel, Escher, Bach*, a long, playful book about how minds and machines might think, which won the Pulitzer Prize in 1980. The title joins three figures: **Kurt Gödel**, an Austrian logician who proved in 1931 that mathematics contains true statements it cannot prove; **M. C. Escher**, a Dutch artist famous for impossible staircases and hands drawing each other; and **J. S. Bach**, the German composer. All three share **self-reference**, things that refer to themselves, which is the joke inside Hofstadter's law. The chess forecasts he mocked were finally met in 1997, when IBM's computer Deep Blue beat the world champion Garry Kasparov.`,
+        },
+        {
+          kind: "md",
+          md: md`### Idea 2: Hofstadter's law
 
 | | |
 |---|---|
@@ -55,6 +98,18 @@ const lesson: Lesson = {
 | **Limits** | Taken literally, it implies no estimate can ever be right, which is false: estimates made from the outside view (Idea 4) are often well calibrated. |
 | **Example** | You plan three months for the specification, add a month "for safety", and it takes five. |
 | **Say it well** | "Hofstadter's law applies: I have already added a buffer, and I still expect it to slip, so let's check how long the last three actually took." |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Kahneman and Tversky?",
+          md: md`**Daniel Kahneman** (1934 to 2024) and **Amos Tversky** (1937 to 1996) were Israeli psychologists who worked together at the Hebrew University of Jerusalem from the late 1960s. Israel was then a young state (founded in 1948), with a small academic world where both men had also served in the army. Their partnership produced the study of **cognitive biases**: predictable ways in which human judgement departs from logic and probability. In the 1970s Kahneman led a team writing a high-school course on judgement and decision-making for Israel's Ministry of Education, the project behind the planning fallacy story (Seymour Fox, the team's curriculum expert, was a leading Israeli scholar of education). Both later moved to North American universities. Tversky died in 1996; in 2002 Kahneman received the Nobel prize in economics for their shared work, and his book *Thinking, Fast and Slow* (2011) made it famous worldwide. You will meet them again across the Polymath track.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Buehler, Griffin, Ross, Lovallo and Flyvbjerg?",
+          md: md`**Roger Buehler, Dale Griffin and Michael Ross** were psychologists working in Canada who in 1994 asked university students to predict when they would finish their final-year thesis, then checked. **Dan Lovallo**, a business-school researcher, wrote with Kahneman in 1993 about the inside and outside view in company decisions. **Bent Flyvbjerg** is a Danish planning scholar, long at the University of Oxford, who has built the largest database of big projects (rail lines, bridges, dams, IT systems, Olympic Games) comparing promised with actual cost and time. Governments have used his method: the UK Treasury, Britain's finance ministry, adopted reference-class checks for large public projects. He is the bridge between the laboratory finding and the world you work in.`,
         },
         {
           kind: "md",
@@ -83,6 +138,17 @@ const lesson: Lesson = {
 | **Say it well** | "My own plan says six months, but similar studies have taken nine to twelve, so I would commit to twelve and aim for nine." |`,
         },
         { kind: "equation", formula: "pl04-reference-class" },
+        {
+          kind: "explain",
+          prompt: "Why are people less optimistic when they forecast how long someone else's project will take than when they forecast their own?",
+          answer: "For your own plan you take the inside view: you picture the specific steps going as intended, and your hopes and your wish to please the person asking colour the picture. For someone else's project you do not know the steps in detail, so you fall back on what usually happens to projects like it, which is the outside view and already contains the delays. That is why Buehler and colleagues found observers less optimistic, and why reference-class forecasting deliberately makes you look at your own project as an outsider would.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Zeigarnik and Lewin, and what was Berlin like in the 1920s?",
+          md: md`**Bluma Zeigarnik** was a young researcher from Lithuania, then part of the Russian Empire, who came to Berlin to study psychology after the First World War. Her supervisor, **Kurt Lewin** (1890 to 1947), was a German-Jewish psychologist at the University of Berlin's Psychological Institute, a centre of **Gestalt psychology**, which studied how the mind organises experience into wholes and tensions. Berlin in the 1920s, the capital of the Weimar Republic, was poor and politically unstable but one of the world's great centres of science and culture. That world ended in 1933 when the Nazis took power: Lewin, being Jewish, emigrated to the United States, where he became a founder of social psychology. Zeigarnik returned to Moscow and had a long career in Soviet clinical psychology. **Maria Ovsiankina**, another Russian-born student of Lewin, later also moved to the United States.`,
+        },
         {
           kind: "md",
           md: md`### Idea 5: the Zeigarnik effect (handle with care)
@@ -338,16 +404,19 @@ const lesson: Lesson = {
   ],
   flashcards: [
     { id: "pl04-l02-f1", front: "Parkinson's law (exact words)", back: "\"Work expands so as to fill the time available for its completion.\"", concepts: ["pl04.parkinson-law"] },
-    { id: "pl04-l02-f2", front: "Parkinson's law: origin", back: "C. Northcote Parkinson, satirical essay in The Economist, 19 November 1955; book 1957. About bureaucracy growth.", concepts: ["pl04.parkinson-law"] },
+    { id: "pl04-l02-f2", front: "Parkinson's law: origin", back: "A satirical essay by the naval historian C. Northcote Parkinson in The Economist, 1955, mocking the growth of bureaucracy.", concepts: ["pl04.parkinson-law"] },
     { id: "pl04-l02-f3", front: "Student syndrome", back: "Starting work only when the deadline is close (Goldratt, Critical Chain, 1997).", concepts: ["pl04.parkinson-law"] },
     { id: "pl04-l02-f4", front: "Hofstadter's law (exact words)", back: "\"It always takes longer than you expect, even when you take into account Hofstadter's Law.\" (Gödel, Escher, Bach, 1979)", concepts: ["pl04.hofstadter-law"] },
     { id: "pl04-l02-f5", front: "Planning fallacy: who and when", back: "Kahneman and Tversky, 1979.", concepts: ["pl04.planning-fallacy"] },
     { id: "pl04-l02-f6", front: "Planning fallacy: the mechanism", back: "The inside view: forecasting from this plan's steps and neglecting how similar past tasks actually went.", concepts: ["pl04.planning-fallacy"] },
     { id: "pl04-l02-f7", front: "Thesis study numbers (Buehler et al., 1994)", back: "Predicted about 34 days, actual about 56: roughly 64 % longer.", concepts: ["pl04.planning-fallacy"] },
-    { id: "pl04-l02-f8", front: "Kahneman's curriculum project", back: "Team estimated about 2 years; similar teams took 7 to 10 years and about 40 % never finished; it took 8.", concepts: ["pl04.planning-fallacy"] },
+    { id: "pl04-l02-f8", front: "Kahneman's Israeli curriculum project: planned versus actual", back: "The team estimated about 2 years; it took 8.", concepts: ["pl04.planning-fallacy"] },
     { id: "pl04-l02-f9", front: "Reference-class forecast", back: md`$T_{adj} = T_{in}\times r_{ref}$: expect at the median ratio, commit at a high percentile.`, concepts: ["pl04.reference-class"] },
-    { id: "pl04-l02-f10", front: "Zeigarnik effect, honestly", back: "Zeigarnik (1927, Lewin's lab): interrupted tasks recalled better; replications inconsistent. The resumption urge (Ovsiankina, 1928) is more robust.", concepts: ["pl04.zeigarnik"] },
+    { id: "pl04-l02-f10", front: "Zeigarnik effect, honestly", back: "Zeigarnik (Berlin, 1927) found interrupted tasks recalled better, but replications have been inconsistent.", concepts: ["pl04.zeigarnik"] },
     { id: "pl04-l02-f11", front: "What reliably quiets an open loop?", back: "A specific written plan for it (Masicampo and Baumeister, 2011).", concepts: ["pl04.zeigarnik"] },
+    { id: "pl04-l02-f12", front: "Which part of the Zeigarnik story holds up best?", back: "The urge to go back and finish an interrupted task (the Ovsiankina effect, 1928).", concepts: ["pl04.zeigarnik"] },
+    { id: "pl04-l02-f13", front: "Why does adding a buffer to your own plan not cure the planning fallacy?", back: "The buffer is chosen from the same optimistic inside view; only data on similar past tasks (the outside view) corrects it.", concepts: ["pl04.planning-fallacy", "pl04.hofstadter-law"] },
+    { id: "pl04-l02-f14", front: "At the ministry, how do you answer 'When will the tender documents be ready?'", back: "Not on the spot: check how long the last similar packages took, then give an expected and a committed date.", concepts: ["pl04.reference-class"] },
   ],
   scenarios: [
     {

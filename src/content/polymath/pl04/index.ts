@@ -20,7 +20,7 @@ const mod: Module = {
     "These ideas explain things you meet every week: why the years seem to speed up, why every ministry deadline slips, why people remember a meeting or a visit by its best moment and its end, and why a raise or a new car stops feeling special. Knowing where each idea comes from and how strong its evidence is lets you use them in conversation without overclaiming, give honest dates at work, design better occasions, and memorise the whole Polymath track with a method that actually works.",
   competencies: ["pl-psychology"],
   prerequisites: [],
-  estimatedHours: 3,
+  estimatedHours: 3.3,
   lessons: [l01, l02, l03, l04],
   exam,
   glossary,

@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Janet's law: why the years speed up",
   summary:
     "Paul Janet's 1877 idea that a period feels as long as the share of your life it represents; its logarithmic consequence and the felt halfway point of a life; what the evidence actually shows; the memory and novelty explanation; and the holiday paradox, with what to do about it.",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "Years seem to speed up mainly because routine years leave few new memories; Janet's ratio is a vivid old model, not a proven law, and novelty is the lever you control.",
+  apply:
+    "This week, plan one deliberate first (a new route, place, dish or activity) and write one line about it on Friday evening. At the end of the month, check which week you remember most clearly.",
   objectives: [
     "You can state Janet's law, its origin (Paul Janet, 1877, popularised by William James in 1890) and its proportional form.",
     "You can derive the logarithmic consequence and compute the felt length of a span of life and the felt halfway point.",
@@ -32,6 +36,33 @@ const lesson: Lesson = {
           md: md`You are in your late twenties, the age when most people first say "where did the year go?". Janet's law is one of the most quotable ideas in psychology, and you like it, so you should know it better than anyone in the room: who said it, the neat mathematics that follows, what the evidence really shows, and the part that is actually useful (you can make your years feel longer). Told well, it is a perfect diwaniya idea; told carelessly, it is a fact that is not quite a fact.`,
         },
         {
+          kind: "timeline",
+          title: "Felt time: from philosophers to laboratories",
+          events: [
+            { year: 1860, label: "Fechner founds psychophysics", detail: "The first attempt to measure the link between the physical world and what we feel (lesson 4)." },
+            { year: 1877, label: "Paul Janet's article", detail: "A year is felt against the life already lived." },
+            { year: 1879, label: "First psychology laboratory", detail: "Wilhelm Wundt, Leipzig: psychology starts to split from philosophy." },
+            { year: 1890, label: "William James quotes Janet", detail: "*The Principles of Psychology* carries the idea into English." },
+            { year: 1975, label: "Lemlich's log model", detail: "The logarithmic consequence worked out explicitly." },
+            { year: 1997, label: "Block and Zakay meta-analysis", detail: "Prospective and retrospective time clearly separated." },
+            { year: 2005, label: "Wittmann and Lehnhoff survey", detail: "Ages 14 to 94: the speed-up shows for decades, not for hours or weeks." },
+            { year: 2012, label: "Hammond names the holiday paradox", detail: "In her book *Time Warped*." },
+          ],
+          caption: "An idea from the age of armchair psychology, tested more than a century later with surveys.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Paul Janet, and what was going on in 1877?",
+          md: md`**Paul Janet** (1823 to 1899) was a professor of philosophy at the Sorbonne in Paris and one of the best-known French philosophers of his day. In 1877 France was a young republic, rebuilding its confidence six years after a crushing defeat by Prussia and the German states in the war of 1870 to 1871. **Psychology did not yet exist as a separate science**: questions about the mind were argued by philosophers, mostly from reflection and everyday observation rather than experiments. The first psychology laboratory opened only two years later, in Leipzig, Germany. Janet published in the *Revue philosophique*, a Paris journal founded the year before to bring the new scientific thinking about the mind into philosophy. So his "law" is a philosopher's shrewd observation, not a measured result, which is exactly how you should present it.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was William James?",
+          md: md`**William James** (1842 to 1910) was an American who trained as a doctor at Harvard and then taught there for most of his life, first physiology, then psychology and philosophy. He grew up in a wealthy, cultured New England family (his brother Henry James became a famous novelist). His America was the country after its Civil War (1861 to 1865), industrialising fast and building its first research universities. James set up one of the first teaching laboratories for psychology in the United States and spent about twelve years writing *The Principles of Psychology* (1890), which became the standard English textbook for a generation. That is why it matters here: Janet wrote in French in a specialist journal, but once James quoted him, the idea reached every English-speaking student of the mind.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 1: Janet's law
 
@@ -48,6 +79,12 @@ const lesson: Lesson = {
 In symbols, the felt length $L$ of one year at age $a$ is $L_a \propto 1/a$, so comparing two ages:`,
         },
         { kind: "equation", formula: "pl04-janet-ratio" },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who tests these ideas today?",
+          md: md`After James, felt time was mostly left to philosophers and writers until psychology became an experimental science in the twentieth century. The names in this lesson are modern university researchers: **Robert Lemlich**, an American chemical engineering professor who in 1975 wrote out the mathematics of Janet's idea; **Richard Block** (an American psychologist) and **Dan Zakay** (an Israeli psychologist), who in 1997 pooled dozens of experiments on how people judge durations; **Marc Wittmann**, a German psychologist who with Sandra Lehnhoff surveyed hundreds of people aged 14 to 94 in 2005; and **David Rubin**, an American memory researcher who studied which years of life older people remember best. Their work is what lets you say which parts of Janet's idea hold and which do not.`,
+        },
         {
           kind: "md",
           md: md`A year at 8 against a year at 32: $L_8/L_{32} = 32/8 = 4$. At your age, 28, a year carries the same share of your life that **three months** carried when you were 7 ($12 \times 7/28 = 3$ months).
@@ -98,6 +135,17 @@ In symbols, the felt length $L$ of one year at age $a$ is $L_a \propto 1/a$, so 
           caption: "Computed from the log model, not measured. At 28 the model says about 68 % of the felt life has passed if the clock starts at 3, and 76 % if it starts at 1: the gap between the two curves is the model's weakness made visible.",
         },
         {
+          kind: "explain",
+          prompt: "Why does the log model say that the years from 20 to 40 feel as long as the years from 40 to 80? And why does that answer depend so much on the starting age you choose?",
+          answer: "If each year feels like one over your age, adding up the felt years from a to b gives k ln(b/a), so only the ratio of end to start matters: 40/20 and 80/40 are both 2. The same sum taken back towards birth grows without limit, because one over a tiny age is huge, so you must pick a starting age by hand. Moving that start from 3 to 1 changes the answers a lot, which shows the model is an illustration of a feeling, not a measurement.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Claudia Hammond?",
+          md: md`**Claudia Hammond** is a British psychologist turned broadcaster, best known for presenting programmes about the mind and health on BBC radio, including *All in the Mind* on BBC Radio 4. She is not a laboratory researcher; her skill is reading the research and explaining it clearly. In *Time Warped* (2012) she gathered a century of experiments on time perception for general readers and gave a memorable name, the **holiday paradox**, to a pattern researchers had described in drier terms. When you quote the phrase, credit her as the person who named and popularised it, and the time researchers (such as Block and Zakay) as the source of the evidence.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 3: the memory and novelty explanation
 
@@ -135,6 +183,11 @@ In symbols, the felt length $L$ of one year at age $a$ is $L_a \propto 1/a$, so 
             { label: "Holiday paradox", detail: "Absorbed, many new memories: fast now, long later. A good trip, a new project, a wedding week." },
           ],
           caption: "Vertical axis: how time feels while it passes (prospective clock). Horizontal axis: how long it feels afterwards (retrospective clock).",
+        },
+        {
+          kind: "explain",
+          prompt: "Why can the same four-day trip feel short while you are on it and long when you look back, and why does this make the memory account a better explanation of 'the years fly' than Janet's ratio?",
+          answer: "While you live it, attention is the clock: you are absorbed, you rarely check the time, so it seems to pass quickly. Afterwards, memory is the clock: the trip left many distinct new memories, so it is reconstructed as long. 'The years fly' is a judgement looking back, so it is set by how many distinct memories the years hold. Routine adult years hold few, which explains the speed-up without needing age itself, and predicts that a year full of firsts will not feel short.",
         },
         {
           kind: "callout",
@@ -371,7 +424,7 @@ To be fair, the research mostly supports this for how decades feel looking back;
   ],
   flashcards: [
     { id: "pl04-l01-f1", front: "Janet's law in one sentence", back: "The felt length of a period is proportional to your age: a year feels like 1/age of your life.", concepts: ["pl04.janet-law"] },
-    { id: "pl04-l01-f2", front: "Who and when: Janet's law", back: "Paul Janet, French philosopher, 1877 (Revue philosophique); popularised by William James, Principles of Psychology, 1890.", concepts: ["pl04.janet-law"] },
+    { id: "pl04-l01-f2", front: "Who first proposed Janet's law, and in what year?", back: "Paul Janet, a French philosopher at the Sorbonne, in 1877 (Revue philosophique).", concepts: ["pl04.janet-law"] },
     { id: "pl04-l01-f3", front: "Which Janet?", back: "Paul (the philosopher uncle), not Pierre (the psychologist nephew).", concepts: ["pl04.janet-law"] },
     { id: "pl04-l01-f4", front: "A year at 10 versus a year at 50 (Janet)", back: "The year at 10 feels five times as long: 1/10 against 1/50 of a life.", concepts: ["pl04.janet-law"] },
     { id: "pl04-l01-f5", front: "Logarithmic consequence", back: md`Felt span $= k\ln(b/a)$: 5 to 10, 20 to 40 and 40 to 80 feel equally long.`, concepts: ["pl04.log-time"] },
@@ -382,6 +435,8 @@ To be fair, the research mostly supports this for how decades feel looking back;
     { id: "pl04-l01-f10", front: "The holiday paradox (Hammond, 2012)", back: "A novel holiday flies while you are on it and feels long afterwards; a dull week drags and then vanishes.", concepts: ["pl04.holiday-paradox"] },
     { id: "pl04-l01-f11", front: "Reminiscence bump", back: "Older adults recall disproportionately many memories from about ages 10 to 30: the decades of firsts.", concepts: ["pl04.novelty-memory"] },
     { id: "pl04-l01-f12", front: "How to make your years feel longer", back: "Put distinct episodes in them: firsts, broken routines, landmarks you record.", concepts: ["pl04.novelty-memory"] },
+    { id: "pl04-l01-f13", front: "Who carried Janet's law into English, and in which book?", back: "William James, the Harvard psychologist, in The Principles of Psychology (1890).", concepts: ["pl04.janet-law"] },
+    { id: "pl04-l01-f14", front: "When does Janet's law say nothing useful?", back: "About how fast time passes right now: an hour's felt speed depends on attention and boredom, not on your age.", concepts: ["pl04.janet-law", "pl04.prospective-retrospective"] },
   ],
 };
 

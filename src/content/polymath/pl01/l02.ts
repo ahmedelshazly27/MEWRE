@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "First principles, Fermi estimates and inversion",
   summary:
     "Two ways to build a model you can trust: reason up from first principles (Aristotle's archai, the modern contrast with reasoning by analogy) and estimate anything with a Fermi chain of labelled assumptions. Then two ways to stress-test it: invert the problem (Jacobi, Munger) and run a pre-mortem (Klein).",
-  minutes: 45,
+  minutes: 50,
+  takeaway: "Build numbers from basic facts you can check and multiply rough factors; then turn the plan upside down and ask how it would fail, while it is still cheap to fix.",
+  apply: "At the kick-off of your next task or project this week, run a ten-minute pre-mortem: everyone writes silently why it failed a year from now, juniors speak first, and the top three risks get an owner and a date. Note which risk nobody had raised before.",
   objectives: [
     "You can explain first-principles thinking and when reasoning by analogy is the better choice.",
     "You can build a Fermi estimate as a product of labelled factors and use the geometric mean for a factor you can only bound.",
@@ -28,6 +30,26 @@ const lesson: Lesson = {
           tone: "why",
           title: "Why this matters for you",
           md: md`Officials and investors constantly hand you numbers you cannot check on the spot: "this will cost 40 million", "the market is huge", "nobody will apply". First principles and Fermi estimates let you test a number in two minutes with a pen. Inversion and the pre-mortem let you find the ways a project or a venture will fail while it is still cheap to fix them. Together they are the most practical thinking tools in this module.`,
+        },
+        {
+          kind: "timeline",
+          title: "From Aristotle to the pre-mortem",
+          events: [
+            { year: -350, label: "Aristotle on first principles (archai)", detail: "Around 350 BCE in Athens; dates of his works are approximate." },
+            { year: 1637, label: "Descartes, Discourse on the Method", detail: "Doubt everything that can be doubted; split problems into parts." },
+            { year: 1829, label: "Jacobi inverts elliptic integrals", detail: "The mathematical work behind 'always invert' (attributed saying)." },
+            { year: 1945, label: "Fermi's paper scraps at the Trinity test", detail: "16 July, New Mexico: the first nuclear explosion." },
+            { year: 1986, label: "Munger's 'prescriptions for guaranteed misery'", detail: "Graduation speech at the Harvard School, Los Angeles." },
+            { year: 1989, label: "Prospective hindsight studied", detail: "Mitchell, Russo and Pennington: imagining an outcome as already happened." },
+            { year: 2007, label: "Klein's pre-mortem in Harvard Business Review", detail: "The technique becomes a standard project tool." },
+          ],
+          caption: "More than two thousand years separate the first and last entries; the tools are old ideas given practical form.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Aristotle and Descartes?",
+          md: md`**Aristotle** (384 to 322 BCE) was a Greek philosopher, a student of Plato in Athens and the teacher of the young Alexander the Great, who later conquered an empire from Greece to India. Aristotle wrote on logic, physics, biology, ethics and politics, and asked how real knowledge can be built from secure starting points. His works were translated into Arabic in Abbasid **Baghdad** in the 8th to 10th centuries; Arabic writers called him *al-mu'allim al-awwal*, 'the First Teacher', and Ibn Rushd's commentaries on him later shaped European universities. **René Descartes** (1596 to 1650) was a French philosopher and mathematician who lived mostly in the Dutch Republic. He wrote during the **Thirty Years' War** (1618 to 1648), a devastating religious and political war in central Europe, when old certainties were collapsing and the new sciences of Galileo were challenging church teaching. His method: doubt everything that can be doubted, then rebuild from what is certain.`,
         },
         {
           kind: "md",
@@ -55,6 +77,12 @@ const lesson: Lesson = {
           caption: "The last step matters: a big gap between the two answers is either an opportunity or a lesson you have not yet learned.",
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Enrico Fermi, and what was the Trinity test?",
+          md: md`**Enrico Fermi** (1901 to 1954) was an Italian physicist who won the Nobel Prize in 1938. That same year Mussolini's fascist government passed anti-Jewish laws; Fermi's wife Laura was Jewish, so after collecting the prize in Stockholm the family went straight on to the United States. During the Second World War he joined the **Manhattan Project**, the secret American, British and Canadian programme to build an atomic bomb before Nazi Germany could. In Chicago in December 1942 his team built the first nuclear reactor. On **16 July 1945** the project tested the first atomic bomb in the New Mexico desert, code-named **Trinity**. About three weeks later, on 6 and 9 August, atomic bombs destroyed the Japanese cities of Hiroshima and Nagasaki. Fermi's paper-scrap estimate that morning became the most famous example of a quick, rough calculation done under pressure.`,
+        },
+        {
           kind: "md",
           md: md`### 2. Fermi estimation
 
@@ -76,6 +104,23 @@ The structure is a product of factors:`,
         },
         { kind: "equation", formula: "pl01-geometric-mean" },
         {
+          kind: "explain",
+          prompt: "Why do errors partly cancel when you multiply several rough factors in a Fermi estimate, and when do they not?",
+          answer: "If your guesses are independent, some will be too high and some too low, so the product drifts less than the worst single guess. Each factor is also labelled, so you can find and fix the weak one later. The cancelling fails when all your guesses lean the same way, for example an optimistic founder estimating every factor generously, or when one factor is off by a factor of ten.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Carl Jacobi?",
+          md: md`**Carl Gustav Jacob Jacobi** (1804 to 1851) was a German mathematician. He worked mainly at the University of **Königsberg** in Prussia, a city on the Baltic that is today Kaliningrad in Russia. Germany was then a patchwork of separate states; it became one country only in 1871. Jacobi was one of the leading mathematicians of his century, and his most famous work, published in 1829, turned hard problems in calculus (elliptic integrals) around by studying their inverse functions, which turned out to be much easier to handle. His habit of reversing a problem gave rise to the saying attributed to him. The connection to life decisions is Munger's, not Jacobi's.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was Munger's 1986 speech?",
+          md: md`In June 1986 Charlie Munger (see lesson 1) gave the graduation speech at the **Harvard School**, a private secondary school in Los Angeles (today Harvard-Westlake), not at Harvard University. Graduation speakers usually tell students how to be happy and successful. Munger did the opposite: he gave a list of 'prescriptions for guaranteed misery', such as being unreliable, learning only from your own experience and giving up after the first setback. It is the best-known example of inversion used for life advice, and it is reprinted in *Poor Charlie's Almanack*.`,
+        },
+        {
           kind: "md",
           md: md`### 3. Inversion
 
@@ -86,9 +131,17 @@ The structure is a product of factors:`,
 - **Evidence strength:** **solid** in mathematics (proof by contradiction, working backwards). As a decision habit it is **practitioner wisdom**, supported indirectly by the pre-mortem research below.
 - **Limits:** a list of things to avoid is not a strategy. Inversion protects you from failure; it does not tell you what to build.
 - **Example:** "How do we make this tender succeed?" becomes "How would we guarantee nobody good bids?" Answers: an unclear scope, a 30-day bid period, a huge bid bond, payment terms nobody trusts. Now you have four rules.
-- **Say it well:** "Let me turn it around: if we wanted this to fail, what would we do? Then let's make sure we are not doing any of it."
-
-### 4. The pre-mortem
+- **Say it well:** "Let me turn it around: if we wanted this to fail, what would we do? Then let's make sure we are not doing any of it."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Gary Klein and Daniel Kahneman?",
+          md: md`**Gary Klein** (born 1944) is an American research psychologist. From the 1980s, partly funded by the US Army, he studied how experienced people make decisions under time pressure in real settings: firefighters, intensive-care nurses, military commanders. He found they rarely compare options formally; they recognise patterns and mentally simulate one plan. The pre-mortem came from that practical work. **Harvard Business Review** is a management magazine published by Harvard Business School since 1922. **Daniel Kahneman** (1934 to 2024) was an Israeli-American psychologist who, mostly with Amos Tversky, showed how human judgement departs from logic; he won the Nobel Prize in economics in 2002. Kahneman and Klein came from opposite camps (bias versus expert intuition) and wrote a joint paper in 2009 on when to trust intuition. That Kahneman championed Klein's pre-mortem is part of why it spread.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. The pre-mortem
 
 > **Memorise:** "Imagine it is a year from now and the project has failed. Write down why."
 
@@ -98,6 +151,11 @@ The structure is a product of factors:`,
 - **Limits:** it can become a ritual list that nobody acts on, and in a hierarchy people may still hold back if the most senior person speaks first.
 - **Example:** before a rooftop-solar pilot, the team writes: "it failed because households never received the letter", "because the contractor had no installers in summer", "because the grid connection approval took six months".
 - **Say it well:** "Before we start, can we take ten minutes and imagine this has gone badly a year from now? What went wrong?"`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does a pre-mortem surface risks that the question 'any concerns?' does not?",
+          answer: "In a normal meeting, raising doubts sounds disloyal to the plan and to the boss, so people stay quiet. The pre-mortem makes finding reasons for failure the assigned task, so the person with the best reason is being helpful. Imagining the failure as already certain (prospective hindsight) also makes causes easier to think of than asking whether something might go wrong.",
         },
         {
           kind: "md",
@@ -342,6 +400,9 @@ For a pre-mortem in a hierarchy, ask everyone to **write** their reasons silentl
     { id: "pl01-l02-f9", front: "Pre-mortem: who and where?", back: "Gary Klein, 'Performing a Project Premortem', Harvard Business Review, September 2007.", concepts: ["pl01.pre-mortem"] },
     { id: "pl01-l02-f10", front: "Prospective hindsight", back: "Imagining an event has already happened makes its causes easier to generate (Mitchell, Russo and Pennington, 1989).", concepts: ["pl01.pre-mortem"] },
     { id: "pl01-l02-f11", front: "Say it well: inversion", back: "\"Let me turn it around: if we wanted this to fail, what would we do?\"", concepts: ["pl01.inversion"] },
+    { id: "pl01-l02-f12", front: "When is reasoning by analogy better than first principles?", back: "For most everyday decisions, when conditions have not changed: analogy is fast and carries experience. Use first principles when stakes are high or conditions have changed.", concepts: ["pl01.first-principles"] },
+    { id: "pl01-l02-f13", front: "When does a Fermi estimate fail?", back: "When all factors lean the same way (errors add instead of cancelling) or one factor is off by an order of magnitude.", concepts: ["pl01.fermi-estimation"] },
+    { id: "pl01-l02-f14", front: "Why does a pre-mortem surface more risks than asking 'any concerns?'", back: "It makes naming failure the task, so doubt is no longer disloyal, and imagining failure as already happened makes causes easier to find.", concepts: ["pl01.pre-mortem"] },
   ],
 };
 

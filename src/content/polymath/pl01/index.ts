@@ -20,7 +20,7 @@ const mod: Module = {
     "You collect named ideas; this module teaches you to use them: to pick the right model, check its numbers, see its second-order effects and know where your own competence ends. At the ministry, with investors and in the diwaniya, the person who can look at a problem from several angles and say so simply is the one whose view carries. Every later module in the track adds models; this one teaches how to think with them.",
   competencies: ["pl-thinking"],
   prerequisites: [],
-  estimatedHours: 2.75,
+  estimatedHours: 3.1,
   lessons: [l01, l02, l03, l04],
   exam,
   glossary,

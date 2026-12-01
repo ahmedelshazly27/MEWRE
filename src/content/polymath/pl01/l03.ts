@@ -5,7 +5,9 @@ const lesson: Lesson = {
   title: "Second-order thinking and the circle of competence",
   summary:
     "Look past the first effect of a decision to the effects of the effects (Marks's second-level thinking, Hardin's 'and then what?', Bastiat's seen and unseen, Welch's 10/10/10), and know where your judgement is reliable and where it is not (Buffett and Munger's circle of competence).",
-  minutes: 40,
+  minutes: 45,
+  takeaway: "Before backing a decision, ask \"and then what?\" twice, count what it costs that you cannot see, and be honest about whether the question is inside your circle of competence.",
+  apply: "Pick one proposal on your desk this week (a rule, a deadline, a purchase). Write its first-order effect, two rounds of \"and then what?\", and one unseen cost. Raise the most important one in the next meeting, starting by supporting the goal.",
   objectives: [
     "You can distinguish first-order from second-order effects and ask 'and then what?' at least twice.",
     "You can explain Bastiat's broken window and find the unseen cost in a proposal.",
@@ -30,6 +32,25 @@ const lesson: Lesson = {
           md: md`Most bad decisions at a ministry are not stupid on day one. They look good on day one and cause trouble in year two: a rule that pushes contractors to cut corners, a subsidy that changes behaviour, a deadline that produces padded schedules. Second-order thinking is how you see year two in the meeting. The circle of competence is how you avoid confident mistakes outside your field, and how you say "that is outside what I know" in a way that raises your credibility instead of lowering it.`,
         },
         {
+          kind: "timeline",
+          title: "From the broken window to second-level thinking",
+          events: [
+            { year: 1850, label: "Bastiat: what is seen and what is not seen", detail: "Written in France after the 1848 revolution, months before he died." },
+            { year: 1968, label: "Hardin: the tragedy of the commons", detail: "A short essay in the journal Science that made his name." },
+            { year: 1985, label: "Hardin: Filters Against Folly", detail: "Literacy, numeracy and ecolacy ('and then what?')." },
+            { year: 1996, label: "Buffett's letter: the circle of competence", detail: "Knowing the boundary matters more than the size." },
+            { year: 2009, label: "Suzy Welch: 10-10-10", detail: "Three time horizons for one decision." },
+            { year: 2011, label: "Howard Marks: The Most Important Thing", detail: "Second-level thinking, from his client memos." },
+          ],
+          caption: "The core idea is from 1850; the twentieth-century names gave it handy labels.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Howard Marks?",
+          md: md`**Howard Marks** (born 1946) is an American investor. In 1995 he co-founded **Oaktree Capital Management** in Los Angeles, which became one of the world's largest investors in the debt of companies in trouble, a field where you profit only if you judge the situation better than a panicking market. Since 1990 he has written long letters, called memos, to his clients explaining how he thinks about risk and market cycles; they became widely read among professional investors, Warren Buffett included. *The Most Important Thing* (2011) collects their main ideas. His 'second-level thinking' is about markets: a price already contains what everyone expects, so you only gain by seeing what others have missed.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Second-order thinking
 
@@ -40,9 +61,17 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid as reasoning** (it is what economists and systems thinkers do); it is a habit, not a measured effect. Many famous policy backfires are second-order effects (pl05 covers incentives and the cobra effect; pl07 covers unintended consequences).
 - **Limits:** you cannot trace every chain. Go two or three steps on decisions that are big or hard to reverse; on small reversible ones, act and watch.
 - **Example:** "Award PV tenders to the lowest price" (first order: cheaper). Then what? Bidders bid below cost to win, then recover through claims and variations, or cut quality. Then what? Delays, disputes, a plant that underperforms for 25 years.
-- **Say it well:** "That solves the immediate problem. My worry is what the contractors will do in response."
-
-### 2. "And then what?"
+- **Say it well:** "That solves the immediate problem. My worry is what the contractors will do in response."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Garrett Hardin, and what is the tragedy of the commons?",
+          md: md`**Garrett Hardin** (1915 to 2003) was an American ecologist at the University of California, Santa Barbara. He wrote in the 1960s to 1980s, when worries about population growth, pollution and resource limits were rising in the West (the first Earth Day was in 1970). His 1968 essay 'The Tragedy of the Commons' imagined a shared pasture: each herder gains the whole benefit of adding one more cow but bears only a small share of the overgrazing, so all keep adding cows until the pasture is ruined. The essay became one of the most cited in science; the political scientist Elinor Ostrom later won a Nobel Prize (2009) partly for showing that many real communities manage shared resources well through their own rules. Some of Hardin's views on population and immigration were controversial. 'And then what?' is the habit behind the tragedy: following each action to its consequences.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. "And then what?"
 
 > **Memorise:** "For every proposed action, ask: and then what?"
 
@@ -51,9 +80,17 @@ const lesson: Lesson = {
 - **Evidence strength:** **practitioner wisdom** with a strong record in ecology and policy analysis; not a measured law.
 - **Limits:** asked endlessly it becomes paralysis. Two rounds are usually enough to change a decision.
 - **Example:** "We will fine households that leave the air conditioning on in empty homes." And then what? Enforcement needs inspections. And then what? Inspections need staff and access to private homes, which is politically costly.
-- **Say it well:** "And then what happens? Let me walk it one more step."
-
-### 3. The seen and the unseen
+- **Say it well:** "And then what happens? Let me walk it one more step."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Frédéric Bastiat, and what was going on in France in 1850?",
+          md: md`**Frédéric Bastiat** (1801 to 1850) was a French economist, writer and, late in life, a member of parliament. In **1848** a revolution in Paris overthrew King Louis-Philippe and created the Second Republic; similar uprisings spread across Europe that year. The new government, facing mass unemployment, set up 'National Workshops' that paid people for public works, and many argued that any spending creating jobs must be good. Bastiat, a defender of free trade and a gifted satirist, answered with short parables, of which the broken window is the most famous. He wrote 'What is seen and what is not seen' in 1850 while already ill with tuberculosis, and died in Rome in December of that year. Economists still use his window as the classic picture of **opportunity cost**.`,
+        },
+        {
+          kind: "md",
+          md: md`### 3. The seen and the unseen
 
 > **Memorise:** "Count what you can see, and then ask what would have happened instead."
 
@@ -62,9 +99,22 @@ const lesson: Lesson = {
 - **Evidence strength:** **solid** as economic reasoning about opportunity cost. Economists debate its strength when resources are idle (in a deep recession the unseen alternative may be "nothing").
 - **Limits:** do not use it to dismiss every public project; sometimes the seen benefit really is larger than the unseen cost. The point is to count both.
 - **Example:** a ministry celebrates a new building (seen). The unseen: what else the same budget and staff time could have delivered, such as faster grid connections for plants already waiting.
-- **Say it well:** "The benefit is clear. What are we not doing because we are doing this?"
-
-### 4. 10/10/10
+- **Say it well:** "The benefit is clear. What are we not doing because we are doing this?"`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why do people usually count the glazier's new work but forget the shoes the shopkeeper did not buy?",
+          answer: "The glazier's income is concentrated, visible and has a person attached to it. The lost alternative is spread out and never happens, so nobody can point at it. Our minds count what we can see, so opportunity cost drops out unless we ask on purpose what would have happened instead.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Suzy Welch?",
+          md: md`**Suzy Welch** (born 1959) is an American journalist and author, a former editor of *Harvard Business Review* (the management magazine of Harvard Business School). She was married to Jack Welch, who ran the industrial giant General Electric from 1981 to 2001 and was one of the most famous chief executives of his era. Her book *10-10-10* (2009) came from her own struggle as a working parent to make quick decisions she would not regret. It is a popular self-help book, not a research study, which is why the lesson treats 10/10/10 as a useful prompt rather than a proven method.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. 10/10/10
 
 > **Memorise:** "How will I feel about this in 10 minutes, 10 months and 10 years?"
 
@@ -73,9 +123,17 @@ const lesson: Lesson = {
 - **Evidence strength:** **no direct studies** that we know of; treat it as a practical prompt, not a finding.
 - **Limits:** you can be wrong about how you will feel later (people underestimate how quickly they adapt, which pl04 covers as hedonic adaptation).
 - **Example:** you are tempted to reply sharply to a WhatsApp message from a senior official. 10 minutes: satisfying. 10 months: the relationship is cooler when you need an approval. 10 years: nobody remembers the issue, but they remember the tone.
-- **Say it well:** "In ten minutes this will feel good; in ten months I think we will regret it."
-
-### 5. The circle of competence
+- **Say it well:** "In ten minutes this will feel good; in ten months I think we will regret it."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Warren Buffett?",
+          md: md`**Warren Buffett** (born 1930) is an American investor from Omaha, Nebraska, widely regarded as one of the most successful investors in history. From 1965, for about six decades, he ran **Berkshire Hathaway**, turning a failing textile company into a giant owning insurers, a railway, energy companies and large shares of firms such as Coca-Cola and Apple; for decades his partner was Charlie Munger (see lesson 1). Every year he writes a long, plain-English letter to Berkshire's shareholders, read by investors worldwide. His famous habit is refusing to invest in businesses he cannot understand, which is why he long avoided most technology companies during the internet boom of the late 1990s, when many mocked him, and was then vindicated when that bubble burst in 2000 to 2002. The 1996 letter is where the 'circle of competence' got its clearest wording.`,
+        },
+        {
+          kind: "md",
+          md: md`### 5. The circle of competence
 
 > **Memorise:** "Know the boundary of what you really understand. Its size matters less than its edges."
 
@@ -85,6 +143,11 @@ const lesson: Lesson = {
 - **Limits:** a circle you never stretch stays small. The answer is to grow it deliberately (study, mentors, small bets), not to pretend it is bigger.
 - **Example:** you can judge a PV yield report; you may not be able to judge the legal risk in a land lease. Saying so and asking the legal department is competence, not weakness.
 - **Say it well:** "That is at the edge of my circle; I can tell you the technical side, but I would want legal to look at the clause."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why is a confident mistake outside your circle of competence more dangerous than an honest 'I don't know'?",
+          answer: "Outside your field you lack accurate feedback, so your judgement is a guess, but your confidence does not fall to match it. A confident wrong view gets acted on and is hard to correct, while 'I don't know' sends the question to someone who does. Knowing the edge of your circle is what lets others trust you inside it.",
         },
         {
           kind: "matrix",
@@ -347,6 +410,10 @@ const lesson: Lesson = {
     { id: "pl01-l03-f8", front: "Say it well: second order", back: "\"That solves the immediate problem. What will people do in response?\"", concepts: ["pl01.second-order"] },
     { id: "pl01-l03-f9", front: "Say it well: the unseen", back: "\"The benefit is clear. What are we not doing because we are doing this?\"", concepts: ["pl01.seen-unseen"] },
     { id: "pl01-l03-f10", front: "Say it well: circle of competence", back: "\"That's at the edge of my circle; I can speak to the technical side, and I'd ask legal about the rest.\"", concepts: ["pl01.circle-of-competence"] },
+    { id: "pl01-l03-f11", front: "When does second-order thinking turn into paralysis?", back: "When you trace endless chains on small, reversible decisions. Go two or three rounds on big, irreversible ones; for small ones, act and watch.", concepts: ["pl01.second-order"] },
+    { id: "pl01-l03-f12", front: "Why is the unseen cost usually left out?", back: "The benefit is concentrated and visible; the opportunity cost is spread out and never happens, so nobody points at it.", concepts: ["pl01.seen-unseen"] },
+    { id: "pl01-l03-f13", front: "When is Bastiat's broken-window argument weakest?", back: "When resources are idle, as in a deep recession: the unseen alternative to the spending may be nothing at all.", concepts: ["pl01.seen-unseen"] },
+    { id: "pl01-l03-f14", front: "At the ministry: a second-order effect of 'lowest price wins'", back: "Bidders bid below cost, then recover through claims, variations or lower quality, so the 'cheap' plant costs more over 25 years.", concepts: ["pl01.second-order"] },
   ],
 };
 
