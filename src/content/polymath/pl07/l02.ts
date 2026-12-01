@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Complexity: emergence, Gall's law, Chesterton's fence, Merton and Murphy",
   summary:
     "Why complex systems surprise their designers. Emergence (wholes that behave unlike their parts), Gall's law (working complex systems grow from working simple ones), Chesterton's fence (understand a rule before you remove it), Merton's unanticipated consequences, and Murphy's law read as probability rather than pessimism.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Complex systems surprise their designers: start small, find out why a rule exists before removing it, ask how people will adapt, and design so errors cannot happen.",
+  apply:
+    "Before you propose removing or changing any step at work this week, spend fifteen minutes finding out who introduced it and after what event. Write the reason in one line and decide: remove, keep or replace.",
   objectives: [
     "You can state each of the five ideas, its origin, its evidence and its limits, and use each in one natural sentence.",
     "You can recognise emergent behaviour and avoid explaining it by blaming one actor.",
@@ -31,18 +35,66 @@ const lesson: Lesson = {
           md: md`You will spend your career proposing reforms, new systems and new procedures in an organisation that is older and more complicated than any one person understands. These five ideas are the ones that stop clever people from breaking things: they tell you when to start small, when to ask before removing, and how to expect the side effect before it arrives. They also give you a calm way to push back in a meeting without sounding negative.`,
         },
         {
+          kind: "timeline",
+          title: "Where this lesson's ideas come from",
+          events: [
+            { year: 1875, label: "Lewes coins \"emergent\"" },
+            { year: 1929, label: "Chesterton's fence", detail: "In his book The Thing" },
+            { year: 1936, label: "Merton on unanticipated consequences" },
+            { year: 1949, label: "Murphy's law at Edwards Air Force Base" },
+            { year: 1962, label: "Simon's two watchmakers" },
+            { year: 1971, label: "Schelling's segregation model" },
+            { year: 1972, label: "Anderson's \"More Is Different\"" },
+            { year: 1975, label: "Gall's Systemantics" },
+            { year: 1991, label: "The World Wide Web opens to the public" },
+            { year: 2008, label: "Sugiyama's traffic-jam experiment" },
+          ],
+          caption: "A century of people noticing, from very different fields, that complex systems do not do what their designers intend.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were George Henry Lewes and Philip Anderson?",
+          md: md`**George Henry Lewes** (1817 to 1878) was an English writer and philosopher of the Victorian era, when Britain was the world's leading industrial power and science was reshaping how educated people thought about life and mind. He was also the partner of the novelist George Eliot. In 1875 he used the word **emergent** for effects that cannot be predicted by simply adding up their causes.
+
+**Philip Anderson** (1923 to 2020) was an American physicist at Bell Labs, the research laboratory of the American telephone company, and later at Princeton; he shared the Nobel Prize in Physics in 1977. In 1972, when many physicists believed that understanding the smallest particles would explain everything else, he wrote "More Is Different", arguing that each level (atoms, materials, cells, societies) has its own laws. It became the modern charter for studying emergence.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Emergence
 
 - **Statement:** **emergence** is when a whole shows behaviour that none of its parts has or intends, arising from simple local interactions.
 - **Origin:** the word "emergent" was coined by the English philosopher George Henry Lewes in 1875. Physicist Philip Anderson's essay "More Is Different" (*Science*, 1972) is the modern classic: each level of complexity has its own laws.
 - **Why it holds:** parts react to their neighbours, not to the whole. Small reactions add up and feed back, so global patterns form that nobody chose.
-- **Evidence:** solid for many cases. In 2008 Sugiyama and colleagues had 22 cars drive in a circle on a track about 230 m round; with no bottleneck, a stop-and-go jam appeared by itself. Thomas Schelling's segregation model (1971) showed that mild individual preferences for similar neighbours can produce strongly segregated neighbourhoods. Craig Reynolds' "boids" (1987) produced realistic flocking from three local rules. What is debated is philosophical "strong emergence" (whether some wholes are in principle unexplainable from their parts); you do not need that debate.
+- **Evidence:** solid for many cases (see the box on Schelling below). In 2008 Sugiyama and colleagues had 22 cars drive in a circle on a track about 230 m round; with no bottleneck, a stop-and-go jam appeared by itself. Thomas Schelling's segregation model (1971) showed that mild individual preferences for similar neighbours can produce strongly segregated neighbourhoods. Craig Reynolds' "boids" (1987) produced realistic flocking from three local rules. What is debated is philosophical "strong emergence" (whether some wholes are in principle unexplainable from their parts); you do not need that debate.
 - **Limits:** "it is emergent" is a label, not an explanation. You still need the local rules and loops that produce it.
 - **Example:** a traffic jam on the Fifth Ring Road with no accident in sight; a culture of late meeting starts that no manager decided.
-- **Say it well:** "Nobody designed this; it comes out of how everyone is reacting to everyone else, so changing one person will not fix it."
+- **Say it well:** "Nobody designed this; it comes out of how everyone is reacting to everyone else, so changing one person will not fix it."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Thomas Schelling, and what was the traffic experiment?",
+          md: md`**Thomas Schelling** (1921 to 2016) was an American economist best known as a strategist of the **Cold War**, the long stand-off between the United States and the Soviet Union, where he studied how nuclear rivals could avoid war. In the late 1960s, when American cities were divided by race and the civil rights movement was challenging segregation, he asked how separated neighbourhoods could arise even if nobody wanted strict separation. Using coins on a board, he showed in 1971 that a mild wish to have some neighbours like yourself is enough to produce sharply divided neighbourhoods. He shared the Nobel Prize in Economics in 2005.
 
-### 2. Gall's law
+The 2008 traffic experiment was run in Japan by physicist **Yuki Sugiyama** and colleagues, who asked ordinary drivers to circle a track at a steady speed. **Craig Reynolds** was a computer-graphics researcher whose 1987 simulated "boids" flocked like birds.`,
+        },
+        {
+          kind: "explain",
+          prompt: "In Sugiyama's experiment no driver wanted a jam and there was no bottleneck. How, then, did a jam appear?",
+          answer: "Each driver reacts only to the car in front, and reactions are slightly late and slightly too strong. A small slowdown by one driver makes the next brake a little harder, and the next harder still, so the disturbance grows as it passes back through the line. The jam is a property of the interactions, not of any one driver, which is what emergence means.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were John Gall and Herbert Simon?",
+          md: md`**John Gall** (1925 to 2014) was an American children's doctor in Michigan who wrote, half as a joke, about why large systems misbehave. His book *General Systemantics* appeared in 1975, at a time when many Americans had lost faith in huge plans: the long war in Vietnam had gone badly and several ambitious government programmes had disappointed. The book is satire, but its rules stuck.
+
+**Herbert Simon** (1916 to 2001) was an American scholar at Carnegie Mellon University in Pittsburgh who worked across economics, psychology and computer science; he was one of the founders of artificial intelligence and won the Nobel Prize in Economics in 1978. His 1962 essay "The Architecture of Complexity" told of two watchmakers: one built each watch in one go and had to restart whenever he was interrupted; the other built small stable sub-assemblies and finished far more watches.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Gall's law
 
 - **Statement:** a complex system that works is invariably found to have evolved from a simple system that worked; a complex system designed from scratch never works and cannot be patched up to make it work.
 - **Origin:** John Gall, an American paediatrician, in his satirical book *Systemantics* (first published 1975 as *General Systemantics*). Herbert Simon's essay "The Architecture of Complexity" (1962) makes a related serious argument: his parable of two watchmakers shows that systems built from stable intermediate assemblies are far more likely to be completed.
@@ -51,6 +103,14 @@ const lesson: Lesson = {
 - **Limits:** "never" is too strong. Some systems must work the first time (a spacecraft launch), and they succeed by building and testing subsystems separately: Gall's law in disguise.
 - **Example:** a ministry-wide data platform for every power plant at once, versus one dashboard for one plant that operators actually use, then the second plant.
 - **Say it well:** "Can we get a small version working first? Big systems that work usually grew from small ones that worked."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What were the World Wide Web and the NHS IT programme?",
+          md: md`The **World Wide Web** was invented by **Tim Berners-Lee**, a British scientist at **CERN**, the European particle-physics laboratory near Geneva. In 1989 he proposed a simple way for physicists to share documents: pages, links between them and one protocol. It ran on a single computer at first, opened to the public in 1991, and grew piece by piece into the web you use today.
+
+The **NHS** (National Health Service) is Britain's state health system, created in 1948. In 2002 the British government launched the **National Programme for IT**, meant to give every patient in England an electronic record through a few very large contracts. It ran years late, cost billions of pounds and was dismantled from 2011. Official reviews blamed, among other things, trying to do everything at once from the centre.`,
         },
         {
           kind: "flow",
@@ -63,6 +123,12 @@ const lesson: Lesson = {
             { label: "Complex system that works", detail: "Grown, not designed in one go" },
           ],
           caption: "Each step is tested against something that already works. A big-bang design skips straight to the last box.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was G. K. Chesterton?",
+          md: md`**Gilbert Keith Chesterton** (1874 to 1936) was an English journalist, novelist and essayist, famous for paradoxes and for the Father Brown detective stories. He wrote in the 1920s, after the **First World War** (1914 to 1918) had killed millions and shaken Europe's confidence. Many reformers of the time, socialists, modernisers and supporters of schemes to "improve" society, wanted to sweep away old customs and rebuild from reason. Chesterton, who became a Catholic in 1922, debated them constantly in print and on stage. His fence appears in *The Thing* (1929), a book defending tradition against reformers who could not see what old institutions were for. You do not need to share his views to use his test.`,
         },
         {
           kind: "md",
@@ -90,6 +156,17 @@ const lesson: Lesson = {
           caption: "Top-left and bottom-left are where reformers do damage: acting without knowing why the fence is there.",
         },
         {
+          kind: "explain",
+          prompt: "Chesterton's fence says the absence of a problem can be evidence that a rule works. Why is that evidence so easy to miss?",
+          answer: "If a rule prevents a problem, the problem simply does not happen, so nobody sees it. The people who remember why the rule was added may have left, and what remains visible is only the cost of the rule. That is why a reformer has to ask about the history rather than judge from what he sees today.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Robert K. Merton?",
+          md: md`**Robert K. Merton** (1910 to 2003) was an American sociologist, the son of poor Jewish immigrants in Philadelphia, who spent most of his career at Columbia University in New York. He published his paper on unanticipated consequences in 1936, during the **Great Depression**, the worldwide economic collapse that began in 1929. In the United States, President Franklin Roosevelt's government was launching many new programmes (the New Deal) to fight unemployment, and people argued fiercely about what these would really do. Merton asked a general question: why do purposeful actions so often produce results nobody planned? He also coined the terms "self-fulfilling prophecy" and "role model". His son, Robert C. Merton, won the Nobel Prize in Economics in 1997.`,
+        },
+        {
           kind: "md",
           md: md`### 4. Unanticipated consequences (Merton)
 
@@ -99,9 +176,17 @@ const lesson: Lesson = {
 - **Evidence:** solid as a general pattern, with many well-measured cases. Duranton and Turner (*American Economic Review*, 2011) found that vehicle travel in US cities rises roughly in proportion to new road capacity ("the fundamental law of road congestion"), so new roads alone do not cure congestion.
 - **Limits:** "there may be side effects" is not an argument against acting; it is an argument for thinking one step further, piloting and monitoring.
 - **Example:** a rule that rejects any bid without a certain certificate can reduce competition to two bidders and raise prices; Senge called this pattern **fixes that fail**.
-- **Say it well:** "Let us think one step further: if we do this, how will contractors (or staff, or applicants) adapt?"
-
-### 5. Murphy's law
+- **Say it well:** "Let us think one step further: if we do this, how will contractors (or staff, or applicants) adapt?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was happening at Edwards Air Force Base in 1949?",
+          md: md`After the **Second World War** (1939 to 1945), the United States raced to build faster jets and, later, rockets. **Edwards Air Force Base**, in the Mojave Desert in California, was its main flight-test centre; in 1947 a pilot there first flew faster than sound. Nobody knew how much sudden deceleration a human body could survive in a crash. **John Paul Stapp** (1910 to 1999), an Air Force doctor, found out by riding a **rocket sled** himself: a seat on rails, driven by rockets and stopped violently by brakes. **Edward A. Murphy Jr.** (1918 to 1990) was an engineer who supplied sensors for the tests. The story is that a set of sensors had been wired the wrong way, and Murphy remarked that if something could be done wrong, it would be. Accounts differ on the details. Stapp's work later helped make car seat belts standard.`,
+        },
+        {
+          kind: "md",
+          md: md`### 5. Murphy's law
 
 - **Statement:** anything that can go wrong will go wrong.
 - **Origin:** attributed to Captain Edward A. Murphy Jr., a US Air Force engineer working on John Paul Stapp's rocket-sled deceleration tests at Edwards Air Force Base around 1949; accounts of exactly what he said differ, and similar sayings existed earlier. Stapp popularised it at a press conference.
@@ -312,11 +397,15 @@ So my proposal: run it for three months on two projects. Dashboard snapshot inst
     { id: "pl07-l02-f3", front: "Gall's law", back: "A complex system that works evolved from a simple system that worked. John Gall, Systemantics, 1975.", concepts: ["pl07.galls-law"] },
     { id: "pl07-l02-f4", front: "Simon's watchmakers", back: "Herbert Simon (1962): systems built from stable sub-assemblies are far more likely to be completed than ones that must be built in one go.", concepts: ["pl07.galls-law"] },
     { id: "pl07-l02-f5", front: "Chesterton's fence", back: "Do not remove a rule until you know why it was put there. G. K. Chesterton, The Thing, 1929.", concepts: ["pl07.chestertons-fence"] },
-    { id: "pl07-l02-f6", front: "Merton 1936", back: "\"The Unanticipated Consequences of Purposive Social Action\": ignorance, error, immediacy of interest, basic values, self-defeating prediction.", concepts: ["pl07.unintended-consequences"] },
+    { id: "pl07-l02-f6", front: "Merton (1936), \"The Unanticipated Consequences of Purposive Social Action\": the core claim", back: "Purposeful action regularly produces effects nobody intended, some of them the opposite of the goal.", concepts: ["pl07.unintended-consequences"] },
     { id: "pl07-l02-f7", front: "Fundamental law of road congestion", back: "Duranton and Turner (2011): vehicle travel rises roughly in proportion to new road capacity. A measured unintended consequence.", concepts: ["pl07.unintended-consequences"] },
     { id: "pl07-l02-f8", front: "Murphy's law: origin", back: "Attributed to Capt. Edward A. Murphy Jr., rocket-sled tests at Edwards AFB, about 1949; accounts differ.", concepts: ["pl07.murphys-law"] },
     { id: "pl07-l02-f9", front: "Murphy as maths", back: md`$P(\text{at least one}) = 1-(1-p)^n$. 0.1% risk, 2,000 times: about 86%.`, concepts: ["pl07.murphys-law"] },
     { id: "pl07-l02-f10", front: "Say it well: Chesterton", back: "\"Before we drop this step, can we find out why it was added? If the reason is gone, I am happy to remove it.\"", concepts: ["pl07.chestertons-fence"] },
+    { id: "pl07-l02-f11", front: "Merton's \"imperious immediacy of interest\": what does it mean?", back: "Caring so much about the immediate effect of an action that you ignore its later consequences.", concepts: ["pl07.unintended-consequences"] },
+    { id: "pl07-l02-f12", front: "Why does Chesterton's fence hold? (the invisible evidence)", back: "A rule that prevents a problem makes the problem disappear, so only the rule's cost is visible. The absence of the problem is the evidence.", concepts: ["pl07.chestertons-fence"] },
+    { id: "pl07-l02-f13", front: "When does Chesterton's fence become bad advice?", back: "When it is used as a permanent veto. Time-box the search; once the reason is known and gone, remove or replace the rule.", concepts: ["pl07.chestertons-fence"] },
+    { id: "pl07-l02-f14", front: "At the ministry: how does Murphy's law apply to a project with 50 permits, each 2% likely to be delayed?", back: "About a 64% chance that at least one is delayed, so plan schedule contingency for it rather than hoping.", concepts: ["pl07.murphys-law"] },
   ],
   scenarios: [
     {

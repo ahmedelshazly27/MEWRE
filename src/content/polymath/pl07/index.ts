@@ -20,7 +20,7 @@ const mod: Module = {
     "You work inside one of the most complex organisations in Kuwait and propose changes to it. These ideas let you explain why backlogs grow, why reforms get absorbed and why projects fail at interfaces, in terms of structure rather than blame. They also give you calm, well-grounded sentences for meetings with directors, contractors and investors, and for diwaniya conversations about why things work the way they do.",
   competencies: ["pl-systems"],
   prerequisites: [],
-  estimatedHours: 2.75,
+  estimatedHours: 3.1,
   lessons: [l01, l02, l03, l04],
   exam,
   glossary,

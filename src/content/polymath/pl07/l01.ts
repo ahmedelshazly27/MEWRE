@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Feedback loops, stocks and flows: how systems behave",
   summary:
     "Five ideas that explain why systems behave the way they do: reinforcing loops (growth and collapse), balancing loops (goal seeking), stocks and flows (Meadows' bathtub), delays (overshoot and oscillation) and Le Chatelier's principle used carefully as a metaphor for systems that push back.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Systems behave as their structure makes them behave: before you blame anyone or push harder, name the stock, its two flows, the loops and the delays.",
+  apply:
+    "This week pick one backlog at work, get two numbers (how many items arrive per week and how many are closed), work out the net flow and the average wait, and say both numbers at your next progress meeting. Note how the discussion changes.",
   objectives: [
     "You can state, for each of the five ideas, the one-sentence version, its origin, its evidence and its limits.",
     "You can tell a reinforcing loop from a balancing loop in a real situation and predict the shape of its curve.",
@@ -31,12 +35,45 @@ const lesson: Lesson = {
           md: md`Almost every frustrating thing at work is a system behaving exactly as its structure makes it behave: the approvals queue that never shrinks, the project that slips more after you push it, the policy that the organisation quietly absorbs and undoes. If you can name the loop and the stock, you stop blaming people for what structure produces, and you sound like the person in the room who understands why. This is the vocabulary of **systems thinking**, and it is short.`,
         },
         {
+          kind: "timeline",
+          title: "From steam engines to system dynamics",
+          events: [
+            { year: 1788, label: "Watt fits a governor to his steam engine", detail: "The classic balancing loop in a machine" },
+            { year: 1868, label: "Maxwell analyses governors mathematically" },
+            { year: 1884, label: "Le Chatelier states his principle", detail: "Chemistry: equilibria push back" },
+            { year: 1948, label: "Wiener's Cybernetics", detail: "Feedback as a general idea" },
+            { year: 1961, label: "Forrester's Industrial Dynamics", detail: "Feedback applied to firms" },
+            { year: 1972, label: "The Limits to Growth", detail: "Meadows and colleagues model the world" },
+            { year: 1990, label: "Senge's The Fifth Discipline", detail: "Systems thinking reaches managers" },
+            { year: 2008, label: "Meadows' Thinking in Systems published" },
+          ],
+          caption: "The same idea, feedback, travelled from machines to chemistry to organisations over two centuries.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Jay Forrester and Donella Meadows?",
+          md: md`**MIT** (the Massachusetts Institute of Technology, near Boston) was one of the great engineering schools of the **Cold War** (about 1947 to 1991), the long stand-off between the United States and the Soviet Union in which both poured money into science. **Jay Forrester** (1918 to 2016) was an MIT electrical engineer who led the building of Whirlwind, one of the first fast digital computers, used for American air defence. In 1956 he moved to MIT's management school and asked why firms swing between boom and bust; his answer, **system dynamics**, used computer models of feedback.
+
+**Donella Meadows** (1941 to 2001), an American scientist in his group, led the team behind *The Limits to Growth* (1972), a report for the Club of Rome (an international group of business people and scholars worried about growth and resources). It simulated the world economy and caused a fierce debate, sharpened a year later by the 1973 oil crisis. **John Sterman** carries the MIT tradition today.`,
+        },
+        {
           kind: "md",
           md: md`### The roots in one paragraph
 
-**System dynamics** was founded by **Jay Forrester** at MIT in the late 1950s (his book *Industrial Dynamics* appeared in 1961), applying feedback control ideas from engineering to firms and cities. **Donella Meadows**, who worked in his group at MIT and was the lead author of *The Limits to Growth* (1972), wrote the clearest introduction, *Thinking in Systems: A Primer* (published in 2008, after her death in 2001). **John Sterman** at MIT later wrote the standard textbook, *Business Dynamics* (2000). As a former systems engineer, you already know half of this: it is control theory applied to people.
+**System dynamics** was founded by **Jay Forrester** at MIT in the late 1950s (his book *Industrial Dynamics* appeared in 1961), applying feedback control ideas from engineering to firms and cities. **Donella Meadows**, who worked in his group at MIT and was the lead author of *The Limits to Growth* (1972), wrote the clearest introduction, *Thinking in Systems: A Primer* (published in 2008, after her death in 2001). **John Sterman** at MIT later wrote the standard textbook, *Business Dynamics* (2000). As a former systems engineer, you already know half of this: it is control theory applied to people.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Norbert Wiener and Peter Senge?",
+          md: md`**Norbert Wiener** (1894 to 1964) was an American mathematician at MIT. During the **Second World War** (1939 to 1945) he worked on aiming anti-aircraft guns at fast planes, which meant predicting where a target would be and correcting the aim as new information came in. That made him see **feedback** everywhere: in machines, in the nervous system, in society. In 1948 he named the new field **cybernetics**, from the Greek for "steersman", and his book of that name became a surprise best seller.
 
-### 1. Reinforcing loop
+**Peter Senge** (born 1947) is a lecturer at MIT's management school. His book *The Fifth Discipline* (1990) turned Forrester's technical ideas into plain-language patterns ("archetypes") for managers, and it is the reason words like "reinforcing loop" are heard in boardrooms today.`,
+        },
+        {
+          kind: "md",
+          md: md`### 1. Reinforcing loop
 
 - **Statement:** a **reinforcing loop** is a chain of cause and effect in which a change comes back to produce more of the same change, so growth (or decline) accelerates.
 - **Origin:** feedback concepts from control engineering and cybernetics (Norbert Wiener, *Cybernetics*, 1948); the term "reinforcing loop" is standard in system dynamics and in Peter Senge's *The Fifth Discipline* (1990). Engineers call it **positive feedback** (positive means same direction, not good).
@@ -44,9 +81,19 @@ const lesson: Lesson = {
 - **Evidence:** solid as a description of structure. Exponential phases are measured everywhere (epidemics before control, compound interest, early adoption of a technology).
 - **Limits:** no reinforcing loop runs forever. A balancing loop always appears (market saturation, resources, capacity), giving the S-curve. Peter Senge named this archetype **limits to growth**.
 - **Example:** a contractor who delivers late loses trust, gets tighter supervision and more paperwork, which consumes the time he needed to deliver, so he delivers later. A vicious circle is a reinforcing loop running downwards.
-- **Say it well:** "This is feeding on itself: each delay is creating the paperwork that causes the next delay."
+- **Say it well:** "This is feeding on itself: each delay is creating the paperwork that causes the next delay."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were James Watt and James Clerk Maxwell?",
+          md: md`The **Industrial Revolution** began in Britain in the second half of the 1700s, when machines driven by water and then by steam started to replace muscle in mills and mines. **James Watt** (1736 to 1819), a Scottish instrument maker, greatly improved the steam engine. In 1788 he fitted it with a **centrifugal governor**: two spinning metal balls that fly outwards when the engine runs fast and, through a linkage, close the steam valve. Faster engine, less steam; slower engine, more steam. It was a balancing loop made of iron.
 
-### 2. Balancing loop
+As engines grew, governors sometimes made them "hunt", speeding up and slowing down in cycles. In 1868 **James Clerk Maxwell** (1831 to 1879), the Scottish physicist best known for the equations of electricity and magnetism, wrote a paper explaining mathematically when a governor is stable. It is one of the founding documents of control theory, the subject you studied as an engineer.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Balancing loop
 
 - **Statement:** a **balancing loop** compares a state with a goal and acts to close the gap, so the system seeks the goal and resists being moved away from it.
 - **Origin:** the governor on Watt's steam engine (1788) is the classic engineering case; James Clerk Maxwell analysed governors mathematically in 1868. Engineers call it **negative feedback**.
@@ -55,6 +102,11 @@ const lesson: Lesson = {
 - **Limits:** the "goal" may be implicit and not the one written in the strategy. A department may be balancing towards "no complaints from the minister" rather than "projects delivered". Find the real goal by watching what the loop corrects.
 - **Example:** a reservoir level falls, the pumping station increases output; your weight rises, you eat less. In an organisation: overtime rises when a deadline looms and falls after it.
 - **Say it well:** "The system is correcting towards something; the question is what it is actually correcting towards."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does a balancing loop move quickly towards its goal at first and then more and more slowly, while a reinforcing loop does the opposite?",
+          answer: "In a balancing loop the correction is proportional to the gap, so when the gap is large the push is large, and as the gap shrinks the push shrinks with it. In a reinforcing loop the growth is proportional to the current size, so the bigger it gets, the faster it grows. One loop feeds on the gap, the other on the state itself, and that decides the shape of the curve.",
         },
         {
           kind: "chart",
@@ -98,6 +150,12 @@ const lesson: Lesson = {
 - **Example:** the backlog of grid-connection applications grows whenever arrivals exceed processing, however hard the team works. Raising the outflow slightly above the inflow only shrinks it slowly.
 - **Say it well:** "As long as more comes in than goes out, the pile grows, whatever we say in the meeting. We have to change one of the two flows."`,
         },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What is the Beer Game?",
+          md: md`The **Beer Game** is a board game created at MIT's management school in the early 1960s, in Forrester's system dynamics group, and still played in business schools worldwide. Four players form a supply chain for beer: a retailer, a wholesaler, a distributor and a brewery. Each sees only the orders from the player next to them, and goods take several weeks to arrive. Customer demand changes once, by a small step. Almost every group ends up with huge swings: shortages, then mountains of unwanted beer, with each player blaming the others. **John Sterman**, an MIT professor, collected the results of many games and showed in 1989 that the cause is the same in almost every game: players forget the orders they have already placed. Supply-chain managers call the real-world version the **bullwhip effect**.`,
+        },
         { kind: "equation", formula: "pl07-stock-flow" },
         { kind: "equation", formula: "pl07-littles-law" },
         {
@@ -110,9 +168,22 @@ const lesson: Lesson = {
 - **Evidence:** solid: replicated in thousands of classroom and experimental runs; the same pattern (the **bullwhip effect**) is documented in real supply chains.
 - **Limits:** if the delay is short relative to how fast you correct, it hardly matters. The fix is not "act faster" but "account for what is already in the pipeline" and correct more gently.
 - **Example:** a hot shower with a long pipe: you turn it hotter, nothing happens, you turn it more, then you are scalded. At work: hiring in a panic after a busy quarter, so the new staff arrive when the rush is over.
-- **Say it well:** "We have already ordered the fix; it just has not arrived. If we push again now, we will overshoot."
-
-### 5. Le Chatelier's principle, as a metaphor
+- **Say it well:** "We have already ordered the fix; it just has not arrived. If we push again now, we will overshoot."`,
+        },
+        {
+          kind: "explain",
+          prompt: "In the chart above, the same balancing loop overshoots to about 123 when its information is two periods late. Why does a delay produce overshoot rather than just a slower approach to 100?",
+          answer: "The loop corrects the gap it can see, but with a delay that gap is out of date: it still shows a big shortfall when earlier corrections are already on their way. So it keeps pushing hard, and when all those corrections arrive together the state passes the goal. Then the same thing happens in reverse, which is why the curve oscillates before it settles.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Henri Le Chatelier?",
+          md: md`**Henri Louis Le Chatelier** (1850 to 1936) was a French chemist and engineer. He worked in the 1880s, when France, defeated by Prussia in the war of 1870 to 1871, was racing Germany to build chemical and industrial power, and chemists were trying to understand why some reactions run fully and others stop halfway. In 1884 he stated his rule: push a chemical equilibrium (add more of a substance, heat it, squeeze it) and it shifts so as to partly undo the push. The German physicist **Karl Ferdinand Braun** stated a related idea in 1887. The principle helped chemists reason about how to make ammonia under high pressure, the basis of the fertiliser industry that later fed much of the world. It matters here because people borrow it for organisations, and you should know where it really comes from.`,
+        },
+        {
+          kind: "md",
+          md: md`### 5. Le Chatelier's principle, as a metaphor
 
 - **Statement:** in chemistry, when a system at equilibrium is disturbed (concentration, temperature, pressure), the equilibrium shifts in the direction that partly counteracts the disturbance.
 - **Origin:** Henri Louis Le Chatelier, 1884; Karl Ferdinand Braun stated a related principle in 1887, so chemists sometimes say the Le Chatelier and Braun principle.
@@ -363,9 +434,12 @@ const lesson: Lesson = {
     { id: "pl07-l01-f6", front: "Rule of 70", back: md`Doubling time $\approx 70/r$ with $r$ in % per period. 7% a year doubles in about 10 years.`, concepts: ["pl07.reinforcing-loop"] },
     { id: "pl07-l01-f7", front: "Why does a delay cause overshoot?", back: "You correct the gap you see, but earlier corrections have not arrived; you over-push, then everything lands at once.", concepts: ["pl07.delays"] },
     { id: "pl07-l01-f8", front: "The Beer Game", back: "MIT supply-chain simulation (1960s). Players ignore orders already in the pipeline and produce large oscillations (Sterman, 1989).", concepts: ["pl07.delays"] },
-    { id: "pl07-l01-f9", front: "Le Chatelier's principle (chemistry)", back: "1884: a system at equilibrium shifts to partly counteract an imposed change. Outside chemistry: a metaphor for policy resistance only.", concepts: ["pl07.le-chatelier"] },
+    { id: "pl07-l01-f9", front: "Le Chatelier's principle in chemistry (1884): what does it say?", back: "A system at equilibrium, when disturbed, shifts so as to partly counteract the disturbance.", concepts: ["pl07.le-chatelier"] },
     { id: "pl07-l01-f10", front: "Limits to growth (archetype)", back: "Every reinforcing loop eventually meets a balancing loop (saturation, capacity), giving an S-curve.", concepts: ["pl07.reinforcing-loop", "pl07.balancing-loop"] },
     { id: "pl07-l01-f11", front: "Say it well: backlog", back: "\"As long as more comes in than goes out, the pile grows. We have to change one of the two flows.\"", concepts: ["pl07.stocks-flows"] },
+    { id: "pl07-l01-f12", front: "Le Chatelier's principle applied to an organisation: law or metaphor?", back: "Only a metaphor. The real mechanism is the actors' own balancing loops undoing the change (Sterman calls it policy resistance).", concepts: ["pl07.le-chatelier"] },
+    { id: "pl07-l01-f13", front: "Why does a stock (a backlog, a reservoir) change slowly even when its flows change suddenly?", back: "Because a stock only accumulates the net flow over time: it is accounting, so it lags behind and acts as a buffer and a memory.", concepts: ["pl07.stocks-flows"] },
+    { id: "pl07-l01-f14", front: "At the ministry: where would a delay in a balancing loop make you overshoot?", back: "For example, panic hiring after a busy quarter: staff already approved have not started, so a second round arrives when the rush is over. Count the pipeline first.", concepts: ["pl07.delays"] },
   ],
 };
 

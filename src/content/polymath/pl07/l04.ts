@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Organisations: the Peter principle, bikeshedding, requisite variety and leverage points",
   summary:
     "Why organisations drift: the Peter principle (people are promoted until they stop being good at their job), Parkinson's law of triviality (meetings spend longest on what matters least), Ashby's law of requisite variety (a controller must be as varied as what it controls) and Meadows' leverage points (where an intervention actually changes a system). Then the whole module combined into a systems diagnosis you can give in a meeting.",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "Organisations drift through promotion, meeting habits and one-size procedures; the strongest place to push is usually information, rules or goals, not the numbers people argue about.",
+  apply:
+    "Before your next committee meeting this week, reorder the agenda by stakes, time-box each item and delegate one small item to a named person. Afterwards, note how much of the time went to the largest decision.",
   objectives: [
     "You can state the Peter principle, the law of triviality, requisite variety and leverage points with their origins, evidence and limits.",
     "You can recognise bikeshedding in a meeting and redesign the agenda so that time follows stakes.",
@@ -31,6 +35,28 @@ const lesson: Lesson = {
           md: md`You are moving up a hierarchy and you sit in many meetings. These four ideas explain things you will see every month: a brilliant engineer who becomes an unhappy manager, a committee that approves a large contract in minutes and argues about a car park for an hour, a single procedure applied to projects that have nothing in common, and reforms that change the numbers but not the results. They also tell you where your own effort will have the most effect.`,
         },
         {
+          kind: "timeline",
+          title: "The organisational ideas of this lesson",
+          events: [
+            { year: 1948, label: "Wiener's Cybernetics", detail: "The field Ashby and Beer belonged to" },
+            { year: 1956, label: "Ashby's law of requisite variety" },
+            { year: 1957, label: "Parkinson's law of triviality", detail: "The reactor and the bicycle shed" },
+            { year: 1969, label: "The Peter Principle", detail: "Peter and Hull" },
+            { year: 1972, label: "Beer's Brain of the Firm" },
+            { year: 1999, label: "Meadows' leverage points; \"bikeshedding\" spreads online" },
+            { year: 2019, label: "Evidence on promoted sales stars", detail: "Benson, Li and Shue" },
+          ],
+          caption: "Most of these ideas came out of the post-war decades, when large organisations and the hope of managing them scientifically were both at their height.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Laurence Peter and Raymond Hull?",
+          md: md`**Laurence J. Peter** (1919 to 1990) was a Canadian teacher and later a professor of education in the United States; **Raymond Hull** (1919 to 1985) was a Canadian writer and playwright. They wrote *The Peter Principle* in 1969, after two decades of post-war growth in which governments, school systems and corporations in North America had become very large hierarchies with many layers of managers. The book was a comic look at that world, and it became an international best seller because readers recognised their own offices in it.
+
+The 2010 simulation mentioned below won an **Ig Nobel Prize**, a light-hearted award first given in 1991, for many years at a ceremony at Harvard University, for research that "first makes people laugh, and then makes them think". It is a joke prize, though the research behind it is usually real.`,
+        },
+        {
           kind: "md",
           md: md`### 1. The Peter principle
 
@@ -40,9 +66,19 @@ const lesson: Lesson = {
 - **Evidence:** started as satire, now with some real support. Benson, Li and Shue (*Quarterly Journal of Economics*, 2019), using data on sales workers in many US firms, found that firms tend to promote their best salespeople to manager, and that those promoted stars' teams perform worse than teams under other managers. A simulation by Pluchino, Rapisarda and Garofalo (2010) found that, under the principle's assumptions, promoting at random could do better than promoting the best; it won an Ig Nobel prize, which tells you how seriously to take it.
 - **Limits:** many people grow into new roles; firms that promote on the skills of the next job, use trial assignments or offer dual career ladders (expert and manager tracks) weaken the effect.
 - **Example:** the best protection engineer becomes head of section and spends the day on approvals and staffing, which he neither enjoys nor does well, while the section loses its best engineer.
-- **Say it well:** "He is our best engineer; are we sure promoting him to manager is the reward he wants, and the one we need?"
+- **Say it well:** "He is our best engineer; are we sure promoting him to manager is the reward he wants, and the one we need?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was C. Northcote Parkinson?",
+          md: md`**Cyril Northcote Parkinson** (1909 to 1993) was a British naval historian who taught for some years at the University of Malaya in Singapore. In the 1950s the **British Empire** was shrinking fast: India had become independent in 1947 and many colonies were following. Parkinson noticed that the offices running the empire and the navy kept growing anyway. In 1955 he published a humorous essay in *The Economist* magazine ("work expands so as to fill the time available"), and in 1957 a book, *Parkinson's Law*, which included the chapter on committees with the nuclear reactor and the bicycle shed. Nuclear power was then the newest and most prestigious technology, which is why he chose it as the item nobody dared question.
 
-### 2. Parkinson's law of triviality (bikeshedding)
+**Poul-Henning Kamp** is a Danish software developer who worked on **FreeBSD**, a free operating system built by volunteers who argue in public email lists; his 1999 message about a "bikeshed" debate gave the effect its popular name.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Parkinson's law of triviality (bikeshedding)
 
 - **Statement:** the time a committee spends on an agenda item is in inverse proportion to the sum involved.
 - **Origin:** C. Northcote Parkinson, *Parkinson's Law* (1957). His example: a finance committee approves a nuclear reactor quickly because few members understand it, then debates the cost of a bicycle shed at length because everyone does. The word **bikeshedding** was popularised by Poul-Henning Kamp in a 1999 FreeBSD mailing-list post. (Parkinson's better-known law, that work expands to fill the time available, is in pl04.)
@@ -51,6 +87,19 @@ const lesson: Lesson = {
 - **Limits:** small items sometimes matter a lot (a safety sign, a public-facing name). The problem is when time is allocated by familiarity rather than by stakes.
 - **Example:** a meeting spends ten minutes on a variation order worth KWD 2 million and forty minutes on the logo for a project signboard.
 - **Say it well:** "We have spent longer on the signboard than on the variation. Can we park the signboard and give the variation the time it needs?"`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does a committee spend longer on the bicycle shed than on the nuclear reactor?",
+          answer: "On the reactor, most members cannot judge the details and do not want to show it, so they stay quiet and it passes quickly. On the bicycle shed, everyone understands enough to have an opinion and wants to be seen contributing, so discussion expands. Time follows familiarity and the wish to be visible, not the size of the stakes.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were W. Ross Ashby and Stafford Beer?",
+          md: md`After the **Second World War**, a group of scientists in Britain and the United States believed that feedback and control could explain brains, machines and societies with one language: **cybernetics** (named by Norbert Wiener in 1948; see lesson 1). **W. Ross Ashby** (1903 to 1972) was an English psychiatrist and one of its leading thinkers. He built the "homeostat", a machine that found its own stable state, wrote *Design for a Brain* (1952), and in *An Introduction to Cybernetics* (1956) stated the law of requisite variety.
+
+**Stafford Beer** (1926 to 2002) was a British management consultant who applied cybernetics to companies, in books such as *Brain of the Firm* (1972). His most famous project was in Chile from 1971 to 1973, where the elected socialist government of Salvador Allende asked him to build a system (called Cybersyn) to steer the national economy with near real-time data; it ended with the military coup of 1973.`,
         },
         {
           kind: "md",
@@ -93,6 +142,11 @@ const lesson: Lesson = {
 | 3 | Goals of the system | From "no audit findings" to "projects delivered on time" |
 | 2 | The mindset or paradigm out of which the system arises | From "control" to "service" |
 | 1 | The power to transcend paradigms | Holding any one paradigm lightly |`,
+        },
+        {
+          kind: "explain",
+          prompt: "According to Meadows, why does changing who sees the information (rank 6) usually do more than changing a fee or penalty (rank 12)?",
+          answer: "A parameter change only adjusts the size of a flow within the existing structure, and people often adapt around it. Making information visible creates a new balancing loop: the people who can act now see the gap and correct it themselves, every week, without anyone pushing. Changing structure changes behaviour in a lasting way; changing a number usually does not.",
         },
         { kind: "widget", widget: "concept-map", props: { module: "pl07" }, caption: "How the ideas of this module connect: loops and stocks at the centre, organisations built on top." },
       ],
@@ -301,7 +355,10 @@ You do not need to name the laws. Naming one, once, is enough to sound well read
     { id: "pl07-l04-f8", front: "Good regulator theorem", back: "Every good regulator of a system must be a model of that system. Conant and Ashby, 1970.", concepts: ["pl07.requisite-variety"] },
     { id: "pl07-l04-f9", front: "Leverage points: the top three", back: "3 goals of the system; 2 the paradigm it arises from; 1 the power to transcend paradigms (Meadows, 1999).", concepts: ["pl07.leverage-points"] },
     { id: "pl07-l04-f10", front: "Leverage points: the weakest", back: "12: constants, parameters and numbers, the things people argue about most.", concepts: ["pl07.leverage-points"] },
-    { id: "pl07-l04-f11", front: "Systems diagnosis in five steps", back: "Behaviour over time, structure (stocks, flows, loops), organisation, caution (Chesterton, Merton), lever (start small).", concepts: ["pl07.leverage-points", "pl07.stocks-flows"] },
+    { id: "pl07-l04-f11", front: "Systems diagnosis: what do you describe first, before any structure?", back: "The behaviour over time: is it growing, oscillating or stuck? Then the stocks, flows and loops that produce it.", concepts: ["pl07.leverage-points", "pl07.stocks-flows"] },
+    { id: "pl07-l04-f12", front: "Systems diagnosis: how should it end?", back: "With the highest leverage point you can actually move, starting with a small version (Gall).", concepts: ["pl07.leverage-points"] },
+    { id: "pl07-l04-f13", front: "Why does bikeshedding happen?", back: "Everyone understands the small item and wants to be seen contributing; few understand the big item and do not want to look ignorant.", concepts: ["pl07.law-of-triviality"] },
+    { id: "pl07-l04-f14", front: "At the ministry: one approval procedure handles both 10 kW rooftops and 1 GW plants. What does requisite variety suggest?", back: "Sort projects into a few classes with their own procedures, or delegate the small ones to a lower level.", concepts: ["pl07.requisite-variety"] },
   ],
 };
 

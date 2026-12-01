@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Networks and teams: network effects, Metcalfe, Conway and Brooks",
   summary:
     "Four ideas about connections: network effects (a product is worth more as more people use it), Metcalfe's law and its critics (value as n squared or less), Conway's law (systems copy the communication structure of the organisation that builds them) and Brooks's law (adding people to a late project makes it later), all resting on one formula: n(n-1)/2 pairs.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "A group of n people forms about n squared over two pairs: that is a network's potential value and a team's coordination cost, and both are smaller in reality than the formula says.",
+  apply:
+    "At your next late project or crowded meeting this week, count the people involved, work out the number of pairs with n(n-1)/2, and use that number to propose one change: fewer people in the room, a named interface owner, or cutting scope instead of adding staff.",
   objectives: [
     "You can state network effects, Metcalfe's law, Conway's law and Brooks's law with their origins, evidence and limits.",
     "You can compute the number of pairwise links in a group and explain why it grows much faster than the group.",
@@ -28,6 +32,21 @@ const lesson: Lesson = {
           tone: "why",
           title: "Why this matters for you",
           md: md`You will hear "network effects" in every startup pitch and "let us add more people" in every late project. Both rest on the same arithmetic of pairs, and both are misused. Knowing these four laws lets you ask the right question politely: "Is this really a network effect?" or "Will more people make us faster at this stage?" They also explain why the system you get from a ministry project often looks exactly like the ministry's organisation chart.`,
+        },
+        {
+          kind: "timeline",
+          title: "Networks and teams: the people behind the laws",
+          events: [
+            { year: 1876, label: "Bell patents the telephone" },
+            { year: 1908, label: "Vail: a phone is worth more as more people have one", detail: "AT&T annual report" },
+            { year: 1964, label: "IBM announces System/360", detail: "Brooks manages its software" },
+            { year: 1968, label: "Conway's \"How Do Committees Invent?\"" },
+            { year: 1973, label: "Metcalfe co-invents Ethernet at Xerox PARC" },
+            { year: 1975, label: "Brooks's The Mythical Man-Month" },
+            { year: 1993, label: "Gilder names \"Metcalfe's law\"" },
+            { year: 2006, label: "\"Metcalfe's Law is Wrong\"", detail: "Briscoe, Odlyzko and Tilly" },
+          ],
+          caption: "From the telephone to the internet: the same counting of pairs keeps coming back.",
         },
         { kind: "equation", formula: "pl07-pairs" },
         {
@@ -54,6 +73,12 @@ const lesson: Lesson = {
           caption: "Pairs grow roughly as the square of the group. That is good news for a network's potential value and bad news for a team's coordination cost.",
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Theodore Vail, and what was AT&T?",
+          md: md`The telephone was patented by **Alexander Graham Bell** in the United States in 1876. By the early 1900s many rival telephone companies were operating in American cities, and often their networks did not connect: a subscriber of one company could not call a subscriber of another. **AT&T** (the American Telephone and Telegraph Company, the parent of the Bell system) was the largest. **Theodore Vail** (1845 to 1920) became its president in 1907. In the 1908 annual report he argued that a telephone is worth more the more people it can reach, so one connected system serves the public better than many separate ones. It was partly a business argument for AT&T's growth, and AT&T went on to run most of the American phone system as a regulated monopoly for decades. It is one of the first clear statements of a network effect.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Network effects
 
@@ -63,9 +88,17 @@ const lesson: Lesson = {
 - **Evidence:** solid for communication networks and platforms; it explains why such markets often tip towards one or two winners.
 - **Limits:** many products claimed to have network effects do not (a better product is not a network). Effects can saturate or turn negative (congestion, spam, too many irrelevant members). Users who use several networks at once (**multi-homing**) weaken them.
 - **Example:** WhatsApp in Kuwait: you use it because everyone you know uses it, not because it is technically the best.
-- **Say it well:** "Does each new user make it better for the existing ones? If not, it is a good product, not a network effect."
-
-### 2. Metcalfe's law
+- **Say it well:** "Does each new user make it better for the existing ones? If not, it is a good product, not a network effect."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Robert Metcalfe, and what is Ethernet?",
+          md: md`In the early 1970s computers were large, expensive machines, and the idea of connecting office computers to each other was new. **Xerox PARC**, the research centre of the photocopier company Xerox in California, was inventing much of modern office computing. There, in 1973, the American engineer **Robert Metcalfe** (born 1946) co-invented **Ethernet**, the way computers in a building share a cable; the cable in your office wall still descends from it. In 1979 he founded the company 3Com to sell network cards. He argued that a network costs roughly in proportion to its size but is worth roughly the square of it, so customers should buy enough to pass a critical size. **George Gilder**, an American technology writer, gave it the name "Metcalfe's law" in 1993, as the internet boom of the 1990s began. **Andrew Odlyzko**, a mathematician at the University of Minnesota, is the best-known critic.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Metcalfe's law
 
 - **Statement:** the value of a network is proportional to the square of the number of its users.
 - **Origin:** Robert Metcalfe, co-inventor of Ethernet and founder of 3Com, around 1980, to argue that networks become worth their cost once they pass a critical size. George Gilder named it "Metcalfe's law" in 1993.
@@ -76,7 +109,18 @@ const lesson: Lesson = {
 - **Say it well:** "Metcalfe's law is the ceiling, not the forecast: value depends on how many of those connections people actually use."`,
         },
         { kind: "equation", formula: "pl07-network-value" },
+        {
+          kind: "explain",
+          prompt: "Metcalfe's law counts every possible pair of users as equally valuable. Why does that make n squared an overestimate for most real networks?",
+          answer: "Each person actually uses only a small number of their possible connections, and those few are worth much more than the rest. As a network grows, most new pairs are between people who will never interact, so they add almost nothing. Value therefore grows more slowly than the number of pairs, which is why critics suggest something closer to n log n.",
+        },
         { kind: "xref", to: "sh01-l01", note: "Network value under Metcalfe, Odlyzko-Tilly and bounded-ties models, worked through for a builder community." },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Melvin Conway, and what was computing like in 1968?",
+          md: md`In 1968 computers were room-sized machines owned by governments, banks and large companies, and software projects were growing fast and failing often. That same year a NATO conference in Germany popularised the term **software engineering** because people spoke of a "software crisis": projects late, over budget and full of errors. **Melvin Conway** (born 1932) was an American computer programmer who had worked on early programming languages. He sent his paper "How Do Committees Invent?" to the *Harvard Business Review*, which rejected it; it appeared in *Datamation*, a leading computer magazine. The later evidence in this section comes from software too: **Windows Vista** was a version of Microsoft's operating system released in 2007, built by thousands of engineers in many teams.`,
+        },
         {
           kind: "md",
           md: md`### 3. Conway's law
@@ -87,9 +131,17 @@ const lesson: Lesson = {
 - **Evidence:** reasonably solid. Studies of software (MacCormack, Rusnak and Baldwin, *Research Policy*, 2012, the "mirroring hypothesis") found that loosely coupled organisations such as open-source projects tend to produce more modular code. A Microsoft study by Nagappan, Murphy and Basili (2008) found that organisational structure predicted failure-proneness in Windows Vista components better than many code metrics.
 - **Limits:** it is a tendency, not destiny. Strong architecture and deliberate cross-team interfaces can counter it, and some teams reorganise on purpose to match the system they want (sometimes called the "inverse Conway manoeuvre").
 - **Example:** if a PV plant and its grid connection are handled by different sectors that rarely meet, expect the problems to sit exactly at the interface: protection settings, metering, the substation boundary.
-- **Say it well:** "The problems are at the boundary between our two teams; that usually means the teams need to talk more, not that the engineers are bad."
-
-### 4. Brooks's law
+- **Say it well:** "The problems are at the boundary between our two teams; that usually means the teams need to talk more, not that the engineers are bad."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Fred Brooks, and what was OS/360?",
+          md: md`In the 1960s **IBM** (International Business Machines) dominated world computing. In 1964 it announced **System/360**, a family of computers, from small to large, that could all run the same programs: a huge bet that shaped computing for decades. The hardware was led by **Fred Brooks** (1931 to 2022), an American computer scientist, who then took charge of its operating system, **OS/360**, one of the largest software projects ever attempted at that time. It ran late and over budget, and adding programmers did not help. Brooks left IBM to found the computer science department at the University of North Carolina and in 1975 wrote *The Mythical Man-Month* about what he had learned. A "man-month" is one person working for one month; his point was that people and months are not interchangeable. He received the Turing Award, computing's highest honour, in 1999.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. Brooks's law
 
 - **Statement:** adding manpower to a late software project makes it later.
 - **Origin:** Fred Brooks, who managed IBM's OS/360 operating system, in *The Mythical Man-Month* (1975). His image: bearing a child takes nine months, however many women are assigned.
@@ -98,6 +150,11 @@ const lesson: Lesson = {
 - **Limits:** adding people early, to work that can be partitioned, and with low training cost can help. It is about late projects and tightly coupled work.
 - **Example:** a design team six weeks from a deadline asks for four extra engineers; by the time they are productive, the deadline has passed.
 - **Say it well:** "At this stage, extra people will slow the current team down while they learn. Can we cut scope or extend the date instead?"`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why can adding people help early in a project but make it later near the end, even though the newcomers are equally skilled in both cases?",
+          answer: "Newcomers always cost something at first: they produce little while they learn, they take veterans' time to train, and they add communication links. Early in a project there is a lot of remaining work over which that cost can be paid back once they are productive. Near the end there is too little work left to recover it, so the net effect is a delay.",
         },
       ],
     },
@@ -308,6 +365,10 @@ So my proposal: one named interface owner with a weekly joint session between bo
     { id: "pl07-l03-f8", front: "Brooks's three mechanisms", back: "Ramp-up and training, communication overhead, indivisible tasks.", concepts: ["pl07.brooks-law"] },
     { id: "pl07-l03-f9", front: "When Brooks's law does not apply", back: "Early in a project, with divisible work and fast onboarding. Brooks himself called it an \"outrageous oversimplification\" (1995).", concepts: ["pl07.brooks-law"] },
     { id: "pl07-l03-f10", front: "Say it well: Metcalfe", back: "\"Metcalfe's law is the ceiling, not the forecast: value depends on how many of those connections people actually use.\"", concepts: ["pl07.metcalfes-law"] },
+    { id: "pl07-l03-f11", front: "Why does Conway's law hold?", back: "Two parts of a system fit well only if the people designing them talk; where teams are separate, weak interfaces appear.", concepts: ["pl07.conways-law"] },
+    { id: "pl07-l03-f12", front: "At the ministry: where does Conway's law predict problems on a PV plant and its grid connection?", back: "At the interface between the sectors that rarely meet: protection settings, metering, the substation boundary. Put a named interface owner there.", concepts: ["pl07.conways-law"] },
+    { id: "pl07-l03-f13", front: "Theodore Vail, AT&T, 1908: what did he argue?", back: "A telephone is worth more the more people it can reach: an early statement of network effects.", concepts: ["pl07.network-effects"] },
+    { id: "pl07-l03-f14", front: "Why does Brooks's law bite hardest near the end of a project?", back: "There is too little work left to recover the newcomers' ramp-up and training cost.", concepts: ["pl07.brooks-law"] },
   ],
 };
 
