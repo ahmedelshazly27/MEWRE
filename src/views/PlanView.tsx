@@ -61,7 +61,7 @@ function PlanForm({ initial, save: persist, content }: { initial: StudyPlan; sav
     <div className="mx-auto max-w-3xl space-y-5">
       <PageHeader
         title="My study plan"
-        subtitle="Willpower is unreliable; a plan is not. Deciding when, where and after what you study roughly doubles the chance that you actually start (implementation intentions, Gollwitzer and Sheeran 2006)."
+        subtitle="Willpower is unreliable; a plan is not. Deciding exactly when, where and after what you study makes you markedly more likely to start (implementation intentions: a medium-to-large effect across 94 studies, Gollwitzer and Sheeran 2006)."
       />
 
       <Card>

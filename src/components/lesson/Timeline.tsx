@@ -14,7 +14,7 @@ export function Timeline({ title, events, caption }: { title?: string; events: {
       <ol className="relative ms-2 border-s-2 border-accent/40">
         {events.map((e, i) => (
           <li key={i} className="mb-4 ms-4 last:mb-0">
-            <span className="absolute -start-[7px] mt-1.5 h-3 w-3 rounded-full border-2 border-surface bg-accent" aria-hidden />
+            <span className="absolute -start-[7px] mt-1.5 h-3 w-3 translate-x-[1px] rounded-full border-2 border-surface bg-accent" aria-hidden />
             <div className="text-xs font-semibold tabular-nums text-accent">{yearLabel(e.year)}</div>
             <div className="font-medium">{e.label}</div>
             {e.detail && <Markdown className="prose-compact text-sm text-muted [&_p]:my-0.5">{e.detail}</Markdown>}
