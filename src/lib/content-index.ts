@@ -13,6 +13,8 @@ export interface TrackSummary {
   moduleIds: string[];
   phase?: number;
   capstone?: { kind: string; ref?: string };
+  /** Hidden from menus, the dashboard and the study queue (pages still work by direct link). */
+  hidden?: boolean;
 }
 
 export interface ContentIndex {

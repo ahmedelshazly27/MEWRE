@@ -40,7 +40,8 @@ export function Dashboard() {
   const diag = d.runs.find((r) => r.kind === "diagnostic");
   const liveModuleCount = content.modules.filter((m) => !m.draft && m.lessonIds.length).length;
 
-  const ordered = content.lessons;
+  const hiddenTracks = new Set(content.tracks.filter((t) => t.hidden).map((t) => t.id));
+  const ordered = content.lessons.filter((l) => !hiddenTracks.has(l.track));
   const totalLessons = ordered.length;
   const completed = ordered.filter((r) => progress.get(r.id)?.status === "completed").length;
   const inProgress = ordered
@@ -80,7 +81,7 @@ export function Dashboard() {
           <p className="mt-1 text-muted">
             {lang === "ar"
               ? tr("Shagaya, Al Dibdibah and the utility-scale pipeline — learn it like you will run it.")
-              : "The MEWRE PM track, Founder Core, your ventures, and speaking, polymath and علوم الرجاجيل: one review queue and one concept graph across all of them."}
+              : "The MEWRE PM track, Founder Core, your ventures and Polymath: one review queue and one concept graph across all of them."}
           </p>
         </div>
         {nextUp && (
@@ -90,29 +91,7 @@ export function Dashboard() {
         )}
       </div>
 
-      {lang === "en" && (
-        <Link href="/trial" className="flex items-center gap-3 rounded-xl border border-accent bg-accent-soft/60 px-4 py-3 hover:bg-accent-soft">
-          <span className="text-2xl" aria-hidden>
-            ⏱
-          </span>
-          <span className="min-w-0 flex-1">
-            <span className="block font-semibold">Trial week plan: 7 days, 2 to 3 hours a day</span>
-            <span className="block text-sm text-muted">Electricity from zero up to contracts and the ministry: short plain-language explainers, a visual and three questions each.</span>
-          </span>
-          <span className="text-accent">{fwd(lang)}</span>
-        </Link>
-      )}
 
-      <Link href={href("/crash")} className="flex items-center gap-3 rounded-xl border border-accent/50 bg-accent-soft/40 px-4 py-3 hover:bg-accent-soft/70">
-        <span className="text-2xl" aria-hidden>
-          ⚡
-        </span>
-        <span className="min-w-0 flex-1">
-          <span className="block font-semibold">{tr("Trial week coming up? 3–5 day sprint")}</span>
-          <span className="block text-sm text-muted">{tr("All 16 modules in 3, 4 or 5 days: cheat sheets, retrieval checks, the core lessons and a playbook for the week itself.")}</span>
-        </span>
-        <span className="text-accent">{fwd(lang)}</span>
-      </Link>
 
       {lang === "en" && (
         <section>

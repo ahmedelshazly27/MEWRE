@@ -36,7 +36,7 @@ function Practice() {
   if (!store || !content) return <div className="text-muted">{t("Loading…")}</div>;
   const d = store.derived();
   const mods = content.modules.filter((m) => !m.draft && m.lessonIds.length && (!sp.track || m.track === sp.track));
-  const liveTracks = content.tracks.filter((tr) => content.modules.some((m) => m.track === tr.id && m.lessonIds.length));
+  const liveTracks = content.tracks.filter((tr) => !tr.hidden && content.modules.some((m) => m.track === tr.id && m.lessonIds.length));
   const q = (extra: string) => href(`/practice?${extra}${sp.track ? `&track=${sp.track}` : ""}`);
 
   if (!mode || !MODES[mode]) {

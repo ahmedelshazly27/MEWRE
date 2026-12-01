@@ -2,12 +2,10 @@
 export const TRACK_META = [
   { id: "mewre", number: 0, short: "MEWRE PM", icon: "sun" },
   { id: "founder", number: 1, short: "Founder Core", icon: "rocket" },
-  { id: "afterwave", number: 2, short: "Afterwave", icon: "wave" },
+  { id: "afterwave", number: 2, short: "Afterwave", icon: "wave", hidden: true },
   { id: "mizan", number: 3, short: "Mizan", icon: "dust" },
   { id: "suhail", number: 4, short: "Suhail", icon: "star" },
-  { id: "speaking", number: 5, short: "Speaking", icon: "mic" },
-  { id: "polymath", number: 6, short: "Polymath", icon: "bulb" },
-  { id: "rajajeel", number: 7, short: "علوم الرجاجيل", icon: "coffee" },
+  { id: "polymath", number: 5, short: "Polymath", icon: "bulb" },
 ] as const;
 
 /** Track of a module id, by prefix (Track 0 uses m00..m15). */
@@ -16,9 +14,7 @@ export function trackOfModuleId(moduleId: string): string {
   if (moduleId.startsWith("aw")) return "afterwave";
   if (moduleId.startsWith("mz")) return "mizan";
   if (moduleId.startsWith("sh")) return "suhail";
-  if (moduleId.startsWith("sp")) return "speaking";
   if (moduleId.startsWith("pl")) return "polymath";
-  if (moduleId.startsWith("rj")) return "rajajeel";
   return "mewre";
 }
 

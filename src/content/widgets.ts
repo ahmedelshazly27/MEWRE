@@ -16,9 +16,8 @@ export const WIDGETS = {
   // Suhail
   "event-pnl": "Event P&L and sponsorship model: attendees, tickets, four sponsor tiers with fulfilment cost, venue, catering, prizes, production, marketing, contingency; profit, sponsor share, cost per attendee. Props: none",
   "community-funnel": "Community growth funnel: monthly reach, conversion, retention, referrals and contributor share; active members over time and steady state reach·conversion / (1 − retention − referral). Props: none",
-  // Personal tracks: Speaking & Presence, علوم الرجاجيل
+  // Personal tracks
   "speak-drill": "Speaking drill: a prompt, a preparation countdown with a structure frame (PREP, Past-Present-Future, What-So what-Now what, BLUF), a speaking timer with local recording and playback, a filler and lost-thread counter and a self-rating that says whether to repeat. Props: { prompts?: string[]; frame?: 'PREP'|'Past-Present-Future'|'What-So what-Now what'|'BLUF'; prep?: number (s); seconds?: number (s) }",
-  "phrase-drill": "Call-and-response drill for Arabic phrases: shows what someone says, the learner answers out loud, reveals the correct reply and a usage note, marks right or not yet, then re-drills the misses. Props: { title?: string; pairs?: { say: string; reply: string; note?: string }[] }",
   // Founder Core (percentage props accept a fraction 0.75 or a percent 75; money props accept full USD amounts; elasticity may be given as a positive or negative number)
   "cap-table": "Cap table and dilution simulator: founders, option pool, post-money SAFEs converting at a priced round, then a Series A; ownership % and fully diluted shares after each step, with the option-pool shuffle. Props: { founders?: number; poolPct?: number }",
   "safe-vs-priced": "SAFE vs priced round calculator: the same raise as post-money SAFE (cap, discount), pre-money SAFE or priced seed; founder ownership after the Series A, conversion price and effective valuation. Props: { raise?: number; cap?: number; discount?: number; preMoney?: number }",

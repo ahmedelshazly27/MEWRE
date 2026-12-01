@@ -9,11 +9,9 @@ import { FOUNDER_MODULES } from "./founder";
 import { AFTERWAVE_MODULES } from "./afterwave";
 import { MIZAN_MODULES } from "./mizan";
 import { SUHAIL_MODULES } from "./suhail";
-import { SPEAKING_MODULES } from "./speaking";
 import { POLYMATH_MODULES } from "./polymath";
-import { RAJAJEEL_MODULES } from "./rajajeel";
 
-export type TrackId = "mewre" | "founder" | "afterwave" | "mizan" | "suhail" | "speaking" | "polymath" | "rajajeel";
+export type TrackId = "mewre" | "founder" | "afterwave" | "mizan" | "suhail" | "polymath";
 
 export interface Competency {
   label: string;
@@ -43,6 +41,8 @@ export interface Track {
   phase?: number;
   /** Which run feeds the 15 % capstone share of readiness: run kind and optional ref (module id). */
   capstone?: { kind: string; ref?: string };
+  /** Hidden from menus, the dashboard and the study queue for now (pages still work by direct link). */
+  hidden?: boolean;
 }
 
 const LEARNER_BASE =
@@ -128,6 +128,7 @@ export const TRACKS: Track[] = [
     },
     readinessLabel: "CEO readiness",
     capstone: { kind: "exam", ref: "aw15" },
+    hidden: true,
     tutorContext: `${LEARNER_BASE} They are CEO (go-to-market) of Afterwave, a physical AI test infrastructure company: Lockstep (capture of rig signals and on-screen actions on one clock), Afterwave Enclave (private environment for captured data, local models and agents), Ripple (change-impact engine: which tests to rerun after firmware, model or rig changes), and later Afterwave's own instrumented hardware test platforms. Cofounders are ex-Tesla validation and test engineers.`,
     arabic: false,
     phase: 3,
@@ -181,31 +182,8 @@ export const TRACKS: Track[] = [
     phase: 5,
   },
   {
-    id: "speaking",
-    number: 5,
-    title: "Speaking & Presence",
-    short: "Speaking",
-    tagline: "Speak English fluently under pressure, structure your thoughts, present yourself and give talks with presence.",
-    icon: "mic",
-    modules: SPEAKING_MODULES,
-    studyOrder: SPEAKING_MODULES.map((m) => m.id),
-    competencies: {
-      "sp-fluency": { label: "Fluency under pressure", weight: 1.4 },
-      "sp-structure": { label: "Structuring thoughts", weight: 1.3 },
-      "sp-voice": { label: "Voice & delivery", weight: 1.0 },
-      "sp-language": { label: "Vocabulary & phrasing", weight: 1.0 },
-      "sp-impromptu": { label: "Impromptu speaking & Q&A", weight: 1.2 },
-      "sp-presenting": { label: "Presentations & talks", weight: 1.1 },
-      "sp-presence": { label: "Presence & self-presentation", weight: 1.1 },
-    },
-    readinessLabel: "Speaker readiness",
-    capstone: { kind: "exam", ref: "sp08" },
-    tutorContext: `${LEARNER_BASE} English is their second language: well educated and fluent in reading and writing, but when speaking under stress they pause a lot, lose the thread and sound less articulate than they are. They want to speak fluently, articulate thoughts clearly, present themselves well and become a confident public speaker, at work (a ministry in Kuwait, investor and customer meetings) and socially. Coach with concrete drills, phrases and structures; ask them to answer out loud.`,
-    arabic: false,
-  },
-  {
     id: "polymath",
-    number: 6,
+    number: 5,
     title: "Polymath",
     short: "Polymath",
     tagline: "The big ideas across fields: laws, principles, effects and mental models, from Pareto and Janet's law to game theory and Ibn Khaldun.",
@@ -226,30 +204,6 @@ export const TRACKS: Track[] = [
     readinessLabel: "Polymath readiness",
     capstone: { kind: "exam", ref: "pl11" },
     tutorContext: `${LEARNER_BASE} They love named laws, principles, effects and theories (Pareto, Janet's law, Parkinson, game theory...) and want to become a polymath: know the big ideas across fields, where each came from, what evidence stands behind it, its limits, and how to use it naturally and wisely in conversation without sounding pretentious. Be accurate about origins and about which ideas are contested or misquoted.`,
-    arabic: false,
-  },
-  {
-    id: "rajajeel",
-    number: 7,
-    title: "علوم الرجاجيل · Kuwaiti manners and speech",
-    short: "علوم الرجاجيل",
-    tagline: "The Kuwaiti code of men: greetings and their replies, thanks and blessings, the diwaniya, occasions, respect and the expressive dialect.",
-    icon: "coffee",
-    modules: RAJAJEEL_MODULES,
-    studyOrder: RAJAJEEL_MODULES.map((m) => m.id),
-    competencies: {
-      "rj-values": { label: "Values & the unwritten code", weight: 1.1 },
-      "rj-greetings": { label: "Greetings & replies", weight: 1.4 },
-      "rj-replies": { label: "Thanks, praise & blessings", weight: 1.4 },
-      "rj-majlis": { label: "Diwaniya & coffee etiquette", weight: 1.1 },
-      "rj-occasions": { label: "Occasions & condolences", weight: 1.2 },
-      "rj-dialect": { label: "Kuwaiti dialect & proverbs", weight: 1.2 },
-      "rj-respect": { label: "Respect, rank & the workplace", weight: 1.1 },
-      "rj-hosting": { label: "Hosting, requests & saying no", weight: 1.0 },
-    },
-    readinessLabel: "Majlis readiness",
-    capstone: { kind: "exam", ref: "rj10" },
-    tutorContext: `${LEARNER_BASE} Arabic is their mother tongue but they feel weak in the Kuwaiti dialect and in علوم الرجاجيل: the expected greetings and their correct replies, thanking, blessing (دعاء) and praising the way Kuwaitis naturally do, diwaniya and coffee etiquette, occasions (weddings, births, illness, condolences, Ramadan and Eid), respect for elders and officials, and expressive everyday phrases. Teach the exact Kuwaiti wording in Arabic script, the correct reply, when to use it and the register. Be honest where usage varies between families or regions.`,
     arabic: false,
   },
 ];

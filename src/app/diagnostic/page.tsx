@@ -41,7 +41,7 @@ export default function DiagnosticPage() {
   }, [content, track]);
   if (!store || !content) return <div className="text-muted">{t("Loading…")}</div>;
   const past = store.derived().runs.filter((r) => r.kind === "diagnostic" && (r.ref === track || (track === "mewre" && r.ref === "all"))).slice(0, 5);
-  const liveTracks = content.tracks.filter((tr) => content.modules.some((m) => m.track === tr.id && m.lessonIds.length));
+  const liveTracks = content.tracks.filter((tr) => !tr.hidden && content.modules.some((m) => m.track === tr.id && m.lessonIds.length));
   const modCount = new Set(items.map((i) => i.moduleId)).size;
 
   if (!started) {

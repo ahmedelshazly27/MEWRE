@@ -25,7 +25,6 @@ const REGISTRY: Record<WidgetId, WidgetComponent> = {
   "event-pnl": dynamic(() => import("./venture/EventPnl"), { ssr: false, loading: Loading }),
   "community-funnel": dynamic(() => import("./venture/CommunityFunnel"), { ssr: false, loading: Loading }),
   "speak-drill": dynamic(() => import("./personal/SpeakDrill"), { ssr: false, loading: Loading }),
-  "phrase-drill": dynamic(() => import("./personal/PhraseDrill"), { ssr: false, loading: Loading }),
   "cap-table": dynamic(() => import("./founder/CapTable"), { ssr: false, loading: Loading }),
   "safe-vs-priced": dynamic(() => import("./founder/SafeVsPriced"), { ssr: false, loading: Loading }),
   "unit-economics": dynamic(() => import("./founder/UnitEconomics"), { ssr: false, loading: Loading }),

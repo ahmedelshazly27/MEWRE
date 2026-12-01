@@ -77,14 +77,10 @@ function groups(due: number, errors: number, lang: Lang): { title: string; items
     lang === "ar"
       ? [
           { href: "/learn", label: "Curriculum", icon: "book" },
-          { href: "/crash", label: "Crash course", icon: "bolt" },
         ]
       : [
           { href: "/learn", label: "All tracks", icon: "layers" },
-          ...TRACK_META.flatMap((t): Item[] => [
-            { href: `/tracks/${t.id}`, label: t.short, icon: t.icon },
-            ...(t.id === "mewre" ? [{ href: "/trial", label: "Trial week", icon: "timer" }, { href: "/crash", label: "Crash course", icon: "bolt" }] : []),
-          ]),
+          ...TRACK_META.filter((t) => !("hidden" in t && t.hidden)).map((t): Item => ({ href: `/tracks/${t.id}`, label: t.short, icon: t.icon })),
         ];
   const raw: { title: string; items: Item[] }[] = [
     { title: "Study", items: study },

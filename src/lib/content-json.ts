@@ -19,6 +19,7 @@ export function buildContentIndex(lang: Lang): ContentIndex {
       moduleIds: trackModules(t, lang).map((m) => m.id),
       phase: t.phase,
       capstone: t.capstone,
+      hidden: t.hidden,
     })),
     modules: allModulesFor(lang).map((m) => ({ id: m.id, track: trackOfModule(m.id), number: m.number, title: m.title, draft: !!m.draft, lessonIds: m.lessons.map((l) => l.id), estimatedHours: m.estimatedHours })),
     lessons: ordered.map((r) => ({

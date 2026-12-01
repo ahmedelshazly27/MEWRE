@@ -31,7 +31,7 @@ export function useTrackStats(): TrackStats[] | null {
     if (!store || !content) return null;
     const d = store.derived();
     const mastery = masteryMap(d);
-    return content.tracks.map((track) => {
+    return content.tracks.filter((track) => !track.hidden).map((track) => {
       const mods = new Set(track.moduleIds);
       const concepts = Object.entries(content.concepts)
         .filter(([, c]) => mods.has(c.moduleId))

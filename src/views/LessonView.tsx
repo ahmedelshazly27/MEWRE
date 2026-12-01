@@ -12,7 +12,7 @@ import { Card, LAYER_HINT_GENERAL, LAYER_HINT_PERSONAL, LAYER_META, Pill } from 
 import { UntranslatedNote } from "./UntranslatedNote";
 
 /** Tracks whose lessons are personal skills, not engineering or ventures. */
-const PERSONAL_TRACKS = new Set<string>(["speaking", "polymath", "rajajeel"]);
+const PERSONAL_TRACKS = new Set<string>(["polymath"]);
 
 export function lessonTitle(lessonId: string, lang: Lang) {
   return getLesson(lessonId, lang)?.lesson.title ?? t(lang, "Lesson");
