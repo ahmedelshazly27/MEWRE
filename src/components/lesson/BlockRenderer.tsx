@@ -23,6 +23,7 @@ const CALLOUT: Record<CalloutTone, { label: string; cls: string; icon: string }>
   unverified: { label: "Unverified — check before relying on it", cls: "border-warn/60 bg-warn-soft/50 border-dashed", icon: "❔" },
   tip: { label: "Tip", cls: "border-border bg-surface-2", icon: "✳️" },
   ai: { label: "Use AI here", cls: "border-[var(--chart-5)]/40 bg-[var(--chart-5)]/10", icon: "🤖" },
+  context: { label: "Background: the story behind it", cls: "border-sun/40 bg-surface-2", icon: "📜" },
 };
 
 export function BlockRenderer({ block, lesson, blockKey, lang = "en" }: { block: Block; lesson: Lesson; blockKey: string; lang?: Lang }) {

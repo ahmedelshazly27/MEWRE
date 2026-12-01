@@ -130,7 +130,8 @@ export type CalloutTone =
   | "kuwait" // Kuwait-specific fact (must cite)
   | "unverified" // flagged claim that could not be verified
   | "tip"
-  | "ai"; // how to use AI here
+  | "ai" // how to use AI here
+  | "context"; // historical or biographical background: who, when, where, what was going on
 
 export interface NumericCheck {
   prompt: string;

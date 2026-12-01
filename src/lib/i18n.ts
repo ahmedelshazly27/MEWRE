@@ -111,6 +111,7 @@ const AR: Record<string, string> = {
   "Unverified — check before relying on it": "غير مُتحقَّق منه — تأكّد قبل الاعتماد عليه",
   Tip: "نصيحة",
   "Use AI here": "استخدم الذكاء الاصطناعي هنا",
+  "Background: the story behind it": "الخلفية: القصة وراء الفكرة",
   "Questions to ask the contractor": "أسئلة تطرحها على المقاول",
   Download: "تنزيل",
   Sources: "المصادر",
