@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "The middle path and the right names: Aristotle and Confucius",
   summary:
     "Two ethical traditions that grew up independently at opposite ends of Asia and Europe, and agree on more than you would expect. From Aristotle: the golden mean, the mean relative to the person, practical wisdom, and virtue built by habit (plus a famous misquote). From Confucius: the rectification of names, and why calling things by their right name is where good government starts.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Virtue is the right amount for this person and this situation, found by practical wisdom and built by habit; and nothing works until the key words mean one checkable thing.",
+  apply:
+    "This week, before one difficult conversation, write the two vices on either side (too little, too much) and decide where the right point is for that person. Then rewrite one line of your next status report so that every key word names a checkable milestone.",
   objectives: [
     "You can state the golden mean correctly, give three virtues with their two vices, and say where Aristotle says there is no mean.",
     "You can explain why the mean is relative to the person and the situation, using Aristotle's own example of the wrestler Milo.",
@@ -28,6 +32,27 @@ const lesson: Lesson = {
           tone: "why",
           title: "Why this matters for you",
           md: md`Most of your hard calls at work and in family life are not right against wrong but too much against too little: how direct to be with a minister, how much to push a contractor, how generous to be without being taken advantage of. Aristotle gives you a precise way to think about that. Confucius gives you a discipline that every project manager needs: when a report says "complete", it must mean one thing everyone can check.`,
+        },
+        {
+          kind: "timeline",
+          title: "Two traditions, far apart, at about the same time",
+          events: [
+            { year: -551, label: "Confucius born in the state of Lu", detail: "Traditional date; China is split into rival states under a weak Zhou king" },
+            { year: -479, label: "Confucius dies", detail: "His disciples begin collecting his sayings (the Analects)" },
+            { year: -475, label: "China's Warring States period begins", detail: "Conventional date; about 250 years of war between the large states" },
+            { year: -399, label: "Socrates executed in Athens", detail: "Plato, his student, starts writing dialogues" },
+            { year: -384, label: "Aristotle born in northern Greece" },
+            { year: -335, label: "Aristotle founds the Lyceum in Athens", detail: "Where the lectures behind the Nicomachean Ethics were given" },
+            { year: -323, label: "Alexander the Great dies", detail: "Aristotle leaves Athens; he dies the next year" },
+            { year: -221, label: "The Qin state unifies China", detail: "The first emperor ends the Warring States" },
+          ],
+          caption: "Confucius died about a century before Aristotle was born. There was no contact between the two traditions: the parallels are independent discoveries.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Aristotle, and what was his Greece?",
+          md: md`**Aristotle** (384 to 322 BCE) was born in Stagira in northern Greece, the son of a court doctor to the king of **Macedon**. At about seventeen he went to Athens and studied for some twenty years at **Plato's Academy**, the school Plato had founded after Socrates's death. Those were the years when Macedon, under King Philip II, was becoming the strongest power in Greece. Philip hired Aristotle to tutor his son, the future **Alexander the Great**, who would conquer the Persian Empire. Back in Athens, Aristotle founded his own school, the **Lyceum**, and wrote or lectured on almost everything: logic, biology, physics, politics, poetry and ethics. When Alexander died in 323 BCE, anti-Macedonian anger in Athens made him leave. For nearly two thousand years, in Europe and in the Islamic world, he was simply "the Philosopher" (in Arabic, المعلم الأول, the First Teacher).`,
         },
         {
           kind: "md",
@@ -60,9 +85,22 @@ const lesson: Lesson = {
 | At work: directness | Vagueness, silence | **Candour with tact** | Bluntness that wounds |
 | At work: control of a project | Neglect | **Close oversight** | Micromanagement |
 
-The first six rows are Aristotle's (NE II.7, in standard translation); the last two are modern applications.
-
-### 2. The mean relative to us, and practical wisdom
+The first six rows are Aristotle's (NE II.7, in standard translation); the last two are modern applications.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why is the golden mean not the same as a compromise between two options, and why does courage sit closer to rashness than to cowardice?",
+          answer: "The mean is excellence at the right dose of one trait, not halfway between a good option and a bad one; splitting the difference between honesty and a lie is not a virtue. The two vices are too little and too much of the same thing (confidence in the face of danger). Where the right dose lies depends on what the situation needs, and a brave act usually requires more confidence than a timid person feels, so the target is nearer the excess than the deficiency. The mean is a point to find, not a midpoint to compute.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Milo and Horace?",
+          md: md`**Milo of Croton** was the most famous athlete of the ancient Greek world, a wrestler of the late sixth century BCE from Croton, a Greek colony in southern Italy. Ancient sources credit him with many victories at the Olympic Games and other festivals and tell stories about his appetite and strength, such as carrying a calf every day until it was a bull; treat those stories as legend. By Aristotle's time, two centuries later, "Milo" was simply the name everyone knew for a champion, so his audience instantly understood that a champion's diet differs from a beginner's. **Horace** (65 to 8 BCE) was a Roman poet under the first emperor, Augustus; his phrase *aurea mediocritas*, the "golden mean", praised a life between poverty and luxury, and that is where the English label comes from.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. The mean relative to us, and practical wisdom
 
 **Memorise:** "The mean is not the arithmetic middle; it is what is right for this person in this situation, as a wise person would judge."
 
@@ -95,6 +133,12 @@ The first six rows are Aristotle's (NE II.7, in standard translation); the last 
 **Say it well:** "Aristotle's point, roughly, is that you become decisive by making decisions, not by waiting to feel decisive."`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Will Durant and the modern researchers?",
+          md: md`**Will Durant** (1885 to 1981) was an American writer and teacher, not an academic philosopher. His *The Story of Philosophy* (1926) became a huge bestseller in the United States at a time when many working people wanted self-education, and with his wife Ariel he later wrote the eleven-volume *Story of Civilization*. His summaries were so readable that his words are now often quoted as if they were Aristotle's. The other names are modern research psychologists at American universities: **Adam Grant** and **Barry Schwartz** (who reviewed "too much of a good thing" effects), **Daniel Ames** and **Francis Flynn** (who studied how colleagues rate assertive leaders), and **Wendy Wood** (who studies habits). Their work tests ideas that look like Aristotle's; it does not prove his ethics.`,
+        },
+        {
           kind: "chart",
           chart: "line",
           title: "Too much of a good thing (illustrative shape)",
@@ -112,6 +156,23 @@ The first six rows are Aristotle's (NE II.7, in standard translation); the last 
             { level: 7, effect: 26 },
           ],
           caption: "The inverted-U shape reported for assertiveness and leadership (Ames and Flynn, 2007). Values are illustrative, not the study's data. Where the peak sits depends on the person and the setting: the mean relative to us.",
+        },
+        {
+          kind: "explain",
+          prompt: "Aristotle says we become brave by doing brave acts. Why can you not become patient or decisive just by understanding what patience or decisiveness is?",
+          answer: "For Aristotle a virtue is a settled disposition, a trained tendency to feel and act in a certain way, not a piece of knowledge. Dispositions are built by repetition: each time you act patiently it becomes a little easier and more natural, until it is part of your character. Understanding helps you aim, but without practice the old habit wins under pressure. That is also why habits can train vices just as well.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Confucius, and what was China like in his time?",
+          md: md`**Confucius** (Kong Qiu, or Master Kong; traditionally 551 to 479 BCE) lived in the small state of **Lu**, in what is now Shandong in eastern China. China was not one country. The **Zhou** kings still reigned in name, but real power had passed to rival states whose lords fought, made alliances and overthrew one another; this is the **Spring and Autumn** period. Confucius, from a family of minor nobility, served briefly as an official, then travelled for years from court to court looking for a ruler who would govern by virtue and proper ritual rather than force. He taught many students, and after his death they collected his sayings as the *Analects*. Soon afterwards the conflicts grew into the **Warring States** period (about 475 to 221 BCE), and from the Han dynasty (second century BCE) his teaching became the basis of Chinese state education for about two thousand years.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Zilu and Zisi, and what was Wei?",
+          md: md`**Zilu** (Zhong You) was one of Confucius's oldest and best-known disciples: brave, blunt and impatient, often teased by the Master in the *Analects* for acting before thinking. So his question in 13.3 is practical, almost impatient: what would you do first if you ran a government? **Wei** was a neighbouring state to Lu, whose ruling family was at the time caught in a bitter succession dispute between a father and son, which makes Confucius's answer about correct names and roles pointed rather than abstract (as traditional commentators read it). **Zisi** was Confucius's grandson, traditionally credited with the *Zhongyong*, a short text that later became one of the four core books of Confucian education.`,
         },
         {
           kind: "md",
@@ -132,6 +193,11 @@ The first six rows are Aristotle's (NE II.7, in standard translation); the last 
 **Say it well:** "Before we argue, can we agree what we mean by complete? I think we are using the word for two different milestones."
 
 A related Confucian text, the *Zhongyong* (*Doctrine of the Mean*, traditionally attributed to Confucius's grandson Zisi), also praises balance and constancy; it is a parallel to Aristotle, developed independently.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does Confucius put correcting names before everything else in government, and what does that have to do with a project report saying 'complete'?",
+          answer: "Every decision and every assignment of responsibility is made through words. If a word like 'complete' or 'minister' means different things to different people, they act on different pictures of reality, so plans fail and nobody is clearly accountable. Fixing the names first makes the later steps possible. In a report, 'complete' can mean mechanical completion, energisation or commercial operation, months apart, so the reader may approve or relax at the wrong moment.",
         },
         {
           kind: "callout",
@@ -315,14 +381,18 @@ A related Confucian text, the *Zhongyong* (*Doctrine of the Mean*, traditionally
   ],
   flashcards: [
     { id: "pl10-l02-f1", front: "Golden mean (NE II.6)", back: "Virtue is a settled state of choosing the mean between a vice of excess and a vice of deficiency, relative to us, as a wise person would.", concepts: ["pl10.golden-mean"] },
-    { id: "pl10-l02-f2", front: "Courage, liberality, wit: their vices", back: "Cowardice and rashness; meanness and prodigality; boorishness and buffoonery.", concepts: ["pl10.golden-mean"] },
-    { id: "pl10-l02-f3", front: "Things with no mean (Aristotle)", back: "Adultery, theft, murder; spite, shamelessness, envy. Bad in themselves, not in excess.", concepts: ["pl10.golden-mean"] },
+    { id: "pl10-l02-f2", front: "Aristotle: courage is the mean between which two vices?", back: "Cowardice (deficiency) and rashness (excess). Courage sits closer to rashness.", concepts: ["pl10.golden-mean"] },
+    { id: "pl10-l02-f3", front: "Aristotle: three actions that have no mean", back: "Adultery, theft, murder. Bad in themselves, not bad in excess.", concepts: ["pl10.golden-mean"] },
     { id: "pl10-l02-f4", front: "Milo the wrestler", back: "10 too much, 2 too little, yet 6 is not right for all: the mean is relative to the person.", concepts: ["pl10.golden-mean", "pl10.phronesis"] },
     { id: "pl10-l02-f5", front: "Phronesis", back: "Practical wisdom: seeing what the particular situation requires and acting on it. It locates the mean.", concepts: ["pl10.phronesis"] },
     { id: "pl10-l02-f6", front: "NE II.1 on habit", back: "We become just by doing just acts, temperate by temperate acts, brave by brave acts.", concepts: ["pl10.habituation"] },
     { id: "pl10-l02-f7", front: "\"We are what we repeatedly do\"", back: "Will Durant, The Story of Philosophy (1926), summarising Aristotle. Not Aristotle's words.", concepts: ["pl10.habituation"] },
     { id: "pl10-l02-f8", front: "Rectification of names (Analects 13.3)", back: "If names are not correct, speech does not accord with reality and affairs fail. Make words match things and roles.", concepts: ["pl10.rectification-of-names"] },
     { id: "pl10-l02-f9", front: "Analects 12.11", back: "Good government: the ruler is a ruler, the minister a minister, the father a father, the son a son.", concepts: ["pl10.rectification-of-names"] },
+    { id: "pl10-l02-f11", front: "Aristotle: liberality (generosity with money) is the mean between which two vices?", back: "Meanness (giving too little) and prodigality (giving too much).", concepts: ["pl10.golden-mean"] },
+    { id: "pl10-l02-f12", front: "Aristotle: three feelings that have no mean", back: "Spite, shamelessness, envy. Bad in themselves.", concepts: ["pl10.golden-mean"] },
+    { id: "pl10-l02-f13", front: "When does \"it depends on the situation\" (the mean relative to us) go wrong?", back: "When it becomes an excuse for anything. Phronesis is trained by experience and reflection, and some acts (lying in a brief) have no right amount.", concepts: ["pl10.phronesis", "pl10.golden-mean"] },
+    { id: "pl10-l02-f14", front: "Confucius's China: what was the political situation?", back: "No unified state: rival states under a powerless Zhou king, sliding towards the Warring States period. Confucius sought a ruler who would govern by virtue.", concepts: ["pl10.rectification-of-names"] },
     { id: "pl10-l02-f10", front: "Say it well: the mean", back: "\"I want to be firm with the contractor, not harsh; there is a line between holding them to the contract and making them defensive.\"", concepts: ["pl10.golden-mean"] },
   ],
 };

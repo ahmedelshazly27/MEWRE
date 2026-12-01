@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Right action under uncertainty: Hume, Kant, utilitarianism, antifragility and Pascal",
   summary:
     "Six ideas for decisions with an ethical edge or an uncertain payoff: Hume's is-ought gap, Kant's categorical imperative, utilitarianism and the trolley problem that sets the two against each other, Taleb's antifragility with the convexity mathematics behind it, and Pascal's wager as an early (and flawed) expected-value argument.",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "Every 'should' needs a value as well as a fact; test hard choices against duty (would everyone doing it be acceptable?) and consequences, prefer capped losses with open upside, and distrust tiny chances of huge payoffs.",
+  apply:
+    "This week, take one decision you are facing at work and write four lines: the facts and the value you are assuming (Hume), whether you would accept everyone doing it (Kant), who gains and loses (consequences), and whether your downside is capped. Note which line changed your view.",
   objectives: [
     "You can state the is-ought gap and catch it in an argument at work.",
     "You can state two formulations of the categorical imperative and the core claim of utilitarianism, and say how each answers the trolley and footbridge cases.",
@@ -32,6 +36,29 @@ const lesson: Lesson = {
           md: md`Public money, safety and other people's trust run through your decisions: whether to report a near-miss that delays a milestone, how to rank projects in a budget, how a startup should treat early customers' data. Two traditions (duties and consequences) give you a vocabulary for these choices that senior people and investors recognise. Antifragility and expected value tell you how to decide when the payoff is uncertain. And Hume will stop you, and others, from sliding from a fact to a conclusion without saying what you value.`,
         },
         {
+          kind: "timeline",
+          title: "From Pascal to the Moral Machine",
+          events: [
+            { year: 1654, label: "Pascal and Fermat found probability theory", detail: "Letters about how to split the stakes of an unfinished game" },
+            { year: 1670, label: "Pascal's Pensées published", detail: "Eight years after his death; the wager is one fragment" },
+            { year: 1739, label: "Hume's Treatise of Human Nature", detail: "Where the is-ought passage appears" },
+            { year: 1785, label: "Kant's Groundwork", detail: "The categorical imperative" },
+            { year: 1789, label: "Bentham's Introduction published; French Revolution", detail: "Same year: an age of reform and upheaval" },
+            { year: 1861, label: "Mill's Utilitarianism", detail: "In a magazine; as a book in 1863" },
+            { year: 1967, label: "Philippa Foot describes the trolley case" },
+            { year: 1985, label: "Judith Jarvis Thomson's footbridge variant" },
+            { year: 2012, label: "Taleb's Antifragile" },
+            { year: 2018, label: "Moral Machine results in Nature" },
+          ],
+          caption: "The two great families of modern ethics (duties and consequences) were both set out within about eighty years, in the Enlightenment and the Industrial Revolution.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the Enlightenment, and where do Hume and Kant fit?",
+          md: md`The **Enlightenment** was a movement of European thinkers, roughly from the late seventeenth century to about 1800, who argued that reason, evidence and free debate, rather than tradition or church authority alone, should guide knowledge, government and morals. It followed the Scientific Revolution (Newton's physics, 1687) and the exhausting religious wars of the previous century, and it fed into the American (1776) and French (1789) revolutions. **David Hume** (met in the previous lesson) was its great sceptic in Scotland, asking what reason can and cannot prove. **Immanuel Kant** (1724 to 1804) was a professor in Königsberg, a Baltic port in the kingdom of **Prussia** (today Kaliningrad in Russia), who never travelled far from home. Kant said Hume woke him from his "dogmatic slumber", and he spent his life trying to show that reason itself, not custom or feeling, could ground knowledge and morality.`,
+        },
+        {
           kind: "md",
           md: md`### 1. The is-ought gap
 
@@ -47,9 +74,17 @@ const lesson: Lesson = {
 
 **Example:** "Kuwait has some of the highest solar irradiance in the world, so we should build more PV." Missing premise: that cost, security or emissions goals favour it.
 
-**Say it well:** "I agree with the facts; I think the disagreement is about what we are optimising for, so let us say that out loud."
-
-### 2. Kant's categorical imperative
+**Say it well:** "I agree with the facts; I think the disagreement is about what we are optimising for, so let us say that out loud."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Moore, Black and Searle?",
+          md: md`Three twentieth-century philosophers who kept Hume's point alive. **G. E. Moore** (1873 to 1958) taught at Cambridge in England; in *Principia Ethica* (1903) he argued that "good" cannot be defined by any natural property such as pleasure, which he called the **naturalistic fallacy**. **Max Black** (1909 to 1988) was a philosopher of language, born in Baku and working mainly at Cornell University in the United States, who gave the gap its nickname, "Hume's guillotine". **John Searle** (1932 to 2025) was an American philosopher at Berkeley, better known to the public for his "Chinese room" argument about artificial intelligence; in 1964 he tried to derive an "ought" from the fact of a promise. You need the names only to recognise them when someone quotes them; the argument is what matters.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Kant's categorical imperative
 
 **Memorise:** "Act only on a rule you could will everyone to follow, and never treat a person merely as a tool."
 
@@ -63,9 +98,23 @@ const lesson: Lesson = {
 
 **Example:** quietly reusing a startup customer's data for another product treats them merely as a means unless they have agreed.
 
-**Say it well:** "Would we be comfortable if every contractor did what we are about to do? If not, we probably should not do it either."
-
-### 3. Utilitarianism
+**Say it well:** "Would we be comfortable if every contractor did what we are about to do? If not, we probably should not do it either."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Benjamin Constant, and why did he argue with Kant?",
+          md: md`**Benjamin Constant** (1767 to 1830) was a Swiss-born French writer and liberal politician who lived through the **French Revolution** (1789) and its violent aftermath, the Terror of 1793 to 1794, when revolutionary tribunals sent thousands to the guillotine and people really did hide friends from those hunting them. In a 1797 pamphlet he argued that a duty to tell the truth cannot be absolute: we owe the truth only to those who have a right to it, and a would-be murderer does not. Kant replied the same year in a short essay defending the duty never to lie. The exchange matters because it is the classic test case for whether Kant's ethics is too rigid for the real world.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Bentham and Mill, and what was their Britain?",
+          md: md`**Jeremy Bentham** (1748 to 1832) was a London lawyer turned reformer, writing as Britain entered the **Industrial Revolution**: factories, fast-growing cities, child labour, harsh laws (theft could be punished by hanging) and a Parliament elected by very few men. He wanted a single, measurable test for every law: does it increase total happiness? He campaigned on prisons, law and the vote. **John Stuart Mill** (1806 to 1873) was the son of Bentham's close ally James Mill, educated intensively from early childhood to carry the cause on. He worked for the East India Company, sat in Parliament, and argued for women's right to vote and for freedom of speech (*On Liberty*, 1859). For both, utilitarianism was a reforming tool for public policy, which is why it still shapes cost-benefit analysis. **Francis Hutcheson** (1694 to 1746), an Irish-born professor in Glasgow, had used the "greatest happiness" phrase earlier.`,
+        },
+        {
+          kind: "md",
+          md: md`### 3. Utilitarianism
 
 **Memorise:** "The right action is the one that produces the most total well-being, with everyone counting equally."
 
@@ -82,9 +131,17 @@ const lesson: Lesson = {
 
 **Example:** choosing between two PV sites by total net benefit to the public is utilitarian reasoning; refusing to place one on land taken from a family without fair process is a rights constraint on it.
 
-**Say it well:** "On the numbers, option B helps more people; the question is whether it does it fairly."
-
-### 4. The trolley problem
+**Say it well:** "On the numbers, option B helps more people; the question is whether it does it fairly."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Foot, Thomson, Greene and the Moral Machine team?",
+          md: md`**Philippa Foot** (1920 to 2010) was a British philosopher at Oxford, part of a remarkable group of women philosophers there after the Second World War who revived virtue ethics. She invented the runaway-trolley case in 1967 in an article on abortion, to test the old **doctrine of double effect**, which comes from medieval Catholic thought (Thomas Aquinas). **Judith Jarvis Thomson** (1929 to 2020) was an American philosopher at MIT who named the problem and added the footbridge. **Joshua Greene** is an American philosopher and neuroscientist at Harvard who scans brains while people answer such dilemmas. The **Moral Machine** was an online game built at the MIT Media Lab, run by a team led by Edmond Awad, that asked millions of people worldwide to choose whom a self-driving car should spare.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. The trolley problem
 
 **Memorise:** "Most people would switch a runaway trolley to kill one instead of five, but would not push one man off a bridge to do the same."
 
@@ -114,6 +171,17 @@ const lesson: Lesson = {
           caption: "Top row: utilitarian answers. Bottom row: Kantian answers. The footbridge (right column) is where the two families split.",
         },
         {
+          kind: "explain",
+          prompt: "In both the switch and the footbridge cases one person dies and five live. Why do most people accept switching but reject pushing, and which ethical family does that intuition favour?",
+          answer: "In the switch case the one person dies as a side effect of redirecting a threat; in the footbridge case his body is the tool that stops the trolley, so he is used merely as a means. Kant's formula of humanity and the doctrine of double effect both forbid using a person that way, which matches most people's intuitions. Pure utilitarianism counts only outcomes, so it must treat both cases the same and require pushing. The flip shows that most people are not pure outcome-counters.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Nassim Taleb?",
+          md: md`**Nassim Nicholas Taleb** (born 1960) is a Lebanese-born American writer and former options trader. He grew up in a Greek Orthodox family in Amioun in northern Lebanon, and has said the **Lebanese civil war** (1975 to 1990), which shattered a country that had seemed stable for decades, shaped his view that calm systems can hide huge risks. He spent about two decades trading **options**, contracts whose payoffs are sharply curved, which is where his interest in convexity comes from. *The Black Swan* (2007), about rare, high-impact events, became famous when the **2008 financial crisis** followed soon after. He is an essayist rather than a conventional academic and is known for combative public arguments, so his books mix rigorous mathematics with strong opinion. **Jensen's inequality**, which he relies on, is a theorem published in 1906 by the Danish mathematician Johan Jensen.`,
+        },
+        {
           kind: "md",
           md: md`### 5. Antifragility
 
@@ -134,9 +202,22 @@ const lesson: Lesson = {
 
 **Example:** a ministry programme that runs several small, fast pilots and scales the winners gains from surprises; one giant, rigid project with liquidated damages and a single technology loses from them.
 
-**Say it well:** "I would rather run three small pilots than one big bet: if we are wrong we lose a little, if we are right we learn which one to scale."
-
-### 6. Pascal's wager (briefly)
+**Say it well:** "I would rather run three small pilots than one big bet: if we are wrong we lose a little, if we are right we learn which one to scale."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does a convex payoff (small capped loss, large possible gain) mean that variability and surprises raise your average result, and why does the opposite hold for a project with heavy penalties and no float?",
+          answer: "With a curve that bends upward, a shock in the good direction gains more than an equal shock in the bad direction loses, so averaging over many shocks lands above the result of the average shock: that is Jensen's inequality. A small pilot is like this, because the loss is capped at its cost while success can be large. A project with liquidated damages and no float has a curve that bends downward: good surprises help a little, bad ones hurt a lot, so variability lowers its average. The shape of the payoff, not the amount of uncertainty, decides whether you should welcome volatility.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Blaise Pascal, and what was his France?",
+          md: md`**Blaise Pascal** (1623 to 1662) was a French child prodigy in mathematics who, as a teenager, built one of the first mechanical calculators to help his father, a tax official. He lived in the age of Descartes and of the **Scientific Revolution**, when Catholic France was still marked by its own wars of religion and was becoming Europe's strongest monarchy under Louis XIV. In 1654 an exchange of letters with the mathematician **Pierre de Fermat** about gambling problems founded probability theory. Later that year, after an intense religious experience, Pascal turned to defending Christianity and joined the circle of **Port-Royal**, a strict Catholic reform movement (Jansenism) that was in conflict with the Jesuits and the crown. He died at 39, leaving notes for a defence of the faith; friends published them as the *Pensées* (Thoughts). The wager is one of those unfinished notes.`,
+        },
+        {
+          kind: "md",
+          md: md`### 6. Pascal's wager (briefly)
 
 **Memorise:** "If belief costs little and the possible reward is infinite, Pascal argued, it is rational to wager on God."
 
@@ -166,7 +247,20 @@ const lesson: Lesson = {
 
 **Example:** a vendor says "a small probability of a huge saving" justifies any price: that is the mugging structure.
 
-**Say it well:** "That sounds like Pascal's wager: a tiny chance of an enormous payoff can justify anything, which is exactly why I would like a real estimate of the chance."`,
+**Say it well:** "That sounds like Pascal's wager: a tiny chance of an enormous payoff can justify anything, which is exactly why I would like a real estimate of the chance."
+
+**Nick Bostrom**, mentioned above, is a Swedish philosopher who worked at Oxford University on risks to humanity's future; his "mugging" story is a thought experiment about how infinite or astronomically large promised payoffs can break ordinary decision rules.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Pascal's argument is valid if you accept its premises. Why does the many gods objection, or Pascal's mugging, undermine it as a guide to decisions?",
+          answer: "The wager works only because there are two columns and one of them carries an infinite payoff that swamps everything else. But the same logic applies to any claimed reward, so there are many columns, each demanding something different, and the infinities cancel or conflict. Worse, any stranger can promise an astronomically large reward with a tiny probability and, by the same arithmetic, demand anything from you. A decision rule that anyone can exploit with a big enough claim is broken, so you need a real estimate of the probability, not just a positive one.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Abu al-Ala al-Ma'arri?",
+          md: md`**Abu al-Ala al-Ma'arri** (973 to 1057) was an Arab poet and thinker from Ma'arrat al-Nu'man in northern Syria, blind from early childhood after smallpox. He lived when the Abbasid caliphate was fragmented and Syria was contested between local dynasties, the Fatimids of Egypt and the Byzantines. After a stay in Baghdad he returned home and lived simply and largely in seclusion for decades, while students and visitors came to him. His collection *Luzum ma la yalzam* and his *Risalat al-Ghufran* (Epistle of Forgiveness) are classics of Arabic literature, famous for their pessimism and sharp scepticism about received opinion. That reputation is one reason wager-like verses are attributed to him, and also a reason to check any attribution carefully.`,
         },
         {
           kind: "callout",
@@ -398,13 +492,15 @@ const lesson: Lesson = {
     { id: "pl10-l04-f2", front: "Hypothetical vs categorical imperative", back: "Hypothetical: if you want X, do Y. Categorical: binds whatever you want (Kant, Groundwork, 1785).", concepts: ["pl10.categorical-imperative"] },
     { id: "pl10-l04-f3", front: "Formula of humanity", back: "Treat humanity, in yourself and others, always as an end and never merely as a means.", concepts: ["pl10.categorical-imperative"] },
     { id: "pl10-l04-f4", front: "Kant's lying promise", back: "If everyone made lying promises, no promise would be believed: the maxim defeats itself when universalised.", concepts: ["pl10.categorical-imperative"] },
-    { id: "pl10-l04-f5", front: "Utilitarianism: who and when", back: "Bentham (Introduction to the Principles..., 1789); Mill (Utilitarianism, 1861/1863). Maximise total well-being, all count equally.", concepts: ["pl10.utilitarianism"] },
+    { id: "pl10-l04-f5", front: "Utilitarianism: who and when", back: "Bentham (1789) and Mill (1861), in industrialising Britain: the right act maximises total well-being, everyone counting equally.", concepts: ["pl10.utilitarianism"] },
     { id: "pl10-l04-f6", front: "Mill on higher pleasures", back: "\"Better to be Socrates dissatisfied than a fool satisfied.\"", concepts: ["pl10.utilitarianism"] },
     { id: "pl10-l04-f7", front: "Trolley vs footbridge", back: "Same numbers (one for five). Most switch, few push: harm as a side effect vs harm as a means. Foot 1967, Thomson 1976/1985.", concepts: ["pl10.trolley-problem"] },
     { id: "pl10-l04-f8", front: "Moral Machine (Nature, 2018)", back: "About 40 million decisions from 233 countries and territories on self-driving dilemmas: shared preferences plus cultural differences.", concepts: ["pl10.trolley-problem"] },
     { id: "pl10-l04-f9", front: "Antifragile (Taleb, 2012)", back: "Gains from disorder, beyond robust. Mechanism: convex payoff; Jensen: E[f(X)] is at least f(E[X]).", concepts: ["pl10.antifragility"] },
     { id: "pl10-l04-f10", front: "Barbell strategy", back: "Most exposure very safe, a small part in capped high-upside bets; avoid the fragile middle.", concepts: ["pl10.antifragility"] },
-    { id: "pl10-l04-f11", front: "Pascal's wager: source and two objections", back: "Pensées (1670). Many gods; belief is not chosen; also infinite values break decision theory (Pascal's mugging).", concepts: ["pl10.pascals-wager"] },
+    { id: "pl10-l04-f11", front: "Pascal's wager: the many gods objection", back: "The same logic applies to every possible deity promising a reward, so the matrix has many columns, not two.", concepts: ["pl10.pascals-wager"] },
+    { id: "pl10-l04-f13", front: "Pascal's mugging (Bostrom): why are infinite payoffs a problem for decisions?", back: "Any tiny probability times a huge enough promised payoff dominates everything, so anyone with a big enough claim can exploit you. Ask for a real probability.", concepts: ["pl10.pascals-wager"] },
+    { id: "pl10-l04-f14", front: "When does utilitarian reasoning go wrong?", back: "When it endorses sacrificing an innocent person for a higher total, ignores rights and fair distribution, or adds up guessed numbers as if they were data.", concepts: ["pl10.utilitarianism"] },
     { id: "pl10-l04-f12", front: "Say it well: is-ought", back: "\"I agree with the facts; I think we disagree about what we are optimising for, so let us say that out loud.\"", concepts: ["pl10.is-ought"] },
   ],
   scenarios: [

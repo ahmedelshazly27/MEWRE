@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Stoicism and the Socratic method: control, judgement and good questions",
   summary:
     "Six ideas from Greek and Roman philosophy that still work on a Tuesday morning at the ministry: Epictetus's dichotomy of control, the Stoic claim that judgements (not events) disturb us, Marcus Aurelius on the obstacle that becomes the way, Seneca's rehearsal of misfortune, the Socratic method of questioning, and Socratic ignorance.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Put your effort only into what is up to you, remember that your judgement of an event is part of the problem, and test confident claims with a few honest questions rather than a counter-claim.",
+  apply:
+    "Before your next difficult meeting this week, spend five minutes writing the facts in three columns (mine, partly mine, not mine) and two open questions to test the main claim you expect to hear. Afterwards, note which question changed the conversation.",
   objectives: [
     "You can state each of the six ideas in one sentence, with its source, mechanism, evidence strength and limits.",
     "You can sort a stressful work situation into what is and is not in your control, and say what you will do about each part.",
@@ -30,6 +34,33 @@ const lesson: Lesson = {
           tone: "why",
           title: "Why this matters for you",
           md: md`A renewable project at a ministry is a machine for producing things you do not control: a contractor's delay, a committee that does not meet, a tender that is cancelled, a senior official in a bad mood. Founders live in the same weather. The Stoics wrote the most practical manual ever produced for working calmly inside that weather, and Socrates gave you the best tool for testing a confident claim in a meeting or a diwaniya without picking a fight. These are also the philosophers people quote most, so you should know what they actually said.`,
+        },
+        {
+          kind: "timeline",
+          title: "From Socrates to Marcus Aurelius, and on to modern therapy",
+          events: [
+            { year: -470, label: "Socrates born in Athens (about this year)", detail: "Athens is at the height of its power and its democracy" },
+            { year: -399, label: "Socrates tried and executed", detail: "Five years after Athens lost its long war with Sparta" },
+            { year: -323, label: "Alexander the Great dies", detail: "His empire splits into Greek-ruled kingdoms; a new, larger Greek world" },
+            { year: -300, label: "Zeno starts teaching at the Painted Porch", detail: "Stoicism begins in Athens (about this year)" },
+            { year: -45, label: "Cicero writes the Tusculan Disputations", detail: "Rome is a republic sliding into one-man rule" },
+            { year: 65, label: "Seneca dies on Nero's order", detail: "Rome is now an empire ruled by emperors" },
+            { year: 161, label: "Marcus Aurelius becomes emperor", detail: "Rules until 180; writes the Meditations on campaign" },
+            { year: 1955, label: "Albert Ellis develops his therapy", detail: "Modern psychology rediscovers Epictetus (mid-1950s)" },
+          ],
+          caption: "About 2,400 years separate Socrates from the therapists who took up the Stoics' ideas. Socrates comes first: the Stoics saw him as their model.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the Greek world when Stoicism began?",
+          md: md`Around **300 BCE**, Athens was a famous but no longer powerful city. A generation earlier, **Alexander the Great** of Macedon (a kingdom in northern Greece) had conquered the Persian Empire, Egypt and lands as far as India, and on his death in 323 BCE his generals split the conquests into rival Greek-ruled kingdoms. Historians call this the **Hellenistic** age. Small cities that had once governed themselves were now at the mercy of distant kings and their wars. Philosophy in Athens turned towards a practical question: how can a person live well and stay calm when so much is out of their hands? Stoicism, founded by **Zeno**, a merchant from Citium in Cyprus, was one answer, and that is why its heart is the line between what you control and what you do not.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the Roman Empire of Seneca, Epictetus and Marcus Aurelius?",
+          md: md`Rome began as a city-state in Italy and by the first century BCE ruled the whole Mediterranean. In 27 BCE **Augustus** turned the old republic into rule by an **emperor**, and the empire lasted in the west until 476 CE (in the east, as Byzantium, until 1453). Educated Romans read Greek and adopted Stoicism as a practical philosophy for public life. The three Stoics you will read span this empire's society: **Seneca**, a rich senator and adviser to the emperor **Nero**, who later ordered him to kill himself (65 CE); **Epictetus**, born a slave in what is now Turkey, freed, then a teacher in western Greece after the emperor Domitian expelled philosophers from Rome; and **Marcus Aurelius**, the emperor himself, who wrote his notes while fighting Germanic tribes on the Danube frontier and during a deadly epidemic. A slave and an emperor reached the same conclusions.`,
         },
         {
           kind: "md",
@@ -65,9 +96,22 @@ const lesson: Lesson = {
 
 **Example:** a director forwards your memo with "see me". Event: four words. Judgement: "I am in trouble". Alternative: "he has a question". Same event, different afternoon.
 
-**Say it well:** "The delay is a fact; whether it is a disaster is a judgement, and I would like to look at the facts before we make it."
-
-### 3. The obstacle becomes the way
+**Say it well:** "The delay is a fact; whether it is a disaster is a judgement, and I would like to look at the facts before we make it."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are the modern names behind the evidence?",
+          md: md`Stoicism was little read as a guide to living for most of the twentieth century, until psychologists revived it. **Albert Ellis** (1913 to 2007) and **Aaron Beck** (1921 to 2021) were American psychotherapists who, from the mid-1950s and 1960s, broke with the then-dominant Freudian approach of long talk about childhood. They argued that distress is driven by the way people interpret events, and that those interpretations can be examined and changed; Ellis often quoted Epictetus. Their work grew into **cognitive behavioural therapy (CBT)**, now a first-line treatment worldwide. **Reinhold Niebuhr** (1892 to 1971) was an American Protestant theologian; the Serenity Prayer linked to him is used in Alcoholics Anonymous. **William Irvine** is an American philosophy professor who wrote a popular modern guide to Stoic practice in 2009. They matter here because they turned an ancient attitude into something that could be tested.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does sorting a problem into 'up to me' and 'not up to me' reduce stress and improve results at the same time? Use the idea that judgements, not events, disturb us.",
+          answer: "Worry spent on what you cannot change produces no result and uses up the attention you need for what you can change, so sorting first moves effort to your real levers. At the same time, much of the distress comes from the judgement you add to the event ('this makes me look incompetent'), not the event itself. Once you see which part is a fact outside your control and which part is your interpretation, you can act on the first and question the second. The emotion shrinks and the effort goes where it counts.",
+        },
+        {
+          kind: "md",
+          md: md`### 3. The obstacle becomes the way
 
 **Memorise:** "The impediment to action advances action. What stands in the way becomes the way" (Marcus Aurelius, *Meditations* 5.20, Gregory Hays's translation).
 
@@ -81,9 +125,17 @@ const lesson: Lesson = {
 
 **Example:** a tender cancelled for a technicality gives you the chance to fix the specification that caused the problem.
 
-**Say it well:** "If this clause keeps blocking us, maybe fixing the clause is the real project."
-
-### 4. Premeditatio malorum (rehearsing misfortune)
+**Say it well:** "If this clause keeps blocking us, maybe fixing the clause is the real project."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Cicero, and what happened to Lugdunum?",
+          md: md`**Marcus Tullius Cicero** (106 to 43 BCE) was Rome's most famous lawyer, orator and statesman in the last years of the **Roman Republic**, when generals such as Julius Caesar were fighting civil wars for supreme power. In 45 BCE, out of politics under Caesar's dictatorship and grieving the death of his daughter, he wrote the *Tusculan Disputations*, dialogues on death, grief and how to bear pain, drawing on Greek philosophy including the Stoics. He was murdered two years later on the orders of Mark Antony. A century later, **Lugdunum** (today Lyon in France), a rich Roman city, was destroyed by fire in a single night; Seneca's *Letter* 91 reflects on how quickly fortune can turn. Both men were writing from real loss, which is why rehearsing misfortune was a practical exercise for them, not a theory.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. Premeditatio malorum (rehearsing misfortune)
 
 **Memorise:** "Imagine in advance what can go wrong, so that when it happens you are prepared rather than shocked."
 
@@ -100,6 +152,12 @@ const lesson: Lesson = {
 **Say it well:** "Let us spend five minutes assuming this has gone wrong a year from now and ask why."`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Klein, Oettingen and Holiday?",
+          md: md`Three modern names you will hear alongside the Stoics. **Gary Klein** is an American research psychologist who studied how firefighters, soldiers and nurses make fast decisions under pressure; the **pre-mortem**, which he described for managers in 2007, came out of that work on real teams. **Gabriele Oettingen** is a German-born psychology professor at New York University whose experiments over two decades found that pure positive fantasy about a goal can sap effort, while pairing the goal with its obstacles helps. **Ryan Holiday** is an American writer and former marketing executive, not an academic, whose popular books since 2014 brought Marcus Aurelius to business readers. Quote Klein and Oettingen for evidence, Holiday for a phrase.`,
+        },
+        {
           kind: "matrix",
           title: "Sort before you worry",
           xAxis: ["Outside my control", "Within my control"],
@@ -111,6 +169,18 @@ const lesson: Lesson = {
             { label: "Do quickly or delegate", detail: "Small tasks you own. Finish them fast; do not let them crowd out the top-right." },
           ],
           caption: "The dichotomy of control plus stakes. Most stress lives top-left; most results come from top-right.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Socrates, and what was Athens in his day?",
+          md: md`**Socrates** (about 470 to 399 BCE) lived in **Athens** at its peak. After the Greeks defeated two Persian invasions (490 and 480 BCE), Athens led a naval empire, grew rich, built the Parthenon and ran a **direct democracy** in which citizen men voted in person in the assembly and sat on large juries. Socrates, by tradition a stonemason's son, with no office or fortune, spent his days questioning people in the marketplace about justice, courage and virtue, and young aristocrats such as **Plato** followed him. Then came the **Peloponnesian War** against Sparta (431 to 404 BCE), a plague, defeat and a brief pro-Spartan tyranny. In that bitter atmosphere, a restored democracy tried him in 399 BCE for impiety and corrupting the young; a jury of about 500 citizens condemned him to drink hemlock. His questioning had become politically dangerous.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the oracle at Delphi?",
+          md: md`**Delphi**, on a mountainside in central Greece, held the most respected temple of the god **Apollo** in the Greek world. For centuries, cities, kings and private people travelled there to put questions to the **Pythia**, a priestess whose answers, given in the god's name, were famously open to interpretation. Greeks consulted it before founding colonies or going to war. In Plato's *Apology*, Socrates's friend Chaerephon asked the oracle whether anyone was wiser than Socrates and was told no one was. Socrates, puzzled because he believed he knew nothing important, set out to test the answer by questioning people with a reputation for wisdom. That test is the origin story of Socratic ignorance.`,
         },
         {
           kind: "md",
@@ -157,6 +227,16 @@ const lesson: Lesson = {
             { label: "Refine or aporia", detail: "A better claim, or \"we do not know yet\"" },
           ],
           caption: "Three or four questions are usually enough. The goal is a better claim, not a defeated person.",
+        },
+        {
+          kind: "explain",
+          prompt: "Why does asking for a definition and a counterexample usually change a confident person's mind more than stating the opposite claim would?",
+          answer: "A counter-claim invites a defence: the other person now has a position to protect and a face to save. A question asks them to look at their own claim, and most confident claims rest on an unexamined word ('does not work', 'failed'). When they define the word and meet a case that does not fit, they discover the gap themselves, so the refined claim is theirs and nobody loses. It fails when the questions are really traps, which people sense and resist.",
+        },
+        {
+          kind: "explain",
+          prompt: "Socrates claimed only that he did not think he knew what he did not know. Why does that make a person's confident statements more credible, not less?",
+          answer: "If you flag precisely what you do not know, listeners learn that your confidence tracks your evidence. Then when you do speak with confidence, they can rely on it. Someone who is confident about everything gives no signal, because the sure and the unsure sound the same. Calibration, not modesty for its own sake, is what earns trust.",
         },
       ],
     },
@@ -336,6 +416,9 @@ const lesson: Lesson = {
     { id: "pl10-l01-f8", front: "The Socratic problem", back: "Socrates wrote nothing; we know him through Plato and Xenophon, so which views are his is disputed.", concepts: ["pl10.socratic-method"] },
     { id: "pl10-l01-f9", front: "Trichotomy of control (Irvine, 2009)", back: "Fully in control, not in control, partly in control. For the third, set internal goals (prepare well), not outcome goals.", concepts: ["pl10.dichotomy-of-control"] },
     { id: "pl10-l01-f10", front: "Say it well: dichotomy of control", back: "\"I cannot control when the committee meets, but I can make our file the easiest one to approve.\"", concepts: ["pl10.dichotomy-of-control"] },
+    { id: "pl10-l01-f11", front: "Why does the dichotomy of control improve results, not only mood?", back: "Worry about what you cannot change produces nothing; sorting first moves your attention and effort to the levers you actually have.", concepts: ["pl10.dichotomy-of-control"] },
+    { id: "pl10-l01-f12", front: "When does \"the obstacle is the way\" (Marcus Aurelius) fail?", back: "When the obstacle is a real signal to stop, such as a failed safety test or a market that does not exist. Then reframing becomes denial.", concepts: ["pl10.obstacle-is-the-way"] },
+    { id: "pl10-l01-f13", front: "Why was Socrates put on trial in Athens in 399 BCE?", back: "After Athens lost the Peloponnesian War to Sparta, a restored democracy saw his public questioning of powerful people as corrupting the young and impious.", concepts: ["pl10.socratic-method"] },
   ],
   scenarios: [
     {

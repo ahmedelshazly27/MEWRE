@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Doubt, reason and the rise and fall of states: al-Ghazali, Ibn Rushd, Ibn Khaldun",
   summary:
     "Three thinkers from your own intellectual tradition whose ideas travel well: al-Ghazali's journey through doubt and his argument that cause and effect are a habitual connection, Ibn Rushd's defence of philosophy and his claim that truth does not contradict truth, and Ibn Khaldun's asabiyyah and the three-generation cycle of dynasties in the Muqaddimah (1377).",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "Al-Ghazali taught disciplined doubt and humility about causes, Ibn Rushd that two reliable truths cannot really conflict, and Ibn Khaldun that cohesion built in hardship wins power and comfort slowly spends it.",
+  apply:
+    "This week, pick one team or unit you know well and place it on Ibn Khaldun's five stages in two sentences, naming one sign of fading cohesion and one hard shared goal that could renew it. Share the idea with one colleague and note their reaction.",
   objectives: [
     "You can tell the story of al-Ghazali's doubt in al-Munqidh min al-Dalal and compare it fairly with Descartes, without claiming influence that has not been shown.",
     "You can explain al-Ghazali's view of causation (fire and cotton) and why it is compared with Hume.",
@@ -31,6 +35,22 @@ const lesson: Lesson = {
           md: md`In a diwaniya or a conference panel, quoting Ibn Khaldun on why the third generation loses what the first built lands in a way no Western name does, and you should be able to do it accurately. These three thinkers also gave the world tools you already use: disciplined doubt about your data, a sceptical view of what "causes" what, and a model of how organisations rise on cohesion and decay on comfort. They are also surrounded by popular myths; this lesson separates what they said from what people say they said.`,
         },
         {
+          kind: "timeline",
+          title: "Three thinkers across three centuries, and two Europeans who came later",
+          events: [
+            { year: 1055, label: "Seljuk Turks take control of Baghdad", detail: "The Abbasid caliph keeps his title; the Seljuk sultan holds power" },
+            { year: 1095, label: "Al-Ghazali's crisis; he leaves Baghdad", detail: "The Incoherence of the Philosophers dates from about this time" },
+            { year: 1111, label: "Al-Ghazali dies in Tus" },
+            { year: 1198, label: "Ibn Rushd dies in Marrakesh", detail: "After a late disgrace and pardon under the Almohads" },
+            { year: 1277, label: "Paris condemns propositions linked to Latin Averroism", detail: "Ibn Rushd's influence is now a European controversy" },
+            { year: 1348, label: "The Black Death reaches Tunis", detail: "Ibn Khaldun, aged about 16, loses both parents" },
+            { year: 1377, label: "Ibn Khaldun completes the first draft of the Muqaddimah" },
+            { year: 1641, label: "Descartes publishes his Meditations", detail: "Doubt of the senses and the dream argument, five centuries after al-Ghazali" },
+            { year: 1739, label: "Hume publishes the Treatise", detail: "Causation as custom, about six centuries after al-Ghazali" },
+          ],
+          caption: "Al-Ghazali comes first, Ibn Rushd answers him about seventy years after his death, and Ibn Khaldun writes in a Muslim West shaken by plague and political fragmentation.",
+        },
+        {
           kind: "md",
           md: md`| Thinker | Life | Where | Key works for this lesson |
 |---|---|---|---|
@@ -40,7 +60,23 @@ const lesson: Lesson = {
 | For comparison: René Descartes | 1596 to 1650 | France, Netherlands | *Meditations on First Philosophy* (1641) |
 | For comparison: David Hume | 1711 to 1776 | Scotland | *A Treatise of Human Nature* (1739 to 1740) |
 
-### 1. Al-Ghazali's journey through doubt
+`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the world of al-Ghazali: the Abbasids and the Seljuks?",
+          md: md`By the eleventh century the **Abbasid caliphate**, ruling from Baghdad since 750, had lost most of its real power. In 1055 the **Seljuks**, Turkish tribesmen from Central Asia who had converted to Sunni Islam, entered Baghdad; their sultan ruled while the caliph kept his religious prestige. Their great Persian vizier, **Nizam al-Mulk**, founded a network of colleges, the **Nizamiyya** madrasas, partly to train Sunni scholars and officials against the rival **Fatimid** caliphate in Cairo, which was Ismaili Shi'i. Appointing al-Ghazali, then in his early thirties, to the Baghdad Nizamiyya in 1091 made him the most prominent scholar of the age. In 1092 Nizam al-Mulk was assassinated, and the Seljuk state fell into succession struggles. Al-Ghazali's crisis of 1095 came in this unsettled time; four years later, in 1099, the First Crusade took Jerusalem.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were 'the philosophers' al-Ghazali argued against?",
+          md: md`From the eighth to the tenth centuries, scholars in Baghdad translated much of Greek science and philosophy into Arabic, above all Aristotle. Muslim thinkers who built on that Greek tradition were called **falasifa** (philosophers). The greatest were **al-Farabi** (died about 950) and **Ibn Sina** (Avicenna, 980 to 1037), a Persian physician whose medical encyclopaedia was used in Europe for centuries. They taught, among other things, that the world is eternal and that causes produce their effects by necessity. Al-Ghazali, trained in **Ash'ari** theology (a Sunni school stressing God's unlimited power and will), studied their works closely and then, in the *Tahafut*, argued that on several points their claims were neither proven nor compatible with Islam. He accepted their logic and mathematics; it was specific metaphysical claims he attacked.`,
+        },
+        {
+          kind: "md",
+          md: md`### 1. Al-Ghazali's journey through doubt
 
 **Memorise:** "Al-Ghazali doubted the senses, then reason itself, and found that certainty could not be argued into existence."
 
@@ -54,9 +90,17 @@ const lesson: Lesson = {
 
 **Example:** a SCADA reading shows a string with zero output. Sense (the screen) says the string is dead; reason asks whether the sensor, the communication link or the string has failed. Doubt the instrument before you doubt the plant.
 
-**Say it well:** "Al-Ghazali's question is a good one for any dashboard: what would have to be true for this number to be wrong?"
-
-### 2. Causation as habitual connection
+**Say it well:** "Al-Ghazali's question is a good one for any dashboard: what would have to be true for this number to be wrong?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Descartes and Hume?",
+          md: md`Two Europeans this lesson compares with al-Ghazali. **René Descartes** (1596 to 1650) was a French mathematician and philosopher (inventor of the coordinate graph) who lived mostly in the Netherlands. He wrote during the **Scientific Revolution**, when Galileo's discoveries were overturning the old Aristotelian picture of nature, and amid Europe's religious wars; he wanted a certain foundation for knowledge and began by doubting everything he could. **David Hume** (1711 to 1776) was a Scottish philosopher and historian, a leading figure of the **Scottish Enlightenment** in Edinburgh, an eighteenth-century movement that tried to study human nature, society and the economy by observation (his friend Adam Smith was part of it). Hume was famously sceptical about what experience can prove. Neither man is known to have read al-Ghazali; the parallels are independent.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Causation as habitual connection
 
 **Memorise:** "We never see fire cause burning; we only see burning happen when fire touches cotton."
 
@@ -70,9 +114,22 @@ const lesson: Lesson = {
 
 **Example:** "Every time we cleaned the panels, output went up" is a regularity. Whether cleaning caused it (or the dust storm ended the same week) needs a comparison, not a story.
 
-**Say it well:** "We have a correlation and a good story; before we call it a cause, I would like one comparison where cleaning was the only thing that changed."
-
-### 3. Ibn Rushd: truth does not contradict truth
+**Say it well:** "We have a correlation and a good story; before we call it a cause, I would like one comparison where cleaning was the only thing that changed."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Al-Ghazali says we never see fire cause burning. Why does that argument still matter for a project manager who has no interest in its theology?",
+          answer: "What we actually observe is that one thing regularly follows another; the necessary link is something we add. So any 'X caused Y' claim from experience is an inference that could be wrong, for example because something else changed at the same time. For a manager, that means treating 'output rose after cleaning' as a regularity to test with a comparison, not a proven cause. Al-Ghazali drew a theological conclusion (God's freedom), but the point about knowledge holds on its own.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was al-Andalus, and who were the Almohads?",
+          md: md`**Al-Andalus** was the Muslim-ruled part of the Iberian Peninsula (today Spain and Portugal), from the conquest of 711 until the fall of Granada in 1492. Under the Umayyad caliphate of **Córdoba** (tenth century) it was one of the richest and most learned societies in Europe. That caliphate collapsed in 1031 into small rival kingdoms, while the Christian kingdoms of the north pushed south. Two Berber dynasties from Morocco then took over to defend and unify it: the Almoravids and, from the 1140s, the **Almohads**, who ruled from **Marrakesh** with a strict reforming doctrine. **Ibn Rushd**, from a family of Córdoba judges, served them. The philosopher Ibn Tufayl introduced him to the caliph Abu Ya'qub Yusuf, who asked him to explain Aristotle; that request produced his famous commentaries. After his death, Christian victories (1212 and later) shrank al-Andalus to Granada.`,
+        },
+        {
+          kind: "md",
+          md: md`### 3. Ibn Rushd: truth does not contradict truth
 
 **Memorise:** "Reason and revelation cannot truly conflict; where they seem to, interpret."
 
@@ -86,9 +143,23 @@ const lesson: Lesson = {
 
 **Example:** two reports disagree on a plant's output. Before rejecting one, check whether they measure at different points (inverter versus grid meter).
 
-**Say it well:** "If both sources are good, the contradiction is probably in how we are reading them; let us find where."
-
-### 4. Asabiyyah
+**Say it well:** "If both sources are good, the contradiction is probably in how we are reading them; let us find where."`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "How did Ibn Rushd reach Latin Europe?",
+          md: md`In the twelfth and thirteenth centuries, scholars in Toledo (taken by Castile in 1085), Sicily and elsewhere translated Arabic books into **Latin**, the language of learning in Christian Europe. Aristotle's works, and Ibn Rushd's commentaries on them, arrived together just as Europe's first **universities** (Bologna, Paris, Oxford) were forming. Teachers there, later called **scholastics**, tried to reconcile Aristotle with Christian doctrine; the best known, **Thomas Aquinas** (died 1274), argued against Ibn Rushd on some points while relying on him as the guide to Aristotle. Some Paris teachers followed Ibn Rushd so closely that the bishop of Paris condemned a list of their propositions in 1270 and again in 1277. Around 1300 the Italian poet **Dante**, in his *Divine Comedy*, placed "Averroes, who made the great commentary" among the honoured non-Christian thinkers.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the fourteenth-century Maghreb of Ibn Khaldun?",
+          md: md`The **Maghreb** is North Africa west of Egypt: today Morocco, Algeria, Tunisia and Libya. After the Almohad empire broke up in the thirteenth century, three dynasties shared it and fought constantly: the **Hafsids** in Tunis, the Zayyanids in Tlemcen and the **Marinids** in Fez, with the **Nasrids** holding Granada, the last Muslim kingdom in Spain. Rulers rose and fell quickly, often brought down by Arab and Berber tribal alliances. **Ibn Khaldun**, born in Tunis in 1332 into a family of Andalusian origin, served many of these courts as secretary, envoy and minister, and spent nearly two years in prison in Fez. In 1348 the **Black Death** killed both his parents and many of his teachers. He later moved to **Mamluk** Cairo, the largest Muslim city of the time, where he served as a Maliki judge. He wrote about rise and fall because he had watched it repeatedly from the inside.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. Asabiyyah
 
 **Memorise:** "Asabiyyah is the group feeling that lets people act as one; whoever has the most of it wins power."
 
@@ -137,6 +208,17 @@ He also observed that **at the start of a dynasty, low tax rates bring large rev
             { label: "5. Waste", detail: "Squandering, rising taxes, falling revenue, collapse" },
           ],
           caption: "After stage 5, a group with fresher asabiyyah, often from the margins, takes over and the cycle restarts.",
+        },
+        {
+          kind: "explain",
+          prompt: "According to Ibn Khaldun, why does the very success of a group destroy the cohesion that made it succeed? Trace the chain from hardship to collapse.",
+          answer: "Asabiyyah is born of shared hardship and kinship, which make people loyal and willing to sacrifice. Victory removes the hardship: the ruler no longer needs his kin, so he relies on paid followers, and the next generations grow up in comfort without the experiences that bound the founders together. Loyalty that is bought costs money, so taxes rise, which shrinks production and revenue. The state ends up both poorer and less cohesive, and a tougher group from the margins replaces it.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are the later names in this lesson?",
+          md: md`A few later figures show how far these ideas travelled. **Nasir al-Din al-Tusi** (1201 to 1274), a Persian astronomer, ran the great observatory at Maragha for the Mongol ruler Hulagu, and **Ibn al-Shatir** (died 1375) was timekeeper of the Umayyad Mosque in Damascus; both did advanced astronomy long after al-Ghazali. **Arnold Toynbee** (1889 to 1975) was a British historian who compared the rise and fall of civilisations and called the *Muqaddimah* a work without equal of its kind. **Ernest Gellner** (1925 to 1995) was a Czech-born British philosopher and anthropologist of Muslim North Africa. **Peter Turchin** is a Russian-born American scientist who models history with mathematics. **Arthur Laffer** is an American economist whose tax curve was influential in the United States in the 1980s.`,
         },
         {
           kind: "widget",
@@ -340,16 +422,19 @@ He also observed that **at the start of a dynasty, low tax rates bring large rev
     },
   ],
   flashcards: [
-    { id: "pl10-l03-f1", front: "Al-Ghazali: dates and two key works", back: "1058 to 1111. Tahafut al-Falasifa (c. 1095), al-Munqidh min al-Dalal (late in life).", concepts: ["pl10.ghazali-doubt"] },
+    { id: "pl10-l03-f1", front: "Al-Ghazali: when did he live, and where did he teach?", back: "1058 to 1111. From 1091 the leading teacher at the Nizamiyya college in Baghdad, under the Seljuks.", concepts: ["pl10.ghazali-doubt"] },
     { id: "pl10-l03-f2", front: "Al-Ghazali's doubt of the senses: two examples", back: "A shadow looks still but moves; a star looks coin-sized but is larger than the earth.", concepts: ["pl10.ghazali-doubt"] },
     { id: "pl10-l03-f3", front: "Fire and cotton (Tahafut, 17th discussion)", back: "We see burning when fire touches cotton, not a necessary link: the connection is a habit (العادة). Compare Hume; no proven influence.", concepts: ["pl10.ghazali-causation"] },
-    { id: "pl10-l03-f4", front: "Ibn Rushd: dates and titles", back: "1126 to 1198, Córdoba. Fasl al-Maqal, Tahafut al-Tahafut, commentaries on Aristotle; \"the Commentator\" in Latin.", concepts: ["pl10.ibn-rushd-harmony"] },
+    { id: "pl10-l03-f4", front: "Ibn Rushd (Averroes): who and when?", back: "1126 to 1198, a judge and physician from Córdoba in al-Andalus, serving the Almohads. Called \"the Commentator\" in Latin Europe for his work on Aristotle.", concepts: ["pl10.ibn-rushd-harmony"] },
     { id: "pl10-l03-f5", front: "الحق لا يضاد الحق", back: "Ibn Rushd, Fasl al-Maqal: truth does not oppose truth but agrees with it and bears witness to it.", concepts: ["pl10.ibn-rushd-harmony"] },
     { id: "pl10-l03-f6", front: "Muqaddimah: when and where", back: "First draft 1377, at Qal'at Ibn Salama (present-day Algeria); Ibn Khaldun, 1332 to 1406.", concepts: ["pl10.asabiyyah"] },
     { id: "pl10-l03-f7", front: "Asabiyyah (العصبية)", back: "Group feeling: cohesion from kinship and shared hardship that lets a group act together and win power.", concepts: ["pl10.asabiyyah"] },
     { id: "pl10-l03-f8", front: "Ibn Khaldun's dynasty lifespan", back: "About three generations of about 40 years: about 120 years.", concepts: ["pl10.dynastic-cycle"] },
     { id: "pl10-l03-f9", front: "Ibn Khaldun on taxes", back: "Early in a dynasty, low rates yield large revenue; late, high rates yield small revenue. Laffer credited him.", concepts: ["pl10.dynastic-cycle"] },
     { id: "pl10-l03-f10", front: "Myth: al-Ghazali ended science in Islam", back: "Contested: science continued for centuries (al-Tusi, 13th c.; Ibn al-Shatir, 14th c.).", concepts: ["pl10.ghazali-doubt"] },
+    { id: "pl10-l03-f12", front: "Which al-Ghazali book tells the story of his crisis of doubt?", back: "Al-Munqidh min al-Dalal (Deliverance from Error), written late in his life.", concepts: ["pl10.ghazali-doubt"] },
+    { id: "pl10-l03-f13", front: "Why, for Ibn Khaldun, does success destroy asabiyyah?", back: "Victory removes the shared hardship that built it; rulers then buy loyalty with money, and heirs grow up in comfort.", concepts: ["pl10.asabiyyah", "pl10.dynastic-cycle"] },
+    { id: "pl10-l03-f14", front: "When does Ibn Khaldun's three-generation cycle fail to apply?", back: "When institutions, clear succession rules or deliberate renewal break it; modern states and lasting family firms often do. A pattern, not a law.", concepts: ["pl10.dynastic-cycle"] },
     { id: "pl10-l03-f11", front: "Say it well: asabiyyah", back: "\"Ibn Khaldun would say we won on cohesion, and the risk now is that success makes us comfortable.\"", concepts: ["pl10.asabiyyah"] },
   ],
 };

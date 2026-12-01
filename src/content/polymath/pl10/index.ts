@@ -20,7 +20,7 @@ const mod: Module = {
     "These are the thinkers people quote most in meetings, panels and diwaniyas, and the ones most often misquoted, so knowing exactly what they said makes you both sharper and more credible. The ideas are also working tools: sorting what you control before a hard meeting, testing a confident claim with questions, finding the right amount of directness for each audience, and deciding cleanly when duty, consequences and uncertainty collide. Ibn Khaldun and al-Ghazali in particular let you bring your own tradition into the conversation accurately.",
   competencies: ["pl-philosophy"],
   prerequisites: [],
-  estimatedHours: 2.8,
+  estimatedHours: 3.2,
   lessons: [l01, l02, l03, l04],
   exam,
   glossary,
