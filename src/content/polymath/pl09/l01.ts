@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Influence I: reciprocity, commitment, social proof and authority",
   summary:
     "Cialdini's principles of influence are shortcuts people use to decide whether to say yes. This lesson covers the first four: reciprocity, commitment and consistency, social proof and authority, with the classic experiments behind them, how strong the evidence really is, and how to use them honestly at the ministry, with investors and in the diwaniya.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Reciprocity, commitment, social proof and authority are mostly reliable shortcuts to a yes; use them only when they are true, and name them in your head when they are used on you.",
+  apply:
+    "Before one important request at work this week, give something genuinely useful first and ask for one small, specific agreement (for example the evaluation criteria) before the big yes. Write one line afterwards on what happened.",
   objectives: [
     "You can name Cialdini's seven principles and state the first four in one sentence each.",
     "You can explain the mechanism behind each (why the shortcut exists) and its evidence strength.",
@@ -31,6 +35,28 @@ const lesson: Lesson = {
           md: md`Almost everything you need at work is a yes from someone else: a director approving a pilot, a contractor accepting a schedule, an investor taking a second meeting. You are also on the receiving end every week: contractors who bring gifts, vendors who say "every ministry in the region uses us". Knowing these levers lets you ask better and notice when someone is working them on you.`,
         },
         {
+          kind: "timeline",
+          title: "From the gift to Influence: the ideas behind this lesson",
+          events: [
+            { year: 1925, label: "Mauss, The Gift", detail: "Gifts create obligations to give, receive and repay." },
+            { year: 1935, label: "Sherif's norm experiment", detail: "Under uncertainty, people converge on a group answer." },
+            { year: 1951, label: "Asch's line experiments", detail: "Some people go along with a group even against their own eyes." },
+            { year: 1957, label: "Festinger's cognitive dissonance", detail: "Inconsistency is uncomfortable, so we change beliefs to fit actions." },
+            { year: 1961, label: "Milgram starts his obedience studies", detail: "The same year as the Eichmann trial in Jerusalem." },
+            { year: 1966, label: "Foot-in-the-door", detail: "Freedman and Fraser: a small yes makes a big yes easier." },
+            { year: 1975, label: "Door-in-the-face", detail: "Cialdini and colleagues: a retreat is repaid with a concession." },
+            { year: 1984, label: "Cialdini's Influence", detail: "Six principles for general readers." },
+            { year: 2016, label: "Pre-Suasion adds unity", detail: "The seventh principle (lesson 2)." },
+          ],
+          caption: "Cialdini did not invent these tendencies: he gathered sixty years of research and his own fieldwork into one memorable list.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Robert Cialdini, and what was the world of 1984 like?",
+          md: md`**Robert Cialdini** (born 1945) is an American social psychologist who spent most of his career at **Arizona State University**. In the early 1980s the United States was a booming consumer society: television advertising, telephone sales, door-to-door salesmen and charities collecting in airports were everywhere, and people were asking why they kept saying yes to things they did not want. Social psychology had spent the 1950s to the 1970s on dramatic experiments about conformity and obedience (you will meet them below). Cialdini's twist was to go **inside the sales world** himself, as a trainee, and then to write for ordinary readers rather than academics. *Influence* became one of the best-selling psychology books ever and is still read in business schools. That is why it matters: the principles describe what professional persuaders actually do, not only what happens in a laboratory.`,
+        },
+        {
           kind: "md",
           md: md`### Where the principles come from
 
@@ -41,6 +67,12 @@ const lesson: Lesson = {
 **Evidence, overall:** the principles are well supported as broad tendencies, and they are among the most cited ideas in social psychology. But several famous single studies are small and old, and later **meta-analyses** usually find smaller and more conditional effects than the headline numbers. Treat each principle as "this pushes people in a direction", not "this guarantees a yes".
 
 This lesson covers the first four. Lesson 2 covers liking, scarcity and unity.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Marcel Mauss and Alvin Gouldner?",
+          md: md`**Marcel Mauss** (1872 to 1950) was a French anthropologist in Paris, the nephew and student of Émile Durkheim, one of the founders of sociology. The First World War (1914 to 1918) had just killed many of his colleagues and students when, in 1925, he published *The Gift*. Comparing societies across the world, including the islands of the western Pacific, where people passed shell necklaces and armbands around in long circles of exchange, and the feasts of the native peoples of the north-west coast of North America, he argued that **a gift is never free**: it carries three obligations, to give, to receive and to repay. **Alvin Gouldner** (1920 to 1980), an American sociologist, went further in 1960 and called reciprocity a norm found in almost every society. Why it matters: reciprocity is far older than marketing. Arab hospitality and the returned visit are expressions of it; salesmen only borrow it.`,
         },
         {
           kind: "md",
@@ -54,9 +86,17 @@ This lesson covers the first four. Lesson 2 covers liking, scarcity and unity.`,
 | **Evidence** | **Solid** as a general norm across cultures. Specific techniques (free samples, small gifts) work, but effect sizes vary by setting. |
 | **Limits** | Weakens when the gift is seen as a tactic, when it is impersonal, or when the receiver has strong rules against accepting (for example public officials' gift rules). It can backfire if it feels like a bribe. |
 | **Example** | **Door-in-the-face (rejection then retreat):** Cialdini and colleagues (1975) asked students to chaperone juvenile offenders to the zoo. Asked directly, about 17% agreed. Asked first to volunteer two hours a week for two years (everyone refused), then asked for the zoo trip, about 50% agreed. The retreat felt like a concession, which people repaid with a concession of their own. |
-| **Say it well** | "He sent the full technical data before we even asked, and honestly that made me want to give his proposal a fair look. That is reciprocity at work, so I am checking the numbers twice." |
-
-### 2. Commitment and consistency
+| **Say it well** | "He sent the full technical data before we even asked, and honestly that made me want to give his proposal a fair look. That is reciprocity at work, so I am checking the numbers twice." |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Leon Festinger and Daryl Bem?",
+          md: md`**Leon Festinger** (1919 to 1989) was an American psychologist, born in New York to Jewish immigrants from Russia. In 1954 he and two colleagues quietly joined a small group in the American Midwest whose leader announced that a great flood would end the world on a set date in December, and that the faithful would be rescued by a flying saucer. When nothing happened, the most committed members did not give up: they became more convinced and began recruiting. Festinger told the story in *When Prophecy Fails* (1956) and built the theory of **cognitive dissonance** (1957) on it: holding beliefs that clash with our actions is uncomfortable, so we often change the belief to fit what we did. **Daryl Bem** (born 1938), an American psychologist, offered a simpler explanation in 1967, **self-perception**: we work out our own attitudes by watching our own behaviour, as an outsider would. Both explain why a small yes changes the person who gives it.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Commitment and consistency
 
 | | |
 |---|---|
@@ -66,9 +106,28 @@ This lesson covers the first four. Lesson 2 covers liking, scarcity and unity.`,
 | **Evidence** | **Solid but smaller than the classic numbers.** In Freedman and Fraser's study, homeowners first asked to display a small "be a safe driver" sign later agreed to a large, ugly lawn sign at about 76%, against about 17% of those asked only for the large sign. Burger's 1999 review of foot-in-the-door studies found the average effect real but modest and dependent on conditions (for example, the first request must actually be performed). |
 | **Limits** | Weak when the first commitment was coerced or paid for (people attribute it to the pressure, not to themselves), when the second request is far larger, or when too much time passes. Also, "consistency" can trap you in a bad decision (see the sunk cost fallacy in pl03). |
 | **Example** | A contractor asks you to "just confirm by email that the revised schedule is reasonable in principle". A month later, that email is used to argue that you accepted the extension of time. |
-| **Say it well** | "Before we discuss the full rollout, can we agree on one small thing today: the data we will use to judge the pilot? It is easier to stay aligned if we agree the yardstick first." |
-
-### 3. Social proof
+| **Say it well** | "Before we discuss the full rollout, can we agree on one small thing today: the data we will use to judge the pilot? It is easier to stay aligned if we agree the yardstick first." |`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does a small first yes (the foot-in-the-door) make a later, larger yes more likely, and why does the effect weaken if the first yes was bought with a big reward?",
+          answer: "Agreeing to something small changes how you see yourself: you watch your own action and conclude that you care about the cause (self-perception), and backing out later would feel inconsistent (dissonance). So the second request meets someone who already thinks of himself as a supporter. If the first yes was paid for or forced, you can explain it by the reward or the pressure instead of by your own attitude, so your self-image does not change and the ratchet does not click.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Muzafer Sherif and Solomon Asch?",
+          md: md`Two of the founders of the study of conformity, both immigrants to the United States. **Muzafer Sherif** (1906 to 1988) was born in the Ottoman Empire, in what is now western Turkey, studied in Istanbul and at Harvard, and worked mostly in America. In 1935 he sat people in a completely dark room and showed them a still point of light, which seems to drift (an optical illusion). Alone, people gave very different estimates of how far it moved; in groups, their answers converged on a shared "norm" that they kept even when tested alone later. **Solomon Asch** (1907 to 1996) was born in Warsaw and came to New York as a boy. In the early 1950s, after the Second World War and during an anxious period of anti-communist pressure in America, he asked whether people would deny what they could plainly see. Shown lines of obviously different lengths, after hired actors all gave the same wrong answer, participants went along on about a third of the key trials, and most went along at least once. Sherif shows copying under **uncertainty**; Asch shows that the group pulls even when the answer is clear. Social proof stands on both.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What is the Behavioural Insights Team?",
+          md: md`The **Behavioural Insights Team**, often called the "nudge unit", was set up in 2010 inside the British government's Cabinet Office, the department that supports the Prime Minister. It was inspired by the book *Nudge* (2008) by the American economist Richard Thaler and the legal scholar Cass Sunstein, which argued that governments could improve choices by small changes in how options are presented, without banning anything. The team's habit of testing letters and forms with **randomised trials** (some people get version A, others version B, chosen at random) gave real-world evidence on ideas such as social proof. It was later spun out of government as a company, and governments around the world have built similar units. Why it matters here: its tax letters are among the best evidence that social proof works outside the laboratory, and that the gains are real but modest.`,
+        },
+        {
+          kind: "md",
+          md: md`### 3. Social proof
 
 | | |
 |---|---|
@@ -78,9 +137,17 @@ This lesson covers the first four. Lesson 2 covers liking, scarcity and unity.`,
 | **Evidence** | **Solid in general, mixed for specific messages.** In the towel study, a card saying most guests reused towels raised reuse from about 35% to about 44%; some later replications found smaller or no effects. Government trials (for example the UK Behavioural Insights Team's tax letters saying most people pay on time) report real but modest gains. |
 | **Limits** | Works poorly when people are confident, when the "others" are not similar, or when the message accidentally shows that a bad behaviour is common ("so many people litter here" normalises littering). It can also spread errors: herding in markets, rumours in WhatsApp groups. |
 | **Example** | An investor asks "who else is in the round?" before looking at your numbers. The answer changes their uncertainty, not your company. |
-| **Say it well** | "Three GCC utilities already run this kind of tender, which is reassuring, but let us check whether their conditions are actually like ours." |
-
-### 4. Authority
+| **Say it well** | "Three GCC utilities already run this kind of tender, which is reassuring, but let us check whether their conditions are actually like ours." |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Stanley Milgram, and why did he study obedience in 1961?",
+          md: md`**Stanley Milgram** (1933 to 1984) was an American psychologist, the son of Jewish immigrants in New York. During the **Second World War** (1939 to 1945), Nazi Germany murdered about six million Jews in the **Holocaust**, a genocide carried out by a vast machine of officials, soldiers and clerks, many of whom later said they had only followed orders. In April 1961 one of its chief organisers, **Adolf Eichmann**, went on trial in Jerusalem, and the trial was followed around the world. That summer Milgram, a young professor at **Yale University** in Connecticut, began his experiments to ask a disturbing question: would ordinary Americans hurt a stranger simply because a man in a laboratory coat told them to? Volunteers, as "teachers", were told to give a "learner" (an actor, who received no real shocks) stronger and stronger electric shocks for wrong answers. Later, at the City University of New York, he also ran the pavement study you met above. Fifty years on, the Australian psychologist and writer **Gina Perry** went through his archive at Yale for her book *Behind the Shock Machine* (2012). Milgram matters because his studies are the most famous evidence for the authority principle, and because they are still argued about.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. Authority
 
 | | |
 |---|---|
@@ -107,6 +174,11 @@ This lesson covers the first four. Lesson 2 covers liking, scarcity and unity.`,
             { study: "Door-in-the-face (Cialdini et al. 1975)", direct: 17, technique: 50 },
           ],
           caption: "Headline results of two single classic studies. Later reviews find the average effects real but much smaller and conditional. Use these numbers to remember the direction, not the size.",
+        },
+        {
+          kind: "explain",
+          prompt: "Cialdini says the shortcuts work because they are usually right. Using authority as your example, explain why that same fact makes them easy to exploit.",
+          answer: "Following real experts is normally efficient: a doctor or an experienced grid engineer usually does know better, so deferring saves time and is mostly correct. But we respond to the signals of expertise (a title, a uniform, a confident tone), not to the expertise itself, because checking it would defeat the purpose of the shortcut. Anyone who can fake the signal, or carry a real title outside its field, gets the benefit without the substance. The more reliable a shortcut is in general, the less we question it, and the more valuable it is to fake.",
         },
       ],
     },
@@ -305,16 +377,20 @@ Labels: sentence 1 reciprocity and consistency with his priority; sentence 2 aut
     },
   ],
   flashcards: [
-    { id: "pl09-l01-f1", front: "Cialdini's seven principles", back: "Reciprocity, commitment and consistency, social proof, authority, liking, scarcity, unity.", concepts: ["pl09.influence-principles"] },
+    { id: "pl09-l01-f1", front: "Cialdini's principles of influence: what do all seven have in common?", back: "Each is a mental shortcut that is usually right, so it makes a yes more likely without careful thought.", concepts: ["pl09.influence-principles"] },
     { id: "pl09-l01-f2", front: "Influence: first published", back: "1984, Robert Cialdini. Unity added in Pre-Suasion (2016), in the 2021 expanded edition.", concepts: ["pl09.influence-principles"] },
     { id: "pl09-l01-f3", front: "Click, whirr", back: "Cialdini's phrase for an automatic response: a trigger appears and the behaviour plays out without thought.", concepts: ["pl09.influence-principles"] },
     { id: "pl09-l01-f4", front: "Reciprocity in one sentence", back: "People feel obliged to return favours, gifts and concessions, even unrequested ones.", concepts: ["pl09.reciprocity"] },
     { id: "pl09-l01-f5", front: "Door-in-the-face", back: "Big request (refused), then the real smaller one. Cialdini et al. 1975: about 17% to 50%. Works through reciprocal concession.", concepts: ["pl09.reciprocity"] },
     { id: "pl09-l01-f6", front: "Foot-in-the-door", back: "Small request first, then the big one. Freedman and Fraser 1966: about 17% to 76%. Real but smaller on average (Burger 1999).", concepts: ["pl09.commitment-consistency"] },
-    { id: "pl09-l01-f7", front: "Which commitments stick?", back: "Active, public, effortful and freely chosen ones.", concepts: ["pl09.commitment-consistency"] },
+    { id: "pl09-l01-f7", front: "Commitment and consistency: why does a commitment bought with a large reward stick less than a freely chosen one?", back: "You can explain it by the reward (\"I only did it for the money\"), so your view of yourself does not change.", concepts: ["pl09.commitment-consistency"] },
     { id: "pl09-l01-f8", front: "Social proof is strongest when", back: "People are uncertain and the others are similar to them.", concepts: ["pl09.social-proof"] },
     { id: "pl09-l01-f9", front: "Milgram's 65%", back: "One version of the obedience study (1963). Varied widely across versions; method later questioned. Authority cues matter; the number does not generalise.", concepts: ["pl09.authority"] },
     { id: "pl09-l01-f10", front: "Defence against any lever", back: "Name it in your head, then separate the feeling it creates from the evidence you have.", concepts: ["pl09.influence-principles"] },
+    { id: "pl09-l01-f11", front: "Reciprocity: why does the norm exist at all?", back: "Groups whose members repay favours can trade and help each other safely, so owing feels uncomfortable until we give back.", concepts: ["pl09.reciprocity"] },
+    { id: "pl09-l01-f12", front: "Social proof: when does it backfire?", back: "When the message shows a bad behaviour is common (\"so many people litter here\"), which makes it look normal.", concepts: ["pl09.social-proof"] },
+    { id: "pl09-l01-f13", front: "Milgram's obedience studies (Yale, 1961): which trial prompted them?", back: "The trial in Jerusalem of Adolf Eichmann, an organiser of the Holocaust who said he had only followed orders.", concepts: ["pl09.authority"] },
+    { id: "pl09-l01-f14", front: "At the ministry: where does reciprocity bite hardest?", back: "Gifts, dinners and free studies from bidders during a tender: decline or register them under the rules.", concepts: ["pl09.reciprocity"] },
   ],
   scenarios: [
     {

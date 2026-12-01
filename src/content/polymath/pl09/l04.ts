@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "The crowd and the self: Overton window, pluralistic ignorance, bystanders and the spotlight",
   summary:
     "How groups decide what is sayable and what to do, and how much the group actually watches you. The Overton window (the range of acceptable policy), pluralistic ignorance (everyone privately disagrees, nobody says so), the bystander effect (and the 2019 CCTV reanalysis showing that intervention is the norm) and the spotlight effect (people notice you far less than you think).",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Groups fall silent when everyone wrongly assumes the others agree, yet in real emergencies someone usually helps; speak first, give people specific jobs, and remember nobody watches you as closely as you think.",
+  apply:
+    "In your next meeting where a decision is about to be closed, ask each person for one risk and give yours first. Afterwards, write down how many concerns came out that nobody had raised before.",
   objectives: [
     "You can state the four ideas, their origins and their evidence strength, including the Kitty Genovese myth.",
     "You can compute the chance that at least one bystander helps and explain why groups can still help more.",
@@ -30,6 +34,35 @@ const lesson: Lesson = {
           md: md`In ministry meetings, a room full of engineers can all doubt a schedule and nobody says it. In public debates on electricity tariffs or renewables targets, what is "sayable" moves slowly and then suddenly. And when you speak in English, you feel that everyone notices every pause. These four ideas explain all three, and two of them come with a correction to the popular story that you should know before you quote them.`,
         },
         {
+          kind: "timeline",
+          title: "The crowd and the self: key dates",
+          events: [
+            { year: 1931, label: "Pluralistic ignorance named", detail: "Katz and Allport, from a survey of American students." },
+            { year: 1964, label: "Murder of Kitty Genovese", detail: "New York; the '38 witnesses' story follows two weeks later." },
+            { year: 1968, label: "Darley and Latané's seizure study", detail: "The bystander effect in the laboratory." },
+            { year: 1993, label: "Prentice and Miller on campus drinking", detail: "Students privately less comfortable than they assumed others were." },
+            { year: 1995, label: "Overton's window (mid-1990s)", detail: "A think tank's picture of acceptable policy." },
+            { year: 2000, label: "The spotlight effect", detail: "Gilovich and colleagues' T-shirt study." },
+            { year: 2003, label: "The window gets Overton's name", detail: "After his death in a plane accident." },
+            { year: 2007, label: "The Genovese story corrected", detail: "Manning, Levine and Collins: the 38 witnesses are a myth." },
+            { year: 2014, label: "Oil price collapse", detail: "A shock that moved the Gulf subsidy debate." },
+            { year: 2019, label: "CCTV study of real conflicts", detail: "Philpot and colleagues: someone intervenes in about 9 of 10." },
+          ],
+          caption: "A New York murder in 1964 shaped fifty years of teaching about bystanders; the correction came only in the 2000s.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Joseph Overton, and what is a think tank?",
+          md: md`A **think tank** is an organisation that researches policy questions and argues for its answers in public, usually from a particular point of view; it does not run for election. The **Mackinac Center for Public Policy**, in Michigan in the United States, is a think tank that favours free markets and a smaller role for government. **Joseph P. Overton** (1960 to 2003) worked there in the 1990s, when American politics was arguing about welfare reform and choice in schooling. Explaining to supporters what a think tank is for, he drew a simple picture: politicians can only back policies inside a "window" of what voters consider acceptable, so the real work is not lobbying politicians but moving the window. After he died in a plane accident in 2003, his colleague **Joseph Lehman** gave the idea his name. It spread far beyond the center in the 2010s, when politics in America and Europe became more polarised and people used it to describe ideas moving from the edge to the centre. Remember its origin: an advocate's working model, not a scientific theory.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What happened to oil prices in 2014?",
+          md: md`In mid-2014 the price of oil was above 100 USD a barrel. By early 2015 it had fallen to around 50, and in early 2016 it briefly dropped near 30. The main causes were a boom in **shale oil** production in the United States, slower growth in world demand, and the decision of **OPEC** in November 2014, led by Saudi Arabia, not to cut its own production to support the price. For the Gulf states, where oil pays for most of the government budget, the fall turned surpluses into deficits almost overnight. Ideas that had been politically difficult for decades, such as raising subsidised fuel and electricity prices, suddenly entered official debate: the UAE linked its petrol prices to world prices in 2015, Saudi Arabia raised energy prices at the end of 2015, and Kuwait raised petrol prices in 2016. That is the example in the table below: a shock, not a campaign, moved the window.`,
+        },
+        {
           kind: "md",
           md: md`### 1. The Overton window
 
@@ -41,9 +74,17 @@ const lesson: Lesson = {
 | **Evidence** | **Descriptive heuristic, contested as a theory.** It describes real episodes of opinion change well (for example public attitudes on smoking in public places), but it does not predict how fast or why a window moves, and it was designed for democratic politics. |
 | **Limits** | Windows differ between groups and can shift because of shocks (a crisis, a war, a blackout) rather than advocacy. In systems where decisions are less driven by public opinion, the window applies more to what officials and elites consider acceptable. |
 | **Example** | In the Gulf, the idea of cutting energy subsidies or charging cost-reflective tariffs was once almost unsayable; after the 2014 oil price fall it entered official debate in several GCC states. |
-| **Say it well** | "Five years ago nobody in the ministry would have said that in a meeting. The window has moved, so now is the time to bring the proposal." |
-
-### 2. Pluralistic ignorance
+| **Say it well** | "Five years ago nobody in the ministry would have said that in a meeting. The window has moved, so now is the time to bring the proposal." |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Katz, Allport, Prentice and Miller?",
+          md: md`**Floyd Allport** (1890 to 1979) was one of the founders of social psychology in the United States and wrote one of its first textbooks, in 1924. In 1931, with his student **Daniel Katz**, he published a large survey of the attitudes of American university students and gave a name to a pattern they found: people misjudging what their peers privately think. Sixty years later, **Deborah Prentice and Dale Miller** studied it at **Princeton University**, one of America's oldest and most selective universities, in New Jersey, where heavy drinking was a well-known part of student social life. Their finding, that the typical student was privately less comfortable with it than he assumed others were, made the idea famous again and inspired campaigns that tell students the real figures. Why it matters: pluralistic ignorance is not a quirk of one culture; it appears wherever people judge others' views from their public behaviour.`,
+        },
+        {
+          kind: "md",
+          md: md`### 2. Pluralistic ignorance
 
 | | |
 |---|---|
@@ -53,9 +94,28 @@ const lesson: Lesson = {
 | **Evidence** | **Solid** in many settings (student drinking, workplace silence, some social norms). Interventions that reveal the real distribution of private opinion ("most students here drink less than you think") have a mixed record but sometimes work. |
 | **Limits** | Sometimes people really do agree; not all silence is hidden dissent. |
 | **Example** | In a project review, everyone thinks the commissioning date is impossible, sees everyone else nodding, and says nothing. Then the date is missed and everyone says "I knew it". |
-| **Say it well** | "I suspect I am not the only one who has doubts about this date, so let me say it: I do not see how we make it without a second crew." |
-
-### 3. The bystander effect (and its correction)
+| **Say it well** | "I suspect I am not the only one who has doubts about this date, so let me say it: I do not see how we make it without a second crew." |`,
+        },
+        {
+          kind: "explain",
+          prompt: "How can a norm that most members of a group privately reject survive for years?",
+          answer: "Each person sees only the others' public behaviour, which is compliance, and not their private doubts. So each concludes that he is the only one who disagrees and stays quiet to avoid embarrassment. His silence then becomes part of the evidence that convinces everyone else that the norm is accepted. The illusion feeds itself until someone speaks first or the real distribution of opinion is revealed.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What happened to Kitty Genovese, and what was New York like in 1964?",
+          md: md`In the early hours of 13 March 1964, **Catherine "Kitty" Genovese**, a 28-year-old bar manager, was walking home from her car in **Kew Gardens**, a quiet middle-class neighbourhood of Queens, New York, when a stranger, Winston Moseley, attacked and stabbed her. He returned minutes later and attacked her again; she died on the way to hospital. Two weeks later *The New York Times* ran a front-page story saying that 38 respectable neighbours had watched the attack and not one had called the police. New York was then the largest city in the United States, with about eight million people; crime was rising, and many Americans feared that big-city life was making people cold to strangers. The country was also still shaken by the assassination of President Kennedy a few months earlier and divided over civil rights. The story fitted those fears perfectly and was repeated in textbooks for decades. Later research showed it was badly exaggerated: few neighbours saw the attack, one shouted at the attacker, police were called, and a neighbour, Sophia Farrar, went out and held Kitty as she was dying. In 2016 the *Times* itself wrote that its original account had grossly exaggerated the number of witnesses and what they had seen.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Darley and Latané, and who corrected the story?",
+          md: md`**John Darley** (1938 to 2018) and **Bibb Latané** (born 1937) were two young psychology professors in New York, at New York University and Columbia University, when the Genovese story broke. Instead of blaming city people's character, they wondered whether the very number of witnesses was the problem, and designed experiments to test it. In the seizure study, students talked to each other over an intercom from separate rooms, and one voice (a recording) appeared to have a seizure. The correction came from British psychologists: **Rachel Manning, Mark Levine and Alan Collins** (2007) went back to the court and police records. Then **Richard Philpot** of Lancaster University in England, with colleagues in Denmark and the Netherlands, studied CCTV footage of arguments and fights in three very different cities: **Amsterdam** in the Netherlands, **Lancaster** in England and **Cape Town** in South Africa, a city with much higher levels of violence. That the result held in all three is part of why it is persuasive.`,
+        },
+        {
+          kind: "md",
+          md: md`### 3. The bystander effect (and its correction)
 
 | | |
 |---|---|
@@ -90,6 +150,17 @@ const lesson: Lesson = {
           caption: "Illustrative numbers, assuming independent decisions: the per-person rate falls (the classic bystander effect) while the chance that someone acts still rises. Real decisions are not independent, which is why one person acting often triggers others.",
         },
         {
+          kind: "explain",
+          prompt: "Darley and Latané found that each person is less likely to help when others are present, yet Philpot's CCTV study found that bigger groups were more likely to produce a helper. Explain how both findings can be true.",
+          answer: "The laboratory result is about each individual's probability, which falls because responsibility is diffused and everyone reads the others' calm as a sign that nothing is wrong. The CCTV result is about the chance that at least one person acts, which depends on how many potential helpers there are. Even if each person's chance drops, adding people can still raise the chance that someone steps in, and once one person moves, others often follow. So 'each helps less' and 'the group helps more' describe different quantities.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Thomas Gilovich, and why a Barry Manilow T-shirt?",
+          md: md`**Thomas Gilovich** (born 1954) is an American psychologist at **Cornell University** in New York State who studies how people reason in everyday life; he is also known for a famous 1985 study questioning the "hot hand" in basketball. He worked on the spotlight effect with his former students **Victoria Medvec** and **Kenneth Savitsky**. **Barry Manilow** is an American singer who was hugely popular in the 1970s with romantic ballads; by the late 1990s, to most American university students, his face on a T-shirt was about as unfashionable as it gets. The researchers chose him for exactly that reason: the shirt had to be genuinely embarrassing to wear, so that the wearer would feel the spotlight strongly.`,
+        },
+        {
           kind: "md",
           md: md`### 4. The spotlight effect (and the illusion of transparency)
 
@@ -102,6 +173,11 @@ const lesson: Lesson = {
 | **Limits** | In small, close communities (a Kuwaiti family occasion, a ministry where everyone knows everyone) some things are noticed and discussed. The effect says "less than you think", not "nobody notices". |
 | **Example** | You pause for three seconds looking for an English word in a briefing. To you it lasted forever; most listeners barely registered it, and some thought you were choosing your words carefully. |
 | **Say it well** | "I used to think everyone noticed every pause. Apparently people notice about half as much as we think: the spotlight effect." |`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why do we overestimate how much other people notice our pauses, mistakes and nervousness?",
+          answer: "We experience ourselves from the inside, where a three-second pause or a racing heart is vivid and intense. We use that experience as our starting point (an anchor) when guessing what others see, and adjust too little for the fact that they cannot feel what we feel and are busy with their own concerns. So our estimate stays close to our own intense experience and far above what observers actually notice.",
         },
       ],
     },
@@ -318,6 +394,10 @@ const lesson: Lesson = {
     { id: "pl09-l04-f8", front: "Emergency rule", back: "Point at one person, give one job: \"You, call 112.\"", concepts: ["pl09.bystander"] },
     { id: "pl09-l04-f9", front: "Spotlight effect", back: "Gilovich, Medvec and Savitsky 2000: T-shirt wearers expected about 50% to notice; about 23% did.", concepts: ["pl09.spotlight"] },
     { id: "pl09-l04-f10", front: "Illusion of transparency", back: "You think your nervousness is visible; it mostly is not. Knowing this can make talks better and calmer.", concepts: ["pl09.spotlight"] },
+    { id: "pl09-l04-f11", front: "Why did the Kitty Genovese story (New York, 1964) spread so widely?", back: "It fitted the fear that big-city life was making people cold to strangers, at a time of rising crime.", concepts: ["pl09.bystander"] },
+    { id: "pl09-l04-f12", front: "Overton window: when does it fail as an explanation?", back: "When a shock (a crisis, an oil price collapse, a blackout) moves opinion rather than advocacy, or where policy does not follow public opinion.", concepts: ["pl09.overton"] },
+    { id: "pl09-l04-f13", front: "Spotlight effect: when does it not reassure you?", back: "In small, close communities where things really are noticed and discussed: people notice less than you think, not nothing.", concepts: ["pl09.spotlight"] },
+    { id: "pl09-l04-f14", front: "In a ministry project review, how do you break pluralistic ignorance?", back: "State one specific fact first, then ask each person for one risk so that speaking becomes routine.", concepts: ["pl09.pluralistic-ignorance"] },
   ],
 };
 

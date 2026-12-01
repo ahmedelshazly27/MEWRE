@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Groups, status and expectations: Dunbar, Matthew, Pygmalion and Maslow",
   summary:
     "Four famous ideas about people in groups: Dunbar's number (how many relationships we can keep, and why the number is debated), the Matthew effect (advantage compounds), the Pygmalion and Golem effects (expectations shape performance, less than the legend says) and Maslow's hierarchy of needs (a good vocabulary with weak evidence for the strict pyramid).",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "Close relationships are limited, early advantage compounds, expectations nudge performance and unmet basic needs come first; quote 150, Pygmalion and Maslow's pyramid only with their caveats.",
+  apply:
+    "This week, write down privately what you expect each person on your team (or one colleague you rely on) can achieve in six months, ignoring any label you inherited, and give one of them a stretch task with a date and a feedback slot.",
   objectives: [
     "You can state each idea, its origin and its evidence strength, including the main critique.",
     "You can compute Dunbar's regression estimate and show how sensitive it is to its input.",
@@ -28,6 +32,28 @@ const lesson: Lesson = {
           tone: "why",
           title: "Why this matters for you",
           md: md`You will lead teams, manage contractors and build a network that has to carry two careers at once (the ministry and your ventures). These four ideas answer practical questions: how many people can I really keep close, why do early wins matter so much, how do my expectations change my team's performance, and what actually motivates people. They are also among the most quoted, and most misquoted, ideas in any meeting.`,
+        },
+        {
+          kind: "timeline",
+          title: "Groups, status and expectations: the key dates",
+          events: [
+            { year: 1943, label: "Maslow's theory of motivation", detail: "The hierarchy of needs, in the middle of the Second World War." },
+            { year: 1948, label: "Merton names the self-fulfilling prophecy", detail: "A false belief that makes itself come true." },
+            { year: 1963, label: "Rosenthal's 'maze-bright' rats", detail: "Researchers' expectations shape their results." },
+            { year: 1968, label: "Matthew effect and Pygmalion in the Classroom", detail: "Merton in Science; Rosenthal and Jacobson's school study." },
+            { year: 1982, label: "The Golem effect named", detail: "Low expectations can lower performance." },
+            { year: 1993, label: "Dunbar's number", detail: "Primate brains extrapolated to about 150 humans." },
+            { year: 1999, label: "Preferential attachment", detail: "Barabási and Albert explain the rich-get-richer web." },
+            { year: 2011, label: "Tay and Diener test Maslow", detail: "123 countries: needs universal, order not strict." },
+            { year: 2021, label: "Dunbar's number challenged", detail: "Lindenfors and colleagues: the data cannot fix one number." },
+          ],
+          caption: "Most of these ideas were born between the 1940s and 1990s, and most have been corrected since: always quote the later evidence too.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Robin Dunbar, and who are the Hutterites?",
+          md: md`**Robin Dunbar** (born 1947) is a British anthropologist and evolutionary psychologist who spent much of his career at the **University of Oxford**. He began by studying monkeys in the wild in Africa and was struck by how much time primates spend **grooming** each other: it is how they keep alliances. In the early 1990s he asked why primates, and humans most of all, have such large brains, and answered: to manage social life. To test his number he looked for human groups of about 150. Three appear in the lesson. The **Hutterites** are a Christian farming community, with roots in sixteenth-century central Europe, who now live in shared colonies in Canada and the United States and traditionally split a colony when it grows too large. The **Neolithic** ("New Stone Age") is the period when people first settled in farming villages, beginning roughly 11,000 to 12,000 years ago in the Fertile Crescent (today's Iraq, Syria and south-east Turkey). And in Britain, sending Christmas cards is a yearly ritual, so the list of people you send cards to is a rough map of your active network. **W. L. Gore** is the American company that makes Gore-Tex waterproof fabric.`,
         },
         {
           kind: "md",
@@ -62,6 +88,17 @@ const lesson: Lesson = {
           caption: "Approximate layer sizes from Dunbar and colleagues. Individuals vary widely; the scaling ratio of about 3 is better supported than any single number.",
         },
         {
+          kind: "explain",
+          prompt: "Why does the social brain hypothesis predict a limit on the number of relationships, and why do critics accept the limit but doubt the figure of 150?",
+          answer: "Keeping a relationship alive costs two scarce things: brain capacity to track who is allied with whom, and time to keep in touch (grooming in primates, conversation in humans). Both are limited, so the number of relationships must be limited too. But the figure of 150 comes from extrapolating a line fitted to other primates, and small changes in the inputs or the statistical method move the answer from a handful to several hundred. So the idea of a limit, and of nested layers, is reasonable, while the precise number is not something the data can pin down.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Robert Merton, and what is the Gospel of Matthew?",
+          md: md`**Robert K. Merton** (1910 to 2003) was born Meyer Schkolnick in Philadelphia, the son of poor Jewish immigrants from Eastern Europe, and changed his name as a young man. He taught at **Columbia University** in New York for most of his career and became one of the most influential sociologists of the twentieth century: he founded the **sociology of science** (how scientists actually work, compete and reward each other) and coined phrases now used everywhere, including **self-fulfilling prophecy** (1948) and **role model**. **Harriet Zuckerman**, his student and later his wife, interviewed American Nobel prize winners for her research on the scientific elite. The **Gospel of Matthew** is the first of the four Gospels of the Christian New Testament, accounts of the life of Jesus (known in Islam as the Prophet Isa), written in Greek in the first century CE. The verse Merton borrowed ends the parable of the talents, in which servants who invested their master's money are given more, and the one who buried it loses even what he had. The physicists **Albert-László Barabási** and **Réka Albert**, working in 1999 on the young World Wide Web, found the same rich-get-richer pattern in links between web pages.`,
+        },
+        {
           kind: "md",
           md: md`### 2. The Matthew effect
 
@@ -77,6 +114,23 @@ const lesson: Lesson = {
         },
         { kind: "equation", formula: "pl09-preferential-attachment" },
         {
+          kind: "explain",
+          prompt: "Under pure preferential attachment, every node keeps the same share of new links as it already has of old ones. Why, then, do people say that the rich get richer?",
+          answer: "Because a fixed share of a growing total is a growing absolute amount. A node with 90% of the links gets 90% of each new batch, so its lead in absolute terms widens every round even though the ratio between nodes stays the same. In money, followers or citations, what people feel and use is often the absolute gap: the leader can afford more, be seen more and attract more. Any extra advantage, such as reputation acting as a halo, makes attachment stronger than proportional and the shares themselves start to diverge.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Where do the names Pygmalion, Galatea and Golem come from?",
+          md: md`All three are old stories of a figure brought to life. In a Greek myth retold by the Roman poet **Ovid** in his *Metamorphoses* (about 8 CE), **Pygmalion**, a sculptor on the island of Cyprus, carves a statue of a woman so beautiful that he falls in love with it, and the goddess of love brings it to life. Later writers named the statue **Galatea**. In 1913 the Irish playwright **George Bernard Shaw** turned the myth into the play *Pygmalion*, in which a London professor of speech bets that he can pass off a poor flower seller as a duchess by changing how she speaks; it later became the musical and film *My Fair Lady*. The **Golem** comes from Jewish folklore: a figure of clay brought to life to serve and protect, which in the best-known legend, set in sixteenth-century Prague, grows out of control and becomes destructive. So the names fit: expectations can create a better person (Pygmalion), you can create a better self (Galatea), or low expectations can create something harmful (Golem).`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Rosenthal and Jacobson, and why did their study matter so much in 1968?",
+          md: md`**Robert Rosenthal** (born 1933) was born in Germany to a Jewish family that left Nazi Germany when he was a child and settled in the United States; he became a psychologist and taught for decades at **Harvard**. His early work showed something embarrassing for science: researchers' expectations can quietly shape their own results (the rats study). **Lenore Jacobson** was the principal of an elementary school in South San Francisco serving mainly lower-income families, who wrote to him offering her school for a test. America in the 1960s was in the middle of the **civil rights movement**, and there was a heated public argument about why children from poor and minority families did worse at school: was it their ability, their homes, or teachers who expected little of them? *Pygmalion in the Classroom* seemed to give a dramatic answer, so it spread far beyond psychology into newspapers and education policy. That is exactly why its weaknesses, raised by critics such as the measurement expert Robert Thorndike, matter. Later, the Israeli psychologist **Dov Eden** tested the idea in the training courses of the **Israel Defense Forces**, Israel's army, in which most young Israelis serve.`,
+        },
+        {
           kind: "md",
           md: md`### 3. The Pygmalion and Golem effects
 
@@ -88,9 +142,17 @@ const lesson: Lesson = {
 | **Evidence** | **Mixed: real but smaller than the legend.** The 1968 study was heavily criticised (for example by Robert Thorndike) for its test and its small effects outside the youngest grades. Raudenbush's 1984 meta-analysis found the effect largest when teachers had known pupils for less than two weeks before receiving the expectation. **Jussim and Harber (2005)** concluded that expectation effects in classrooms are real but typically small, do not usually accumulate over years, and may be larger for low-achieving or stigmatised groups. Most teacher expectations are accurate rather than self-fulfilling. The Golem evidence is thinner still. |
 | **Limits** | Expectations cannot replace skill or resources. False praise is detected. Effects are largest when the expecter has power and the other person is new or uncertain. |
 | **Example** | A new manager inherits a junior engineer described as "weak". If he gives him only routine tasks and little feedback, the label confirms itself (Golem). If he gives him a stretch task with support and specific feedback, it often does not. |
-| **Say it well** | "My expectations of people tend to come true, a bit like the Pygmalion effect, so I try to set them deliberately rather than inherit them." |
-
-### 4. Maslow's hierarchy of needs
+| **Say it well** | "My expectations of people tend to come true, a bit like the Pygmalion effect, so I try to set them deliberately rather than inherit them." |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Abraham Maslow, and what was psychology like in 1943?",
+          md: md`**Abraham Maslow** (1908 to 1970) was born in Brooklyn, New York, the eldest child of Jewish immigrants from the Russian Empire. He published his theory of motivation in 1943, in the middle of the **Second World War**. American psychology was then dominated by two schools. **Behaviourism** studied only what could be observed, mostly how rewards and punishments shape the behaviour of rats and pigeons. **Psychoanalysis**, founded by the Austrian doctor **Sigmund Freud**, focused on hidden conflicts and mental illness. Maslow wanted a psychology of healthy, growing people: what they need, and what they become when those needs are met. In the 1950s and 1960s he helped found **humanistic psychology**, often called the "third force", and taught at Brandeis University near Boston. His ideas reached business through management writers of the same period, such as Douglas McGregor, which is how the hierarchy ended up in every management textbook and, eventually, drawn as a pyramid he never drew himself.`,
+        },
+        {
+          kind: "md",
+          md: md`### 4. Maslow's hierarchy of needs
 
 | | |
 |---|---|
@@ -101,6 +163,11 @@ const lesson: Lesson = {
 | **Limits** | Different cultures weight belonging, family and faith differently; in Kuwait family and social belonging often come before individual self-actualisation, which fits Maslow's list but not his order. Do not use the pyramid to predict individual behaviour. |
 | **Example** | A contractor's labour camp with poor housing and late wages: talk of "team spirit" will not work until pay and conditions are fixed. That is the sensible core of Maslow. |
 | **Say it well** | "Maslow is a useful checklist of what people need, but the pyramid itself is a later drawing and the strict order does not hold up." |`,
+        },
+        {
+          kind: "explain",
+          prompt: "Tay and Diener found that people report social and esteem satisfaction even when their basic needs are not met. Why does that weaken the pyramid but not Maslow's list of needs?",
+          answer: "The pyramid claims an order: higher needs only start to matter once lower ones are satisfied. If poor or insecure people still gain wellbeing from belonging and respect, then the needs are working in parallel, not in sequence, so the strict order fails. But the same data show that the needs themselves are found across 123 countries and are linked to wellbeing, so the list survives as a useful checklist of what people need.",
         },
       ],
     },
@@ -305,10 +372,14 @@ const lesson: Lesson = {
     { id: "pl09-l03-f4", front: "Matthew effect: who and when", back: "Robert K. Merton, Science, 1968; based partly on Harriet Zuckerman's Nobel laureate interviews.", concepts: ["pl09.matthew"] },
     { id: "pl09-l03-f5", front: "Preferential attachment", back: md`New links go to node $i$ with probability $k_i/\sum k_j$: shares stay fixed, absolute gaps widen (Barabási and Albert 1999).`, concepts: ["pl09.matthew"] },
     { id: "pl09-l03-f6", front: "Pygmalion in the Classroom", back: "Rosenthal and Jacobson 1968: random 20% labelled 'bloomers' gained more, mainly in the youngest grades.", concepts: ["pl09.pygmalion-golem"] },
-    { id: "pl09-l03-f7", front: "Rosenthal's four channels", back: "Climate (warmth), input (attention, material), output (chances to perform), feedback.", concepts: ["pl09.pygmalion-golem"] },
-    { id: "pl09-l03-f8", front: "Golem and Galatea", back: "Golem: low expectations lower performance (Babad, Inbar and Rosenthal 1982). Galatea: your own expectations of yourself.", concepts: ["pl09.pygmalion-golem"] },
-    { id: "pl09-l03-f9", front: "Maslow's five levels", back: "Physiological, safety, love and belonging, esteem, self-actualisation (1943).", concepts: ["pl09.maslow"] },
+    { id: "pl09-l03-f7", front: "Pygmalion effect: why does a manager's high expectation change performance at all?", back: "It changes how he treats the person (more warmth, attention and feedback), and that treatment changes the performance.", concepts: ["pl09.pygmalion-golem"] },
+    { id: "pl09-l03-f8", front: "Golem effect", back: "Low expectations from a teacher or manager can lower performance (Babad, Inbar and Rosenthal 1982); evidence thinner than for Pygmalion.", concepts: ["pl09.pygmalion-golem"] },
+    { id: "pl09-l03-f9", front: "Maslow's hierarchy (1943): the two lowest needs", back: "Physiological, then safety.", concepts: ["pl09.maslow"] },
     { id: "pl09-l03-f10", front: "Maslow: evidence", back: "Needs broadly universal (Tay and Diener 2011, 123 countries) but not a strict sequence. Maslow did not draw the pyramid.", concepts: ["pl09.maslow"] },
+    { id: "pl09-l03-f11", front: "Maslow's hierarchy (1943): the three higher needs, in order", back: "Love and belonging, esteem, self-actualisation.", concepts: ["pl09.maslow"] },
+    { id: "pl09-l03-f12", front: "Galatea effect", back: "Your own expectations of yourself shape your performance.", concepts: ["pl09.pygmalion-golem"] },
+    { id: "pl09-l03-f13", front: "Matthew effect: when does it fail?", back: "When quality, luck or fair rules (blind review, open tenders, scholarships) break the loop of cumulative advantage.", concepts: ["pl09.matthew"] },
+    { id: "pl09-l03-f14", front: "At the ministry, how do you use the Matthew effect?", back: "Make your first project small, well run and visible: early credibility brings the next, larger project.", concepts: ["pl09.matthew"] },
   ],
 };
 

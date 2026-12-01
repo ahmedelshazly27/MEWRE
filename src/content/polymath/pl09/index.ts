@@ -20,7 +20,7 @@ const mod: Module = {
     "Every result you need, at the ministry, with investors or in the family, depends on other people saying yes, speaking up or trusting you. These ideas let you ask honestly and persuasively, notice when the levers are being pulled on you, lead a team through expectations, and break the silence in meetings. They are also some of the most quoted ideas in any conversation, so knowing which parts are solid and which are myths sets you apart.",
   competencies: ["pl-society"],
   prerequisites: [],
-  estimatedHours: 2.75,
+  estimatedHours: 3.1,
   lessons: [l01, l02, l03, l04],
   exam,
   glossary,

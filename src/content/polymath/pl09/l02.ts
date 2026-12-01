@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Influence II: liking, scarcity, unity and the Benjamin Franklin effect",
   summary:
     "The relationship principles: we say yes to people we like and to people who are 'one of us', and we want what is scarce. Add the Benjamin Franklin effect (asking a favour can make someone like you more) and a simple test for the line between persuasion and manipulation.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "People say yes to those they like and see as 'one of us', and they want what is scarce; use these levers only when they are true, and build the relationship before any deadline.",
+  apply:
+    "This week, ask one senior colleague for his advice on a specific problem you genuinely face, then go back within a few days and tell him what you did with it. Note how the next conversation with him feels.",
   objectives: [
     "You can state liking, scarcity and unity in one sentence each, with origin, mechanism and evidence strength.",
     "You can explain the Benjamin Franklin effect, where it comes from and why its evidence is thin.",
@@ -31,6 +35,29 @@ const lesson: Lesson = {
           md: md`In Kuwait, almost every important yes passes through a relationship: who you are, whose son you are, which diwaniya you sit in, whether people like you. Investors say the same thing in other words ("we back founders we trust"). These principles explain why, and they also explain the most common manipulation you will meet: the fake deadline.`,
         },
         {
+          kind: "timeline",
+          title: "The relationship principles: where they come from",
+          events: [
+            { year: 1736, label: "Franklin becomes clerk of the Pennsylvania Assembly", detail: "The setting of his borrowed-book story." },
+            { year: 1954, label: "Robbers Cave camp study", detail: "Shared goals reduce hostility between groups." },
+            { year: 1966, label: "Brehm's reactance", detail: "A threatened freedom becomes more wanted." },
+            { year: 1968, label: "Zajonc's mere exposure", detail: "Familiar things are liked more." },
+            { year: 1969, label: "Jecker and Landy test the Franklin effect", detail: "A small study, rarely repeated." },
+            { year: 1970, label: "Tajfel's minimal groups", detail: "Even arbitrary groups favour their own." },
+            { year: 1975, label: "The cookie jar study", detail: "Scarce, and newly scarce, seems better." },
+            { year: 1979, label: "Prospect theory", detail: "Kahneman and Tversky: losses loom larger than gains." },
+            { year: 1984, label: "Cialdini's Influence", detail: "Liking and scarcity among the six principles." },
+            { year: 2016, label: "Pre-Suasion adds unity", detail: "Shared identity as the seventh principle." },
+          ],
+          caption: "Two centuries between Franklin's anecdote and Cialdini's list: the anecdote came first, the experiments much later.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the Robbers Cave study, and who was Robert Zajonc?",
+          md: md`In the summer of 1954, **Muzafer Sherif** (whom you met in lesson 1) and colleagues took 22 American boys of about eleven, from similar backgrounds, to a summer camp in **Robbers Cave State Park, Oklahoma**. This was post-war America, at the start of the Cold War and in the years when racial segregation was being challenged in the courts, and the question was how hostility between groups starts and how it ends. The boys were split into two groups, the **Eagles** and the **Rattlers**. Competitions with prizes quickly produced name-calling and raids on each other's cabins. Simply bringing the groups together did not help; what reduced hostility were **shared goals** that needed both groups, such as fixing the camp's water supply. (A 2018 book by Gina Perry, *The Lost Boys*, raised questions about how the camp was run.) **Robert Zajonc** (1923 to 2008) was born in Poland, lived through the Second World War in Europe as a young man, and became a leading social psychologist at the University of Michigan; his 1968 **mere exposure** studies showed that people rate unfamiliar words, faces and symbols more positively the more often they have seen them.`,
+        },
+        {
           kind: "md",
           md: md`### 5. Liking
 
@@ -42,9 +69,17 @@ const lesson: Lesson = {
 | **Evidence** | **Solid** for similarity and familiarity effects in many studies. Compliments work even when people suspect them, but obvious flattery from someone who wants something can backfire. Mere exposure is well replicated for neutral stimuli and weaker for things people already dislike. |
 | **Limits** | Liking makes people listen, not accept bad terms. It is weak against strong self-interest and can collapse if the similarity or praise is found to be fake. |
 | **Example** | Before a contract negotiation, a contractor's manager learns that you both studied in the Netherlands. The conversation warms up, and the negotiation feels easier. Nothing about the contract changed. |
-| **Say it well** | "We got on well, which helps, but I want to read the terms as if I had never met him." |
-
-### 6. Scarcity
+| **Say it well** | "We got on well, which helps, but I want to read the terms as if I had never met him." |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Kahneman, Tversky and Brehm?",
+          md: md`**Daniel Kahneman** (1934 to 2024) and **Amos Tversky** (1937 to 1996) were Israeli psychologists at the Hebrew University of Jerusalem who began working together in 1969. Economics at the time assumed that people choose rationally; the two showed, with simple questions about bets, that people are systematically "irrational" in predictable ways. Their **prospect theory** (1979) found that **losses loom larger than equal gains**: losing 100 KWD hurts more than winning 100 KWD pleases. Kahneman received the Nobel memorial prize in economics in 2002; Tversky had died, and the prize is not given after death (pl03 covers their work). **Jack Brehm** (1928 to 2009) was an American psychologist who had worked on cognitive dissonance; in 1966 he proposed **reactance**: when someone threatens to take away a freedom, we want it more. Together these explain why "only two left" and "offer ends Friday" work: they turn a missed chance into a loss and a threat to our freedom to choose.`,
+        },
+        {
+          kind: "md",
+          md: md`### 6. Scarcity
 
 | | |
 |---|---|
@@ -54,9 +89,22 @@ const lesson: Lesson = {
 | **Evidence** | **Solid as a tendency**, with effects depending on whether people already want the thing. Scarcity raises value mostly for items people already find attractive; it does little for things they do not want. |
 | **Limits** | Weak when the scarcity is obviously artificial, when the decider is experienced (good procurement officers ignore "this price is valid until Friday"), or when there are substitutes. |
 | **Example** | A vendor says the price is valid "only this week because of a regional allocation". An investor says "the round closes in ten days". Sometimes true; often a tactic. |
-| **Say it well** | "If the deadline is real, I understand. If it is not, I would rather take a week and give you a proper answer." |
-
-### 7. Unity
+| **Say it well** | "If the deadline is real, I understand. If it is not, I would rather take a week and give you a proper answer." |`,
+        },
+        {
+          kind: "explain",
+          prompt: "In the cookie study, why did cookies from a jar that had just dropped from ten to two seem better than cookies from a jar that always held two?",
+          answer: "Both jars signal scarcity, but the falling jar also signals a loss: something you could have had is disappearing. Loss aversion makes that loss feel larger than the simple absence of cookies, and reactance makes you want the option more because your freedom to have it is being taken away. The change also suggests that other people wanted them, which adds a touch of social proof. Fixed scarcity tells you the thing is rare; newly created scarcity tells you that you are losing it.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Henri Tajfel?",
+          md: md`**Henri Tajfel** (1919 to 1982) was born into a Jewish family in Poland and went to study in France, partly because Polish universities then restricted Jewish students. When the **Second World War** began he joined the French army, was captured by the Germans in 1940 and survived five years as a prisoner of war by hiding that he was a Polish Jew. After the war he found that almost all his family and many friends had been murdered in the **Holocaust**. He spent his career asking how ordinary people come to favour their own group and discriminate against others. At the **University of Bristol** in England, around 1970, he divided schoolboys into groups on trivial grounds (for example which of two modern painters they preferred) and found that they still favoured their own group when sharing out rewards. With John Turner he built **social identity theory** (1979): part of who we are comes from the groups we belong to. Cialdini's unity is a practical use of this idea.`,
+        },
+        {
+          kind: "md",
+          md: md`### 7. Unity
 
 | | |
 |---|---|
@@ -66,9 +114,17 @@ const lesson: Lesson = {
 | **Evidence** | **Solid** for in-group favouritism generally (Tajfel's minimal groups showed favouritism even with arbitrary groups). Specific "unity" persuasion techniques are newer and less tested. |
 | **Limits** | Unity excludes as easily as it includes: appealing to one group can alienate everyone else in the room. In a public body, family or tribal unity in decisions is the root of **wasta**, which can turn favouritism into unfairness. |
 | **Example** | Two Kuwaiti engineers meet at an overseas conference. "You are from Kuwait? Which area? Whose son are you?" Within a minute there is a shared map of families and schools, and trust is high. |
-| **Say it well** | "We are all trying to get this plant connected before summer, so let us solve it as one team." |
-
-### Bonus idea: the Benjamin Franklin effect
+| **Say it well** | "We are all trying to get this plant connected before summer, so let us solve it as one team." |`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Benjamin Franklin, and what was Pennsylvania in the 1730s?",
+          md: md`**Benjamin Franklin** (1706 to 1790) was one of the most remarkable people of the eighteenth century: a printer and newspaper owner in **Philadelphia**, a scientist famous for his experiments with electricity and the invention of the lightning rod, a writer of practical sayings, and later a diplomat and one of the **founders of the United States**, who signed the Declaration of Independence in 1776. In the 1730s there was no United States yet: the east coast of North America was a row of **British colonies**, each with its own elected assembly. Franklin, then in his early thirties and rising in business, became clerk of the **Pennsylvania Assembly** in 1736. His *Autobiography*, which he began writing in 1771 and which was published after his death, is a famous guide to self-improvement, and the borrowed-book story is one of its best-known anecdotes. That is why it matters: the "effect" begins as one shrewd man's observation about his own life, not as an experiment.`,
+        },
+        {
+          kind: "md",
+          md: md`### Bonus idea: the Benjamin Franklin effect
 
 | | |
 |---|---|
@@ -85,6 +141,11 @@ const lesson: Lesson = {
           tone: "unverified",
           title: "Check the exact Franklin wording before quoting it",
           md: md`The paraphrase above follows the well-known passage in Franklin's Autobiography. Wording differs slightly between editions. If you want to quote it word for word in a talk, check a reliable edition first (for example the Library of America or Yale edition of Franklin's papers).`,
+        },
+        {
+          kind: "explain",
+          prompt: "Reciprocity says the person who received a favour feels drawn to the giver. The Benjamin Franklin effect says the person who gave the favour comes to like the receiver. How can both be true?",
+          answer: "They work on different people through different mechanisms. Reciprocity acts on the receiver: owing a debt is uncomfortable, so he wants to repay. The Franklin effect acts on the giver: having helped someone, he explains his own action to himself by deciding that he must like that person (dissonance or self-perception). So a small, respectful request for help can build goodwill in the helper, while a gift builds obligation in the receiver; the two can even run in a cycle.",
         },
         {
           kind: "matrix",
@@ -301,7 +362,7 @@ Say each pair out loud twice. The second column should feel natural in your voic
     },
   ],
   flashcards: [
-    { id: "pl09-l02-f1", front: "Liking: four ingredients", back: "Similarity, genuine compliments, cooperation towards shared goals, familiarity.", concepts: ["pl09.liking"] },
+    { id: "pl09-l02-f1", front: "Liking (Cialdini): three ingredients besides familiarity", back: "Similarity, genuine compliments, cooperation towards shared goals.", concepts: ["pl09.liking"] },
     { id: "pl09-l02-f2", front: "Mere exposure effect", back: "Zajonc (1968): repeated exposure to a neutral stimulus increases liking. In Kuwait: keep showing up at the diwaniya.", concepts: ["pl09.liking"] },
     { id: "pl09-l02-f3", front: "Scarcity: two mechanisms", back: "Loss aversion (losing an option hurts) and reactance (Brehm 1966: a threatened freedom becomes more wanted).", concepts: ["pl09.scarcity"] },
     { id: "pl09-l02-f4", front: "Cookie jar study", back: "Worchel, Lee and Adewole (1975): cookies from a jar of two rated better than from ten; best when ten had just fallen to two.", concepts: ["pl09.scarcity"] },
@@ -311,6 +372,10 @@ Say each pair out loud twice. The second column should feel natural in your voic
     { id: "pl09-l02-f8", front: "Benjamin Franklin effect", back: "Someone who has done you a favour tends to like you more. Franklin borrowed a rival's rare book. Evidence: thin (Jecker and Landy 1969).", concepts: ["pl09.franklin-effect"] },
     { id: "pl09-l02-f9", front: "Honest influence: two questions", back: "Is the lever true? Does the outcome serve them too?", concepts: ["pl09.ethical-influence"] },
     { id: "pl09-l02-f10", front: "Unity's dark side in a public body", back: "Favouring your own family, area or group: wasta. Test: would it survive an audit?", concepts: ["pl09.unity", "pl09.ethical-influence"] },
+    { id: "pl09-l02-f11", front: "Liking: why do we say yes more easily to people we like?", back: "Similar, friendly, familiar people are more likely to be allies and less likely to cheat us, so we lower our guard.", concepts: ["pl09.liking"] },
+    { id: "pl09-l02-f12", front: "Scarcity: when does it fail?", back: "When the scarcity is obviously artificial, the decider is experienced, or good substitutes exist.", concepts: ["pl09.scarcity"] },
+    { id: "pl09-l02-f13", front: "Tajfel's minimal group experiments (Bristol, about 1970): what did they show?", back: "Even boys split into groups on trivial grounds favoured their own group when sharing rewards.", concepts: ["pl09.unity"] },
+    { id: "pl09-l02-f14", front: "Benjamin Franklin effect: when does it backfire?", back: "When the favour is large or repeated, or the request for advice is fake: it then feels like exploitation.", concepts: ["pl09.franklin-effect"] },
   ],
 };
 
