@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Liking and owning: the halo effect, the IKEA effect, and a debiasing toolkit",
   summary:
     "One good trait colours every other judgement of a person or a company, and what we build or own we value more than it is worth. Learn the halo effect, the IKEA effect and its cousin the endowment effect, then a small set of procedures that reduce bias far better than good intentions: structured scoring, independent estimates, the outside view and the premortem.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "One impressive trait colours every other judgement, and we overvalue what we built or own; procedures such as criterion-by-criterion scoring, the outside view and the premortem catch this better than good intentions.",
+  apply:
+    "Before your next significant decision (a vendor, a hire, or keeping a tool you built), run a 15-minute premortem: everyone writes alone why it failed a year from now, most junior speaks first, and the top three reasons get an owner. Note what came up that would not have otherwise.",
   objectives: [
     "You can explain the halo effect with Thorndike (1920) and Nisbett and Wilson (1977), and design a scoring process that limits it.",
     "You can explain the IKEA and endowment effects, their evidence and limits, and spot them in your own projects.",
@@ -30,6 +34,27 @@ const lesson: Lesson = {
           md: md`You will evaluate vendors who present beautifully, hire people who interview well, and pitch ventures you have built with your own hands. Each is a halo or an IKEA trap. The same is true in social life: a famous family name or a confident speaker in the diwaniya gets credit on topics he knows nothing about. Knowing these effects, and having a few procedures ready, lets you be fair to others and honest with yourself.`,
         },
         {
+          kind: "timeline",
+          title: "A century of research on liking, owning and fixing",
+          events: [
+            { year: 1920, label: "Thorndike names the halo effect" },
+            { year: 1943, label: "IKEA founded in Sweden" },
+            { year: 1977, label: "Nisbett and Wilson: the warm and cold lecturer" },
+            { year: 1980, label: "Thaler names the endowment effect" },
+            { year: 1990, label: "Kahneman, Knetsch and Thaler: the mug experiments" },
+            { year: 1993, label: "Kahneman and Lovallo: the outside view" },
+            { year: 2007, label: "Klein's premortem in Harvard Business Review" },
+            { year: 2012, label: "Norton, Mochon and Ariely name the IKEA effect" },
+          ],
+          caption: "The halo is a century old; the debiasing procedures are recent, and their field evidence is still growing.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Edward Thorndike, and why were officers rating soldiers?",
+          md: md`**Edward Thorndike** (1874 to 1949) was one of the founders of American educational psychology, based at Teachers College, Columbia University, in New York. During the **First World War** (1914 to 1918), which the United States joined in 1917, the US Army had to sort millions of new recruits quickly, and psychologists were brought in to design intelligence tests and officer rating scales. Thorndike examined ratings that commanding officers had given their men on separate qualities and noticed they moved together far too closely. He published "A constant error in psychological ratings" in 1920. It matters because the same kind of rating form is still used in appraisals and tender evaluations today.`,
+        },
+        {
           kind: "md",
           md: md`### 1. The halo effect
 
@@ -41,6 +66,23 @@ const lesson: Lesson = {
 - **Limits:** the effect is weaker when raters judge one specific, observable dimension at a time against a defined standard, and when they have to justify each score with evidence.
 - **Example:** a bidder with a famous international parent company gets generous scores on local delivery capacity it has not demonstrated.
 - **Say it well:** "They clearly do great work elsewhere. For this criterion, what have they shown us for this project specifically?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Nisbett, Wilson and Rosenzweig?",
+          md: md`**Richard Nisbett** and **Timothy Wilson** were social psychologists at the University of Michigan in the 1970s. Their wider project was to show that people often cannot report the real causes of their own judgements: we give confident reasons that are not the ones that moved us. The lecturer study (1977) was one demonstration, which is why the students' denial matters as much as the halo itself. **Phil Rosenzweig** is a professor at IMD, a business school in Lausanne, Switzerland. His book *The Halo Effect* (2007) appeared when best-sellers such as *In Search of Excellence* (1982) and *Good to Great* (2001) claimed to reveal the secrets of top companies; he argued that many of those "secrets" were halos cast backwards from success.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why might a vendor's famous international brand raise its score on \"local support capacity\", a criterion the brand says nothing about?",
+          answer: "System 1 forms one overall impression (this is a strong, reputable firm) and then answers each specific question by consulting that impression instead of the evidence. Inconsistent details, such as having no named engineers in Kuwait, are smoothed over to keep the picture coherent. Scoring one criterion at a time, across all vendors, with written evidence, forces each question to be answered on its own facts.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What is IKEA, and who named the effect?",
+          md: md`**IKEA** is a Swedish furniture company founded in 1943 by **Ingvar Kamprad**, then a teenager in rural Sweden. From the 1950s it sold furniture flat-packed in boxes for customers to carry home and assemble themselves, which cut costs and became its trademark; it grew into the world's largest furniture retailer, with stores in Kuwait and across the Gulf. The researchers borrowed the name because assembling an IKEA box is the everyday example of labour you do for yourself. **Michael Norton** is a professor at Harvard Business School, **Daniel Mochon** a marketing researcher, and **Dan Ariely** a behavioural economist at Duke University, known for the best-seller *Predictably Irrational* (2008). Note: a separate 2012 paper Ariely co-authored, on honesty, was retracted in 2021 after analysts showed that some of its data had been fabricated; Ariely has denied fabricating them. That case concerns a different study, but it is one more reason to look for independent replications.`,
         },
         {
           kind: "md",
@@ -56,6 +98,12 @@ const lesson: Lesson = {
 - **Say it well:** "I'm proud of what we built, which is exactly why I'd like someone outside the team to compare it fairly with the alternatives."`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Richard Thaler?",
+          md: md`**Richard Thaler** (born 1945) is an American economist at the University of Chicago. In the 1970s, while most economists assumed people are fully rational, he kept a list on his office board of "anomalies": behaviour his colleagues' models could not explain, such as people refusing to sell wine they would never buy at the same price. Meeting Kahneman and Tversky gave him a theory for his list, and his 1980 paper named the **endowment effect**. **Jack Knetsch**, a Canadian economist, ran the 1990 mug experiments with Thaler and Kahneman. Thaler later co-wrote *Nudge* (2008) with the legal scholar Cass Sunstein, which led many governments to set up "nudge units", and he received the Nobel memorial prize in 2017.`,
+        },
+        {
           kind: "md",
           md: md`### 3. The endowment effect (closely related)
 
@@ -69,6 +117,18 @@ const lesson: Lesson = {
 - **Say it well:** "If we didn't already have this, would we buy it at this price today?"`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who are the endowment-effect sceptics?",
+          md: md`**Charles Plott**, an experimental economist at the California Institute of Technology, and **Kathryn Zeiler**, a law professor, re-ran the mug experiments in 2005 with careful instructions, anonymous answers and practice rounds, to check whether the gap came from ownership or from confusion about the procedure. **John List**, an economist now at the University of Chicago, went to sports-card and collectors' trading shows in the United States and compared casual visitors with dealers who trade every week (2003). Their work matters because it shows how an effect found in classrooms can shrink in experienced, real markets.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Gary Klein and Dan Lovallo?",
+          md: md`**Gary Klein** (born 1944) is an American psychologist who studied how firefighters, military commanders and intensive-care nurses make fast decisions under pressure, founding the field called **naturalistic decision making**. He was often seen as Kahneman's opponent, since he defended expert intuition; in 2009 the two wrote a joint paper on when intuition can be trusted (where there is a regular environment and fast feedback). Klein described the premortem in the *Harvard Business Review*, a management magazine published by Harvard Business School and widely read by executives. **Dan Lovallo**, a strategy researcher now at the University of Sydney, wrote the 1993 outside-view paper with Kahneman. Kahneman's own story of the idea: in Israel in the 1970s he led a team writing a school curriculum, which everyone estimated would take about two years; when asked, the team's own expert recalled that similar projects took seven to ten years, and theirs took about eight.`,
+        },
+        {
           kind: "md",
           md: md`### 4. Debiasing works by procedure, not by willpower
 
@@ -80,6 +140,11 @@ const lesson: Lesson = {
 - **Limits:** procedures become box-ticking if nobody acts on what they surface. They cost time, so use them for important, hard-to-reverse decisions.
 - **Example:** below, a structured vendor evaluation and a premortem.
 - **Say it well:** "Before we commit, can we spend ten minutes imagining this has failed, and write down why?"`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why do procedures such as independent written estimates and the premortem reduce bias when simply knowing about biases does not?",
+          answer: "Biases work inside System 1, before we notice, so knowing their names does not change the first impression or the anchor. A procedure acts from outside: writing estimates alone creates independent reference points before any anchor is heard, and the premortem makes failure the starting assumption, which engages System 2 and gives people social permission to voice doubts. The procedure does the catching at the right moment, without relying on anyone's willpower in the meeting.",
         },
         {
           kind: "md",
@@ -329,9 +394,14 @@ const lesson: Lesson = {
   flashcards: [
     { id: "pl03-l04-f1", front: "Halo effect", back: "One salient trait (looks, fluency, brand, success) raises judgements of unrelated traits. Thorndike, 1920.", concepts: ["pl03.halo-effect"] },
     { id: "pl03-l04-f2", front: "Nisbett and Wilson (1977)", back: "A warm lecturer's appearance, mannerisms and accent were rated more attractive than the same lecturer acting cold, and students denied the influence.", concepts: ["pl03.halo-effect"] },
-    { id: "pl03-l04-f3", front: "Halo antidote", back: "Score one criterion at a time across all options, with evidence, independently, before any overall impression.", concepts: ["pl03.halo-effect", "pl03.debiasing"] },
+    { id: "pl03-l04-f3", front: "Halo antidote: in what order do you score a vendor evaluation?", back: "One criterion at a time across all vendors, before any overall impression.", concepts: ["pl03.halo-effect", "pl03.debiasing"] },
+    { id: "pl03-l04-f10", front: "Halo antidote: how do you stop the senior evaluator's opinion spreading to everyone's scores?", back: "Everyone scores independently, in writing, and the scores are revealed together before discussion.", concepts: ["pl03.halo-effect", "pl03.debiasing"] },
+    { id: "pl03-l04-f11", front: "Endowment effect: when is it weak?", back: "For experienced traders and for goods held for exchange rather than use (List, 2003), and with careful experimental procedures (Plott and Zeiler, 2005).", concepts: ["pl03.endowment-effect"] },
+    { id: "pl03-l04-f12", front: "IKEA effect: when does it disappear?", back: "When the work is not completed, or is built and then destroyed.", concepts: ["pl03.ikea-effect"] },
+    { id: "pl03-l04-f13", front: "Why does owning something raise the price we ask for it (endowment effect)?", back: "Giving it up is felt as a loss and buying it as a gain, and losses weigh more (loss aversion).", concepts: ["pl03.endowment-effect", "pl03.loss-aversion"] },
+    { id: "pl03-l04-f14", front: "In your own ventures, where do the IKEA and endowment effects bite?", back: "In valuing your own product, tools and equity above what an outsider would pay; the fix is an outside view from someone with nothing invested.", concepts: ["pl03.ikea-effect", "pl03.endowment-effect"] },
     { id: "pl03-l04-f4", front: "IKEA effect", back: "We value what we built ourselves more than the identical thing built by others (Norton, Mochon and Ariely, 2012), if we finished it.", concepts: ["pl03.ikea-effect"] },
-    { id: "pl03-l04-f5", front: "Endowment effect: mug study", back: "Owners asked about twice what buyers would pay (Kahneman, Knetsch and Thaler, 1990). Weaker with careful procedures and for experienced traders.", concepts: ["pl03.endowment-effect"] },
+    { id: "pl03-l04-f5", front: "Endowment effect: mug study", back: "Students given a mug asked about twice what other students would pay to buy one (Kahneman, Knetsch and Thaler, 1990).", concepts: ["pl03.endowment-effect"] },
     { id: "pl03-l04-f6", front: "Ownership question", back: "\"If we didn't already have this, would we buy it at this price today?\"", concepts: ["pl03.endowment-effect", "pl03.ikea-effect"] },
     { id: "pl03-l04-f7", front: "Premortem (Klein, 2007)", back: "\"Imagine it is a year from now and the project failed. Write down why.\" Then rank and assign mitigations.", concepts: ["pl03.debiasing"] },
     { id: "pl03-l04-f8", front: "Outside view", back: "Start from what happened in a reference class of similar cases, then adjust for specifics (Kahneman and Lovallo, 1993).", concepts: ["pl03.debiasing"] },

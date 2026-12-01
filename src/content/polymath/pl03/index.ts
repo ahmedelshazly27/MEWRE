@@ -20,7 +20,7 @@ const mod: Module = {
     "Most decisions you take part in, at the ministry, with investors or in a family discussion, are shaped by the first number spoken, the most vivid story, the most impressive presenter or money already spent. Knowing these effects, and which of them are solid and which are overstated, lets you raise a better reference point calmly instead of accusing anyone of bias. It also protects your own judgement about the ventures and tools you have built yourself.",
   competencies: ["pl-psychology"],
   prerequisites: [],
-  estimatedHours: 2.75,
+  estimatedHours: 3.1,
   lessons: [l01, l02, l03, l04],
   exam,
   glossary,

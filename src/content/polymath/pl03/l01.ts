@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Two systems and their shortcuts: System 1 and 2, anchoring, availability",
   summary:
     "Most judgements are made fast, by intuition, and are usually good enough. Learn the System 1 and System 2 vocabulary (and its limits), the heuristics and biases programme of Tversky and Kahneman, and the two shortcuts you will meet in every meeting: anchoring on the first number and judging likelihood by what comes easily to mind.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Fast intuition answers hard questions by swapping in easy ones; before you accept a number, ask who said it first and what comparable cases actually came to.",
+  apply:
+    "In your next meeting where someone gives a delay, cost or price estimate, write down your own reference-class number before discussion, then ask calmly what comparable cases took. Note whether the range of the discussion moved.",
   objectives: [
     "You can state what System 1 and System 2 mean, where the terms come from, and why they are a useful metaphor rather than two parts of the brain.",
     "You can explain the difference between a heuristic and a bias, and give the main criticism of the biases programme.",
@@ -30,12 +34,53 @@ const lesson: Lesson = {
           md: md`At the ministry, the first number spoken in a meeting (a contractor's delay estimate, a bid price, a director's guess) quietly sets the range everyone argues within. In a diwaniya, the story that everyone heard last week decides what people think is common. If you can name these shortcuts calmly and offer a better reference point, you sound like the clearest thinker in the room without lecturing anyone.`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Tversky and Kahneman?",
+          md: md`**Daniel Kahneman** (1934 to 2024) was born in Tel Aviv and spent his childhood in France, where his Jewish family lived in hiding during the German occupation in the Second World War. **Amos Tversky** (1937 to 1996) was born in Haifa. Both became psychologists at the **Hebrew University of Jerusalem**, and they started working together in 1969.
+
+At that time economics was built on the "rational agent": a person who weighs probabilities correctly and maximises his own interest. Psychology was studying the mind as a kind of computer. Tversky and Kahneman asked a simple question: when real people judge chances and sizes, what do they actually do? Their answers, written over about fifteen years, created the field now called **behavioural economics**. Both later moved to universities in North America. Their friendship and partnership are the subject of Michael Lewis's book *The Undoing Project* (2016).`,
+        },
+        {
           kind: "md",
           md: md`### The big picture
 
 In 1974 **Amos Tversky** and **Daniel Kahneman** published "Judgment under uncertainty: heuristics and biases" in *Science*. Their claim was modest and powerful: people answer hard questions about probability and size with a few **heuristics** (shortcuts), which work most of the time but fail in **predictable** ways. Predictable is the key word. Random errors cancel out; systematic errors do not, so they can be studied, anticipated and corrected. Kahneman received the 2002 Nobel memorial prize in economics for this work; Tversky had died in 1996 and the prize is not awarded posthumously.
 
 Below are the four ideas of this lesson, each in the same seven-part format you will use for every idea in this track.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What is the \"Nobel prize in economics\"?",
+          md: md`Alfred Nobel, the Swedish inventor of dynamite, left his fortune for prizes in physics, chemistry, medicine, literature and peace, first awarded in 1901. Economics was not on his list. In 1968 Sweden's central bank, the **Sveriges Riksbank**, created the "Prize in Economic Sciences in Memory of Alfred Nobel", first given in 1969 and awarded with the other Nobel prizes. That is why careful writers call it the Nobel **memorial** prize. Kahneman, a psychologist, shared it in 2002 with the economist Vernon Smith. It mattered because it showed that economics had accepted psychology's evidence about how people really decide.`,
+        },
+        {
+          kind: "timeline",
+          title: "The story of this lesson in dates",
+          events: [
+            { year: 1969, label: "Tversky and Kahneman begin working together", detail: "At the Hebrew University of Jerusalem." },
+            { year: 1974, label: "\"Heuristics and biases\" paper in Science", detail: "Representativeness, availability, anchoring." },
+            { year: 1996, label: "Tversky dies" },
+            { year: 2000, label: "Stanovich and West name System 1 and System 2" },
+            { year: 2002, label: "Kahneman receives the Nobel memorial prize" },
+            { year: 2011, label: "Thinking, Fast and Slow published" },
+            { year: 2014, label: "Many Labs 1 replication project", detail: "Anchoring replicates strongly." },
+            { year: 2017, label: "Kahneman admits the priming chapter relied on weak studies" },
+          ],
+          caption: "Anchor dates: 1974 for the biases programme, 2011 for the book, the 2010s for the replication crisis.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Stanovich, West and Frederick?",
+          md: md`Three researchers who come after Tversky and Kahneman and are named below. **Keith Stanovich** (long at the University of Toronto) and **Richard West** (James Madison University, in Virginia) are American psychologists who studied why some people reason better than others. In 2000 they needed neutral names for the two kinds of thinking that many theories described, and chose the deliberately bland "System 1" and "System 2". **Shane Frederick**, a decision researcher then at MIT, published the three-question **Cognitive Reflection Test** in 2005. It became famous because it is short and because many students at top universities fail it. These names matter because the System 1 and 2 vocabulary is often credited to Kahneman alone; he popularised it, they coined it.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was the replication crisis?",
+          md: md`In the early 2010s psychologists began repeating famous experiments with larger samples, and many results did not come back. In 2015 a project of about 270 researchers, the **Open Science Collaboration**, repeated 100 published psychology studies; only about a third gave a clear result again. **Many Labs 1** (2014) ran 13 classic effects in dozens of labs at once: most held, and anchoring was among the strongest. The casualties included **priming**: the idea that tiny cues (reading words about old age) change behaviour (walking more slowly), from John Bargh's 1996 study, which Stéphane Doyen and colleagues failed to repeat in 2012. The causes were small samples and the pressure to publish surprising findings. For you the lesson is simple: a famous study is not the same as a solid one, so this track tells you the evidence strength of every idea.`,
         },
         {
           kind: "md",
@@ -51,6 +96,17 @@ Below are the four ideas of this lesson, each in the same seven-part format you 
 - **Say it well:** "My gut says yes, but this is exactly the kind of question where my gut has never had feedback. Let me check the numbers."`,
         },
         {
+          kind: "explain",
+          prompt: "Why can a chess master trust his fast intuition about a position, while a director should not trust his fast intuition about how long a new power plant will take?",
+          answer: "Intuition is pattern recognition learned from feedback. The chess master has played thousands of games and found out quickly, every time, whether his instinct was right, so his System 1 has been trained on honest data. A director sees only a few plants built in his career, the feedback comes years later and is mixed with many other causes, so his gut has never been properly corrected. Where feedback is fast and clear, trust intuition; where it is slow, rare or noisy, engage System 2.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who is Gerd Gigerenzer?",
+          md: md`**Gerd Gigerenzer** (born 1947) is a German psychologist who for many years directed a research centre on decision-making at the **Max Planck Institute for Human Development** in Berlin (the Max Planck Society is Germany's leading network of research institutes). From the 1990s he became the best-known critic of the Tversky and Kahneman programme. His argument is not that the experiments are wrong, but that calling heuristics "biases" misses why they exist: in a messy, uncertain world, simple rules of thumb are often the smart choice. The debate between the two camps is one of the most useful in this field, because it teaches you to ask in which environment a shortcut works.`,
+        },
+        {
           kind: "md",
           md: md`### 2. Heuristics and biases
 
@@ -64,6 +120,12 @@ Below are the four ideas of this lesson, each in the same seven-part format you 
 - **Say it well:** "I think we are answering an easier question than the one we were asked. We know he presents well; we do not yet know whether he delivers."`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who took anchoring out of the laboratory?",
+          md: md`After the 1974 paper, other researchers asked whether anchoring was only a trick played on students. In 1987 **Gregory Northcraft and Margaret Neale**, American business-school professors, gave real estate agents in Arizona a tour of a house with different "listing prices" (the seller's asking price) and found their valuations followed the listing price, while the agents denied using it. In Germany, **Fritz Strack and Thomas Mussweiler** explained the memory mechanism in the 1990s, and **Birte Englich**, working with them, ran experiments in the 2000s with experienced German judges and prosecutors. These studies matter because they show that expertise and professional pride do not switch the effect off.`,
+        },
+        {
           kind: "md",
           md: md`### 3. Anchoring
 
@@ -75,6 +137,17 @@ Below are the four ideas of this lesson, each in the same seven-part format you 
 - **Limits:** effects weaken when the anchor is obviously absurd, when people have precise knowledge, and when there is strong feedback. A counter-anchor (a well-grounded alternative number) reduces it.
 - **Example:** in a negotiation the first offer is a strong predictor of the final price. In a project review, the contractor's "about two months' delay" becomes the frame, and the debate is whether it is 6 or 10 weeks, never whether it is 6 months.
 - **Say it well:** "Before we discuss that figure, can we look at what similar projects actually took? I do not want the first number we heard to set the range."`,
+        },
+        {
+          kind: "explain",
+          prompt: "Everyone saw the wheel of fortune stop at 65 by chance. How, then, could that number raise their estimate of African countries in the UN?",
+          answer: "Asking \"higher or lower than 65?\" makes people start their thinking at 65. They then adjust downwards until the answer feels plausible and stop too early, because the edge of the plausible range is reached first from the anchor's side. While testing 65 they also call up facts that fit a high number (many countries, a big continent), which makes a high estimate feel right. Neither step feels like being influenced, which is why knowing the anchor is random does not protect you.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Lichtenstein and Schwarz?",
+          md: md`**Sarah Lichtenstein** worked with Paul Slovic and Baruch Fischhoff at **Decision Research**, a small institute in Eugene, Oregon, founded in the 1970s to study how the public judges risk. This was the era of fierce debates in the United States about nuclear power, pesticides and car safety, and they wanted to know why public fears did not match death statistics. Their 1978 study comparing estimated and actual causes of death came from that work. **Norbert Schwarz**, a German-born social psychologist later at the University of Michigan and the University of Southern California, showed in 1991 that it is the feeling of ease, not the number of examples, that drives the judgement.`,
         },
         {
           kind: "md",
@@ -318,7 +391,11 @@ Shortcut: **anchoring** on the first number spoken by the party with an interest
     { id: "pl03-l01-f4", front: "Heuristic vs bias", back: "Heuristic: a shortcut that answers an easier question. Bias: the systematic, predictable error it produces in some conditions.", concepts: ["pl03.heuristics-biases"] },
     { id: "pl03-l01-f5", front: "The 1974 paper", back: "Tversky and Kahneman, \"Judgment under uncertainty: heuristics and biases\", Science: representativeness, availability, anchoring and adjustment.", concepts: ["pl03.heuristics-biases"] },
     { id: "pl03-l01-f6", front: "Anchoring: the wheel of fortune result", back: "Anchor 10 gave a median estimate of 25 %; anchor 65 gave 45 % (African countries in the UN).", concepts: ["pl03.anchoring"] },
-    { id: "pl03-l01-f7", front: "Antidote to anchoring", back: "A counter-anchor from a reference class, and independent written estimates before discussion.", concepts: ["pl03.anchoring"] },
+    { id: "pl03-l01-f7", front: "Anchoring antidote in the discussion itself: what number do you put on the table?", back: "A counter-anchor: what comparable cases (a reference class) actually came to.", concepts: ["pl03.anchoring"] },
+    { id: "pl03-l01-f11", front: "Anchoring antidote before discussion starts", back: "Everyone writes an independent estimate first, before hearing anyone else's number.", concepts: ["pl03.anchoring"] },
+    { id: "pl03-l01-f12", front: "When is fast intuition reliable, and when not?", back: "Reliable where there is long experience with fast, clear feedback (chess, firefighting); unreliable where feedback is slow, rare or noisy (project durations, hiring, investment).", concepts: ["pl03.system-1-2"] },
+    { id: "pl03-l01-f13", front: "Who were Tversky and Kahneman, and when did they start working together?", back: "Two Israeli psychologists at the Hebrew University of Jerusalem who began collaborating in 1969 and founded what became behavioural economics.", concepts: ["pl03.heuristics-biases"] },
+    { id: "pl03-l01-f14", front: "Why does the first number in a ministry meeting matter so much?", back: "Anchoring: people start from it and adjust too little, so it sets the range of the whole discussion, especially when it comes from an interested party.", concepts: ["pl03.anchoring"] },
     { id: "pl03-l01-f8", front: "Availability heuristic", back: "Judging frequency by ease of recall: vivid, recent, emotional and heavily reported events are overestimated.", concepts: ["pl03.availability"] },
     { id: "pl03-l01-f9", front: "Bat and ball answer", back: "The ball costs USD 0.05 (the bat USD 1.05). The intuitive 0.10 is wrong.", concepts: ["pl03.system-1-2"] },
     { id: "pl03-l01-f10", front: "Say it well: availability", back: "\"That case is memorable, but is it typical? Do we have the numbers for how often it happens?\"", concepts: ["pl03.availability"] },

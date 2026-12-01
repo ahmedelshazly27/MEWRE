@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Gains, losses and frames: prospect theory, loss aversion, framing, sunk cost",
   summary:
     "People do not value outcomes in absolute terms but as gains and losses from a reference point, and losses weigh roughly twice as much as equal gains. Learn prospect theory and its value function with numbers, why the same facts framed as lives saved or lives lost produce opposite choices, and why money already spent keeps pulling decisions it should not touch.",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "We judge outcomes as gains or losses from a reference point and feel losses about twice as much, so frames sway choices and money already spent keeps pulling decisions it should not.",
+  apply:
+    "This week, take one proposal or decision you are preparing and write it in both frames (what we gain, what we lose) with absolute numbers; for any continue-or-stop question, cross out every cost already spent before you compare options.",
   objectives: [
     "You can state the three ingredients of prospect theory (reference point, diminishing sensitivity, loss aversion) and the fourfold pattern of risk attitudes.",
     "You can compute expected value and the simplified prospect value of a simple gamble with the Tversky and Kahneman (1992) parameters.",
@@ -28,6 +32,27 @@ const lesson: Lesson = {
           tone: "why",
           title: "Why this matters for you",
           md: md`Every proposal you take to a director is a frame: "this saves KWD 2 m" and "without it we lose KWD 2 m" are the same fact but land differently. Every stalled project you inherit has money already spent on it, and someone who will feel that stopping is a loss. If you understand why losses hurt more and why sunk money pulls, you can make the honest case for stopping, starting or re-scoping in a way people can accept.`,
+        },
+        {
+          kind: "timeline",
+          title: "From rational choice to prospect theory",
+          events: [
+            { year: 1738, label: "Daniel Bernoulli: utility, not money, is what people value" },
+            { year: 1944, label: "Von Neumann and Morgenstern formalise expected utility" },
+            { year: 1976, label: "Concorde enters service; \"Concorde fallacy\" and \"escalation of commitment\" named" },
+            { year: 1979, label: "Prospect theory published in Econometrica" },
+            { year: 1981, label: "Framing paper: the disease problem" },
+            { year: 1985, label: "Arkes and Blumer's theatre-ticket study of sunk costs" },
+            { year: 1992, label: "Cumulative prospect theory: lambda about 2.25" },
+            { year: 2003, label: "Concorde retired" },
+          ],
+          caption: "The key move: from a theory of how people should choose (1944) to a description of how they do choose (1979).",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was expected utility theory, and who were von Neumann and Morgenstern?",
+          md: md`The idea is old. In 1738 the Swiss mathematician **Daniel Bernoulli** argued that people do not value money itself but its usefulness to them (its **utility**), and that each extra coin is worth less to a rich man than to a poor one. In 1944, in the middle of the Second World War, **John von Neumann**, a Hungarian-born mathematician at Princeton who also worked on the atomic bomb project and early computers, and **Oskar Morgenstern**, an Austrian economist who stayed in the United States after Nazi Germany annexed Austria in 1938, published *Theory of Games and Economic Behavior*. It set out rules that a rational person's choices under risk should obey, and it founded **game theory**. After the war, expected utility became the standard model of choice in economics. Prospect theory matters because it showed, with simple experiments, where real people break those rules.`,
         },
         {
           kind: "md",
@@ -83,6 +108,17 @@ const lesson: Lesson = {
           caption: "Top row: high probability; bottom row: low probability. The same person can buy a lottery ticket and insurance on the same day.",
         },
         {
+          kind: "explain",
+          prompt: "Why can the same person buy a lottery ticket and an insurance policy on the same day, according to prospect theory?",
+          answer: "Prospect theory says small probabilities are overweighted. A one-in-a-million chance of a big win feels larger than it is, so paying a little for the ticket seems worth it. A small chance of a big loss (a fire, an accident) also feels larger than it is, and losses weigh more than gains, so paying a premium to remove it feels worth it too. Both choices come from the same distortion of small probabilities, applied once in the gains domain and once in the losses domain.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who questioned the size of loss aversion?",
+          md: md`Loss aversion became one of the most quoted ideas in business books from the 2000s onwards, often as a fixed law ("losses hurt exactly twice as much"). In 2018 two American marketing professors, **David Gal** and **Derek Rucker**, published a review arguing that the evidence had been overstated and that many results had other explanations. A team including the economist **Colin Camerer** of the California Institute of Technology then pooled hundreds of estimates in a meta-analysis (published 2024). The debate matters for you because it is a model of good scepticism: the direction of an effect can be solid while its famous number is not.`,
+        },
+        {
           kind: "md",
           md: md`### 2. Loss aversion
 
@@ -102,6 +138,12 @@ const lesson: Lesson = {
           md: md`The 2.25 figure is from Tversky and Kahneman (1992). Later meta-analyses (for example Brown, Imai, Vieider and Camerer, published in the *Journal of Economic Literature*, 2024) report averages close to 2 with wide variation between studies and methods. Before quoting a specific meta-analytic estimate in public, check the paper's abstract for its headline figure.`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "What was the \"Asian disease problem\"?",
+          md: md`It was never a real epidemic. In their 1981 paper in *Science* (a leading American science journal), Tversky and Kahneman asked university students in the United States and Canada to imagine that the country was preparing for "an unusual Asian disease" expected to kill 600 people, and to choose between health programmes. The name reflects the habits of that time, when epidemics such as the "Asian flu" of 1957 were named after where they were first reported; many researchers today simply call it **the disease problem**. It matters because it is one of the most repeated experiments in psychology and shows framing in a life-and-death setting, not only in shopping.`,
+        },
+        {
           kind: "md",
           md: md`### 3. Framing
 
@@ -115,6 +157,18 @@ const lesson: Lesson = {
 - **Say it well:** "Let me put it both ways, so we're deciding on the facts rather than the wording: it saves 200; equivalently, 400 are still lost."`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "What was Concorde?",
+          md: md`**Concorde** was a supersonic passenger airliner, flying at about twice the speed of sound, built jointly by Britain and France under a treaty signed in 1962. In the 1960s both countries wanted to show they could still lead in technology against the United States and the Soviet Union, the two superpowers of the Cold War. The costs rose far above the first estimates and few airlines ordered it: only 20 were built, flown by British Airways and Air France from 1976 until 2003. Both governments kept paying, partly because of the treaty and national prestige, partly because so much had already been spent. In 1976 the British biologist **Richard Dawkins** (author of *The Selfish Gene*) and Tamsin Carlisle used it as the name for the error of continuing because of past investment.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Arkes, Blumer and Staw?",
+          md: md`**Hal Arkes** and **Catherine Blumer** were psychologists at Ohio University in the United States. In 1985 they sold season tickets for a university theatre at three randomly chosen prices, which let them see whether the amount paid, not the plays, drove attendance. **Barry Staw**, a professor of organisational behaviour at the University of California, Berkeley, wrote in 1976 about why managers keep putting money into failing courses of action; his paper's title, "Knee-deep in the big muddy", borrowed a phrase from an American anti-Vietnam War song, because the Vietnam War (in which the United States kept sending troops for years after victory looked unlikely) was the escalation everyone had in mind.`,
+        },
+        {
           kind: "md",
           md: md`### 4. The sunk cost fallacy
 
@@ -126,6 +180,11 @@ const lesson: Lesson = {
 - **Limits:** past spending is relevant when it changes the future: it bought assets, knowledge or contractual positions that affect future costs. Termination costs are future costs, not sunk.
 - **Example:** below, a pilot that has consumed KWD 180k.
 - **Say it well:** "What we've spent is spent, whatever we decide. The question is only: from today, which option gives us more for the next dinar?"`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why does the KWD already spent on a pilot not count in a continue-or-switch decision, while a KWD 10,000 termination fee does?",
+          answer: "A cost only helps you choose between options if it differs between them. The money already spent is gone whichever option you pick, so it adds the same amount to both sides and cannot change which is cheaper. The termination fee will be paid only if you switch, so it is a future cost of one option and must be counted. The psychological pull of the spent money comes from loss aversion and self-justification, not from the arithmetic.",
         },
         { kind: "equation", formula: "pl03-prospect-value" },
       ],
@@ -315,11 +374,15 @@ Framing is unavoidable: every sentence has one. The ethical line is between choo
     { id: "pl03-l02-f1", front: "Prospect theory: who and when", back: "Kahneman and Tversky, Econometrica, 1979; cumulative version Tversky and Kahneman, 1992.", concepts: ["pl03.prospect-theory"] },
     { id: "pl03-l02-f2", front: "Three ingredients of the value function", back: "Reference point, diminishing sensitivity (concave gains, convex losses), loss aversion (steeper for losses).", concepts: ["pl03.prospect-theory"] },
     { id: "pl03-l02-f3", front: "Tversky and Kahneman 1992 parameters", back: md`$\alpha = \beta = 0.88$, $\lambda = 2.25$.`, concepts: ["pl03.prospect-theory", "pl03.loss-aversion"] },
-    { id: "pl03-l02-f4", front: "Fourfold pattern", back: "High-probability gains: risk averse. High-probability losses: risk seeking. Low-probability gains: risk seeking (lotteries). Low-probability losses: risk averse (insurance).", concepts: ["pl03.prospect-theory"] },
+    { id: "pl03-l02-f4", front: "Fourfold pattern, high probabilities: attitude to a likely gain and to a likely loss?", back: "Likely gain: risk averse (lock it in). Likely loss: risk seeking (gamble to escape it).", concepts: ["pl03.prospect-theory"] },
+    { id: "pl03-l02-f11", front: "Fourfold pattern, low probabilities: why do people buy both lottery tickets and insurance?", back: "Small probabilities are overweighted: risk seeking for a small chance of a big gain, risk averse for a small chance of a big loss.", concepts: ["pl03.prospect-theory"] },
     { id: "pl03-l02-f5", front: "Loss aversion in one line", back: "Losing 100 hurts about twice as much as winning 100 pleases (size varies; weak for small routine stakes).", concepts: ["pl03.loss-aversion"] },
     { id: "pl03-l02-f6", front: "Asian disease result (1981)", back: "\"200 saved\" frame: 72 % chose the sure option. \"400 die\" frame: 78 % chose the gamble. Same options.", concepts: ["pl03.framing"] },
     { id: "pl03-l02-f7", front: "Attribute framing example", back: "\"75 % lean\" beef rated better than \"25 % fat\" (Levin and Gaeth, 1988).", concepts: ["pl03.framing"] },
-    { id: "pl03-l02-f8", front: "Sunk cost rule", back: "Spent and unrecoverable money is the same in every option, so it cannot decide between them. Termination costs are future costs.", concepts: ["pl03.sunk-cost"] },
+    { id: "pl03-l02-f8", front: "Sunk cost rule", back: "Spent and unrecoverable money is the same in every option, so it cannot decide between them.", concepts: ["pl03.sunk-cost"] },
+    { id: "pl03-l02-f12", front: "Sunk cost fallacy: is a contract termination fee a sunk cost?", back: "No. It will be paid only if you stop, so it is a future cost of that option and must be counted.", concepts: ["pl03.sunk-cost"] },
+    { id: "pl03-l02-f13", front: "Why does stopping a failing project feel so hard (sunk cost)?", back: "Stopping turns a paper loss into a realised one (loss aversion), and the people who approved it want to justify their decision.", concepts: ["pl03.sunk-cost", "pl03.loss-aversion"] },
+    { id: "pl03-l02-f14", front: "Loss aversion: when is it weak or absent?", back: "For small, routine stakes, for money spent as intended, and for experienced traders.", concepts: ["pl03.loss-aversion"] },
     { id: "pl03-l02-f9", front: "Arkes and Blumer (1985)", back: "Theatre season-ticket buyers given random discounts attended fewer plays early in the season than full-price buyers.", concepts: ["pl03.sunk-cost"] },
     { id: "pl03-l02-f10", front: "Say it well: sunk cost", back: "\"What we've spent is spent, whatever we decide. From today, which option gives us more for the next dinar?\"", concepts: ["pl03.sunk-cost"] },
   ],

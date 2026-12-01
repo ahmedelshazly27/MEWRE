@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Judging ourselves and others: confirmation, hindsight, attribution, Dunning-Kruger",
   summary:
     "Four ways we misread evidence about people and events: we look for what confirms our view, we believe after the fact that we knew it all along, we blame character when the situation did the work, and we misjudge our own competence. Learn each with its origin, the evidence (including the statistical critique of the Dunning-Kruger effect), and how to run a fair review after something goes wrong.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "We seek confirming evidence, think outcomes were obvious afterwards, blame character over situation and misjudge our own skill; fair judgement means asking what was knowable, what the situation was, and what would prove us wrong.",
+  apply:
+    "Before your next review of something that went wrong, write down what was known at the time of the key decision and two situational factors around the person involved, before anyone discusses blame. Note whether the discussion changed.",
   objectives: [
     "You can describe confirmation bias with the Wason 2-4-6 task and say why the popular backfire effect is weaker than claimed.",
     "You can separate decision quality from outcome quality and resist hindsight bias in a review.",
@@ -30,6 +34,27 @@ const lesson: Lesson = {
           md: md`As a project manager you will sit in many reviews after something went wrong: a late delivery, a failed test, a tender that collapsed. The room will be tempted to say "it was obvious" and "he was careless". As a founder you will test your own ideas, and it is easy to only ask people who will agree. These four ideas let you run fair reviews, judge people accurately, and know when your own confidence is not evidence.`,
         },
         {
+          kind: "timeline",
+          title: "Four ideas, sixty years of research",
+          events: [
+            { year: 1960, label: "Wason's 2-4-6 task" },
+            { year: 1967, label: "Jones and Harris: the Castro essays" },
+            { year: 1972, label: "Nixon visits China and Moscow", detail: "Used by Fischhoff to study hindsight." },
+            { year: 1975, label: "Fischhoff names hindsight bias \"creeping determinism\"" },
+            { year: 1977, label: "Ross names the fundamental attribution error" },
+            { year: 1999, label: "Kruger and Dunning, \"Unskilled and unaware of it\"" },
+            { year: 2010, label: "The backfire effect is proposed" },
+            { year: 2019, label: "Wood and Porter: backfire is rare" },
+          ],
+          caption: "Most of these ideas date from the 1960s and 1970s; the critiques came after 2000.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Peter Wason?",
+          md: md`**Peter Wason** (1924 to 2003) was a British psychologist at University College London. In 1960 most psychologists still assumed, following the Swiss thinker Jean Piaget, that educated adults reason logically. Wason designed small puzzles to test this, and found that clever people regularly fail to look for evidence that could prove them wrong. His 2-4-6 task (1960) and selection task (1966) are among the most famous experiments on reasoning. He matters here because he turned "people only see what they want to see", an old saying, into something that could be measured.`,
+        },
+        {
           kind: "md",
           md: md`### 1. Confirmation bias
 
@@ -41,6 +66,18 @@ const lesson: Lesson = {
 - **Limits:** a positive test is not always irrational; when the hypothesis is rare it can be efficient. And people do update when evidence is clear, repeated and comes from a trusted source.
 - **Example:** a founder asks five friendly contacts "would you use this?" and hears yes five times; nobody was asked the question that could have produced a no ("what are you using now, and what did it cost you last month?").
 - **Say it well:** "I like this idea, which is exactly why I want someone to try to break it. What would we expect to see if I'm wrong?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Where did the \"backfire effect\" come from?",
+          md: md`In 2003 the United States and its allies invaded Iraq, citing among other reasons the claim that Iraq held weapons of mass destruction. After the invasion, official US inspections found no such stockpiles. Political scientists **Brendan Nyhan** and **Jason Reifler** used this case: in a 2010 study they showed American participants a news story with the claim, sometimes followed by a correction, and found that some strongly committed participants believed the claim more after the correction. The finding spread fast in the years of "fake news" debates. Later, **Thomas Wood** and **Ethan Porter** tested corrections on dozens of political topics with more than 10,000 people and rarely found backfire (published 2019). It matters because "correcting people only makes it worse" became a popular excuse not to correct anything.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What were Nixon's 1972 trips, and who is Fischhoff?",
+          md: md`In 1972 the world was in the **Cold War**: since the late 1940s the United States and the Soviet Union (the USSR, led from Moscow) had been rivals for global power, with nuclear weapons on both sides. Communist China had broken with the USSR, and the United States had not recognised its government since 1949. **Richard Nixon**, US president from 1969 to 1974, surprised the world by visiting Beijing in February 1972, the first US president to do so, and then Moscow in May, where he signed arms-control agreements. Nobody knew beforehand how the visits would go. **Baruch Fischhoff**, a young American-born researcher then studying with Kahneman and Tversky in Jerusalem, asked people to predict the outcomes before the trips, and to recall their predictions afterwards: a rare chance to test memory against a real, uncertain event.`,
         },
         {
           kind: "md",
@@ -69,6 +106,17 @@ const lesson: Lesson = {
           caption: "Hindsight bias pushes everything into the diagonal: good outcomes become good decisions and bad outcomes bad ones.",
         },
         {
+          kind: "explain",
+          prompt: "Why is the \"dumb luck\" cell (poor decision, good outcome) more dangerous for an organisation than the \"bad luck\" cell?",
+          answer: "After a good outcome, hindsight bias makes the decision look wise, so nobody examines the poor process behind it, and it gets praised and repeated. Eventually the same poor process meets ordinary luck and fails, often at a larger scale. In the bad luck cell the cost is only that a sound decision may be wrongly blamed; in the dumb luck cell the organisation actively learns the wrong lesson.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Fidel Castro, and why essays about him?",
+          md: md`**Fidel Castro** (1926 to 2016) led the revolution that took power in **Cuba**, an island about 150 km from Florida, in 1959. He made Cuba a communist state allied with the Soviet Union, and in 1962 Soviet nuclear missiles placed there brought the world close to nuclear war (the **Cuban Missile Crisis**). For Americans in the 1960s, being for or against Castro was a strong, emotional political position. That is why **Edward Jones** and **Victor Harris**, psychologists at Duke University in the United States, chose it in 1967: an essay praising Castro looked like a clear sign of the writer's real views, which made it a sharp test of whether readers would discount a position the writer had been ordered to take. Ten years later **Lee Ross** of Stanford University gave the error its name.`,
+        },
+        {
           kind: "md",
           md: md`### 3. The fundamental attribution error
 
@@ -80,6 +128,23 @@ const lesson: Lesson = {
 - **Limits:** when the situation is made salient (deadlines, missing information, conflicting instructions), people correct. And sometimes behaviour really is character: repeated patterns across different situations are evidence.
 - **Example:** a site engineer misses a report deadline and is labelled "unreliable"; nobody asks that he was covering two sites while the second engineer was on leave.
 - **Say it well:** "Before we decide he's careless, what was his week like? Would most people in that position have done better?"`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Morris and Peng?",
+          md: md`**Michael Morris**, an American, and **Kaiping Peng**, who grew up in China, were young psychologists at the University of Michigan in the early 1990s, when "cultural psychology" was asking whether findings from American students hold everywhere. They compared how an English-language American newspaper and a Chinese-language newspaper reported the same two mass shootings in the United States in 1991. Their 1994 study is a reminder that much of psychology was built on Western university students, and that a "fundamental" error may be partly cultural. Researchers in this tradition argue that people from more collective cultures, where family and position visibly shape behaviour, tend to give more weight to the situation; whether that holds for you is worth noticing.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why do observers explain a colleague's missed deadline by his character rather than his situation, even when the situation was the cause?",
+          answer: "The person is visible and the situation is not: we see him miss the deadline, but we do not see his workload, the missing input or the conflicting instruction. System 1 takes the easy, coherent story (he is careless) and correcting for the situation takes effort that it does not spend. Asking \"what was his week like?\" makes the situation visible, which is why it reduces the error.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who are Kruger and Dunning, and what story started it?",
+          md: md`**David Dunning** was a social psychology professor at **Cornell University** in New York State and **Justin Kruger** his graduate student. Dunning has said the idea was sparked by a news story from 1995: a man in Pittsburgh robbed two banks without a disguise, apparently believing that lemon juice on his face would make him invisible to security cameras, and was soon arrested. The 1999 paper won an **Ig Nobel prize** in 2000 (a humorous award for research that "first makes people laugh, then makes them think"). In the 2010s the effect became an internet meme, usually in the exaggerated "Mount Stupid" form you will meet below. Treat the robber story as the spark, not the evidence.`,
         },
         {
           kind: "md",
@@ -113,6 +178,11 @@ const lesson: Lesson = {
             { q: 4, actual: 87.5, self: 69.4 },
           ],
           caption: "Not data from the 1999 paper. Self-estimate = 60 + 0.25 x (actual - 50): everyone shifts up by 10 points and self-ratings track reality weakly. The familiar 'unskilled and unaware' shape appears without any special blindness in low performers.",
+        },
+        {
+          kind: "explain",
+          prompt: "How can a model with no special blindness in low performers still produce the Dunning-Kruger pattern?",
+          answer: "If everyone rates himself somewhat above average and self-ratings track real skill only weakly, every group's self-estimate sits near the middle-to-high range. The bottom quartile's real score is far below that range, so it shows a large overestimate; the top quartile's real score is above it, so it shows an underestimate. The gap is produced by the grouping and by regression to the mean, not by low performers being uniquely unaware.",
         },
       ],
     },
@@ -297,6 +367,10 @@ const lesson: Lesson = {
     { id: "pl03-l03-f7", front: "FAE across cultures", back: "Weaker in some cultures: Morris and Peng (1994) found Chinese-language papers explained the same murders more by situation.", concepts: ["pl03.fundamental-attribution"] },
     { id: "pl03-l03-f8", front: "Dunning-Kruger 1999: the numbers", back: "Bottom quartile: about 12th percentile actual, about 62nd estimated.", concepts: ["pl03.dunning-kruger"] },
     { id: "pl03-l03-f9", front: "Dunning-Kruger critique", back: "Regression to the mean plus a better-than-average shift produce the pattern even with random data (Krueger and Mueller, 2002; Nuhfer and colleagues, 2016).", concepts: ["pl03.dunning-kruger"] },
+    { id: "pl03-l03-f11", front: "Hindsight bias: why does it make post-incident reviews unfair?", back: "Knowing the outcome makes it look predictable, so decision-makers are judged by information they did not have at the time.", concepts: ["pl03.hindsight-bias"] },
+    { id: "pl03-l03-f12", front: "Fundamental attribution error: when is judging the person (not the situation) justified?", back: "When the same behaviour repeats across different situations, so the situation cannot explain it.", concepts: ["pl03.fundamental-attribution"] },
+    { id: "pl03-l03-f13", front: "Is the Dunning-Kruger \"Mount Stupid\" curve in the 1999 paper?", back: "No. It is a popular invention; in the data low performers overestimated but still rated themselves below high performers.", concepts: ["pl03.dunning-kruger"] },
+    { id: "pl03-l03-f14", front: "At the ministry, where does the fundamental attribution error bite most?", back: "In reviews and appraisals: a missed deadline is blamed on the person before anyone checks workload, missing inputs or conflicting instructions.", concepts: ["pl03.fundamental-attribution"] },
     { id: "pl03-l03-f10", front: "Say it well: hindsight", back: "\"Knowing how it ended, it looks obvious. Let's look at what was on the table when the decision was made.\"", concepts: ["pl03.hindsight-bias"] },
   ],
 };
