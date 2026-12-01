@@ -163,6 +163,10 @@ export type Block =
   | { kind: "ask"; title?: string; items: string[] }
   /** Renders a scenario defined in the lesson's `scenarios` array. */
   | { kind: "scenario"; scenario: string }
+  /** Self-explanation pause: the learner writes why or how in their own words, then reveals a model explanation. */
+  | { kind: "explain"; prompt: string; answer: string }
+  /** Timeline of dated events, oldest first. Years are numbers (negative = BCE); label is short, detail optional markdown. */
+  | { kind: "timeline"; title?: string; events: { year: number; label: string; detail?: string }[]; caption?: string }
   /** Feynman check: explain in your own words; AI gives feedback against keyPoints. */
   | { kind: "feynman"; prompt: string; keyPoints: string[] }
   | { kind: "download"; file: string; title: string; description: string }
@@ -350,6 +354,10 @@ export interface Lesson {
   quiz: Question[];
   flashcards: Flashcard[];
   scenarios?: Scenario[];
+  /** The one sentence to take away, shown at the top of the lesson and in the end-of-lesson recall. */
+  takeaway?: string;
+  /** "Use it this week": one concrete action that applies the lesson in real life, logged afterwards. */
+  apply?: string;
 }
 
 export interface Module {

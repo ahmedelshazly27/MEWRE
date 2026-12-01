@@ -12,6 +12,8 @@ import { InlineQuestion } from "./InlineQuestion";
 import { FormulaCard } from "./FormulaCard";
 import { Chart } from "@/components/blocks/Chart";
 import { Flow, Matrix } from "@/components/blocks/Visuals";
+import { Explain } from "./Explain";
+import { Timeline } from "./Timeline";
 import Link from "next/link";
 import { getTrack, trackOfModule } from "@/lib/content";
 
@@ -77,6 +79,10 @@ export function BlockRenderer({ block, lesson, blockKey, lang = "en" }: { block:
       const s = lesson.scenarios?.find((x) => x.id === block.scenario);
       return s ? <ScenarioPlayer scenario={s} compact /> : null;
     }
+    case "explain":
+      return <Explain id={`${lesson.id}-${blockKey}`} prompt={block.prompt} answer={block.answer} />;
+    case "timeline":
+      return <Timeline title={block.title} events={block.events} caption={block.caption} />;
     case "feynman":
       return <Feynman prompt={block.prompt} keyPoints={block.keyPoints} lessonId={lesson.id} concepts={lesson.concepts.map((c) => c.id)} />;
     case "download":

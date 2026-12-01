@@ -186,6 +186,19 @@ export function validateModules(modules: Module[]): ValidationIssue[] {
       case "scenario":
         if (!scenarioIds.has(b.scenario)) issues.push({ where, message: `scenario "${b.scenario}" not defined in lesson` });
         break;
+      case "explain":
+        if (!b.prompt.trim() || !b.answer.trim()) issues.push({ where, message: "explain needs prompt and answer" });
+        checkMd(b.prompt, `${where}.prompt`, issues);
+        checkMd(b.answer, `${where}.answer`, issues);
+        break;
+      case "timeline":
+        if (b.events.length < 3) issues.push({ where, message: "timeline needs at least 3 events" });
+        b.events.forEach((e, i) => {
+          if (!Number.isFinite(e.year)) issues.push({ where, message: `timeline event ${i} year not finite` });
+          if (i > 0 && e.year < b.events[i - 1].year) issues.push({ where, message: `timeline events must be oldest first (event ${i})` });
+          if (e.detail) checkMd(e.detail, `${where}.events[${i}]`, issues);
+        });
+        break;
       case "feynman":
         if (!b.keyPoints.length) issues.push({ where, message: "feynman needs keyPoints" });
         break;
