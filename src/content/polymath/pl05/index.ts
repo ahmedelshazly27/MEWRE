@@ -20,7 +20,7 @@ const mod: Module = {
     "You spend your days allocating scarce time, writing incentives into contracts and KPIs, and arguing for renewable energy in a country where electricity is heavily subsidised. These ideas tell you where your next hour should go, how a target will be gamed before you sign it, and how to discuss subsidies, efficiency and shared resources with precision. Used lightly and accurately, they also make you the person in the meeting or the diwaniya who explains why things happen instead of who to blame.",
   competencies: ["pl-economics"],
   prerequisites: [],
-  estimatedHours: 2.75,
+  estimatedHours: 3.08,
   lessons: [l01, l02, l03, l04],
   exam,
   glossary,

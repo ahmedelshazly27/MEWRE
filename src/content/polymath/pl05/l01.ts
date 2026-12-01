@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "The 80/20 world: Pareto, power laws and the vital few",
   summary:
     "What Pareto actually found in 1896 to 1897, how Juran turned it into the 'vital few and trivial many', why skewed outcomes follow power laws rather than a literal 80/20, the arithmetic that links the two (the tail index), how to run a real Pareto analysis, and Zipf's law as its cousin.",
-  minutes: 45,
+  minutes: 50,
+  takeaway:
+    "In skewed worlds a vital few causes drive most of the effect, but the split varies, 80/20 is only a mnemonic, and the lens fails where values cluster around an average.",
+  apply:
+    "This week, take one recurring problem in your projects (late certificates, open issues, plant faults), count last month's cases by cause, sort them, and write down what share the top two causes carry. Bring that one number to your next team meeting.",
   objectives: [
     "You can tell the true origin story of the Pareto principle (Pareto's income tables, Juran's naming) and flag the parts that are folklore.",
     "You can explain why 80 and 20 need not add to 100, and compute the share held by the top p of a Pareto distribution from its tail index.",
@@ -32,6 +36,32 @@ const lesson: Lesson = {
           md: md`You run projects with dozens of contracts, hundreds of punch-list items and an inbox that never empties, and you have early ventures where a few customers or a few channels will decide everything. The Pareto principle is the single most useful lens for deciding where your next hour goes. It is also the idea most often stated wrongly in meetings. Knowing the real story and the arithmetic lets you use it with authority and correct it gently when someone else misuses it.`,
         },
         {
+          kind: "timeline",
+          title: "How 80/20 grew, from incomes to the web",
+          events: [
+            { year: 1896, label: "Pareto's Cours, volume 1", detail: "Income tables from many countries show a power-law tail (volume 2 in 1897)." },
+            { year: 1905, label: "Lorenz curve", detail: "Max Lorenz draws cumulative shares of income." },
+            { year: 1912, label: "Gini coefficient", detail: "Corrado Gini turns the curve into one number." },
+            { year: 1935, label: "Zipf on word frequencies" },
+            { year: 1951, label: "Juran names the Pareto principle", detail: "In his Quality Control Handbook." },
+            { year: 1954, label: "Juran lectures in Japan", detail: "Part of the post-war quality movement." },
+            { year: 1975, label: "Juran's 'Mea Culpa'", detail: "He admits Pareto never made the general claim." },
+            { year: 1999, label: "Barabási and Albert", detail: "Preferential attachment explains heavy tails on the web." },
+            { year: 2009, label: "Clauset, Shalizi and Newman", detail: "Many claimed power laws fail proper tests." },
+          ],
+          caption: "About a century from an economist's income tables to the vocabulary of every management meeting.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Vilfredo Pareto?",
+          md: md`**When and where:** Pareto was born in Paris in 1848 to an Italian father and grew up in Italy, which had only just become one unified country (1861). He trained as an engineer and managed railway and iron companies before turning to economics in his forties. In 1893 he took the chair of political economy at the University of Lausanne in Switzerland, succeeding **Léon Walras**, a French economist who had built the first mathematical model of a whole economy (you meet Walras again in lesson 2).
+
+**The bigger picture:** Europe in the 1890s was industrialising fast. The gap between factory owners and workers was the political question of the day, socialist parties were growing, and governments had begun to publish income tax statistics: the first large data on who earned what.
+
+**Why it matters here:** Pareto used that new data to ask whether inequality had a regular shape. His answer, a power law, is the root of everything called 80/20 today.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 1: Pareto's law
 
@@ -53,6 +83,16 @@ const lesson: Lesson = {
 - **The pea pods:** the story that 20 % of the pods in his garden gave 80 % of the peas has no known source. Do not repeat it as history.`,
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Joseph Juran, and what was the quality movement?",
+          md: md`**Who:** Juran was born in 1904 in what is now Romania and emigrated as a child to the United States, where he worked as an engineer at Western Electric, the factory arm of the American telephone system, before becoming a consultant and author.
+
+**The bigger picture:** after the Second World War (1939 to 1945), Japan's industry was in ruins and "made in Japan" meant cheap and unreliable. Japanese engineers invited American experts to teach statistical quality control: W. Edwards Deming in 1950, then Juran in 1954. Within about two decades Japanese cars and electronics were known for quality, and Western firms began copying their methods. **Kaoru Ishikawa** (1915 to 1989), a Japanese engineering professor, was one of the movement's leaders.
+
+**Why it matters here:** the Pareto principle spread through this quality movement as a practical tool for finding the few defects worth fixing first, not as a theory of society.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 2: The Pareto principle (Juran's vital few)
 
@@ -69,6 +109,23 @@ const lesson: Lesson = {
 ### The two numbers do not have to add to 100
 
 "80/20" compares two **different** totals: 20 % of the **causes** (or people, or customers) and 80 % of the **effect** (or income, or revenue). A split of 80/10 or 90/30 is perfectly possible. They add to 100 only by coincidence of the mnemonic. If someone says "it's 70/30 here, so Pareto doesn't hold", the right answer is that Pareto was never about the exact numbers.`,
+        },
+        {
+          kind: "explain",
+          prompt: "A colleague says a 90/30 split is 'impossible because it adds to 120'. Why is he wrong, and what does that tell you about the status of '80/20'?",
+          answer: "The 30 % is a share of the causes (or customers, or people) and the 90 % is a share of the effect (or revenue, or defects): two different totals, so nothing forces them to sum to 100. 80/20 is a memorable example of concentration, not a constant of nature. What matters is that a small share of causes carries a large share of the effect, and the actual split must be measured each time.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Lorenz, Gini, Simon and the others?",
+          md: md`Over a century, people in very different fields kept finding the same skewed shape:
+
+- **Max Lorenz**, an American economist, drew in 1905, as a young researcher, the curve showing what share of income the bottom x % receive.
+- **Corrado Gini**, an Italian statistician, compressed that curve in 1912 into one number from 0 (perfect equality) to 1 (one person has everything). Governments still report it.
+- **Herbert Simon** (1916 to 2001) was an American polymath in economics, psychology and computer science, Nobel prize in economics in 1978.
+- **Albert-László Barabási** and **Réka Albert**, physicists, showed in 1999, as the World Wide Web was exploding, that new pages tend to link to already popular ones, which produces a heavy tail.
+- **Aaron Clauset, Cosma Shalizi and Mark Newman** are present-day statisticians and network scientists who checked many of these claims with modern statistics.`,
         },
         {
           kind: "md",
@@ -101,6 +158,11 @@ For a Pareto distribution with $\alpha > 1$, the share of the total held by the 
 **Contrast with a normal distribution.** For men's heights (illustrative mean 175 cm, standard deviation 7 cm), the tallest 20 % account for only about **21 %** of total height. No vital few there.`,
         },
         {
+          kind: "explain",
+          prompt: "Why does an exact 80/20 world imply that roughly 1 % of people hold about half of everything, while in a world of heights the tallest 20 % hold barely more than 20 %?",
+          answer: "A Pareto distribution looks the same at every scale: the top 20 % of the top 20 % again holds 80 % of what the top 20 % holds. Applying the rule three times gives the top 0.8 % holding 0.8 cubed, about 51 %. Heights follow a normal distribution that clusters around an average with no long tail, so the tallest people are only a little taller than the rest and no small group can dominate the total.",
+        },
+        {
           kind: "chart",
           chart: "line",
           title: "Share of the total held by the top p, by tail index",
@@ -127,6 +189,12 @@ For a Pareto distribution with $\alpha > 1$, the share of the total held by the 
           caption: "Computed from S = p^(1 − 1/α). The lower the tail index, the further the curve bows above the equality line. Pareto's own income exponents were around 1.5, which gives a top-20 % share of about 58 %, not 80 %.",
         },
         {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Zipf and Auerbach?",
+          md: md`**George Kingsley Zipf** (1902 to 1950) was an American linguist at Harvard University who, in the 1930s and 1940s, long before computers, counted how often words appear in large texts. **Felix Auerbach** was a German physicist who in 1913 noticed that the populations of a country's cities follow a similar ranking pattern. **Why it matters here:** Zipf's law (Idea 5 below) shows the same skewed shape as Pareto's incomes turning up in language and geography, far from economics, which is a clue that a general mechanism (proportional growth) is at work.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 4: Pareto analysis (the Pareto chart)
 
@@ -151,6 +219,11 @@ For a Pareto distribution with $\alpha > 1$, the share of the total held by the 
 | **Limits** | Approximate only; breaks down for small items and for primate cities (one capital far larger than the rest). |
 | **Example** | In English, "the" is the most common word, and the next most common words appear roughly a half and a third as often. |
 | **Say it well** | "It's a Zipf pattern: the biggest is about twice the second and three times the third." |`,
+        },
+        {
+          kind: "explain",
+          prompt: "A Pareto chart of plant incidents shows 'minor alarms' as the tallest bar and 'arc flash events' as a tiny one. Why could acting on the tallest bar first be the wrong decision?",
+          answer: "A Pareto chart of counts shows where the volume is, not where the harm is. One arc flash can injure someone or destroy equipment, while hundreds of minor alarms may cost minutes. Weighting each cause by its impact (downtime, cost, safety severity) before sorting changes which causes are the vital few, so you weight first and then sort.",
         },
         {
           kind: "callout",
@@ -401,10 +474,12 @@ For a Pareto distribution with $\alpha > 1$, the share of the total held by the 
     { id: "pl05-l01-f6", front: "Tail index for exact 80/20", back: md`$\alpha = \ln 5/\ln 4 \approx 1.16$. Pareto's incomes were nearer 1.5 (top 20 % hold about 58 %).`, concepts: ["pl05.power-law"] },
     { id: "pl05-l01-f7", front: "80/20 applied three times", back: "Top 4 % hold 64 %; top 0.8 % hold 51.2 %: about 1 % hold half.", concepts: ["pl05.power-law"] },
     { id: "pl05-l01-f8", front: "Clauset, Shalizi and Newman (2009)", back: "Many claimed power laws fit lognormal or other heavy tails as well or better. Say 'heavy-tailed' unless tested.", concepts: ["pl05.power-law"] },
-    { id: "pl05-l01-f9", front: "Pareto chart", back: "Bars of counts (or impact) by cause sorted descending, plus a cumulative-percentage line. Popularised by Juran; one of Ishikawa's seven basic quality tools.", concepts: ["pl05.pareto-analysis"] },
-    { id: "pl05-l01-f10", front: "Zipf's law", back: "Size of rank r is about 1/r of the largest (words: Zipf 1935, 1949; cities: Auerbach 1913).", concepts: ["pl05.zipf"] },
+    { id: "pl05-l01-f9", front: "Pareto chart: what does it show?", back: "Causes sorted from largest to smallest as bars (counts or impact), with a cumulative-percentage line over them.", concepts: ["pl05.pareto-analysis"] },
+    { id: "pl05-l01-f10", front: "Zipf's law", back: "In a ranking, the item of rank r is about 1/r the size of the largest (Zipf, for word frequencies, 1930s and 1940s).", concepts: ["pl05.zipf"] },
     { id: "pl05-l01-f11", front: "Pareto principle vs Pareto efficiency", back: "Principle: a few causes give most of the effect. Efficiency: no one can be made better off without making someone worse off.", concepts: ["pl05.pareto-principle"] },
-    { id: "pl05-l01-f12", front: "Say it well: 80/20", back: "'Which two or three causes account for most of this?'", concepts: ["pl05.pareto-analysis"] },
+    { id: "pl05-l01-f12", front: "In your next project meeting on a pile of open issues, what 80/20 question do you ask?", back: "'Which two or three causes account for most of this delay?' Then count and sort before fixing.", concepts: ["pl05.pareto-analysis"] },
+    { id: "pl05-l01-f13", front: "When does the 80/20 lens fail?", back: "When values cluster around an average (heights, marks of similar students): the top 20 % hold barely more than 20 %, so there is no vital few.", concepts: ["pl05.pareto-principle"] },
+    { id: "pl05-l01-f14", front: "Why do incomes and wealth develop a heavy (Pareto) tail?", back: "They grow multiplicatively: returns are proportional to what you already have, so the big get bigger and a few end up dominating.", concepts: ["pl05.pareto-law", "pl05.power-law"] },
   ],
 };
 

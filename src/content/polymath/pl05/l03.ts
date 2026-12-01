@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Incentives and measures: Munger, Goodhart, Campbell and the cobra",
   summary:
     "People respond to what is rewarded, not to what is intended. Munger's warning about the power of incentives, Goodhart's law (and Strathern's famous phrasing of it), Campbell's law on social indicators, and the cobra effect (with its doubtful origin story and a better-documented case from Hanoi) give you the tools to design targets, contracts and KPIs that do not backfire.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "People optimise what you reward, not what you intend: once a number becomes a target it bends, so pay for verified outcomes, pair measures and keep judgement.",
+  apply:
+    "This week, pick one KPI, bonus or payment milestone you are responsible for and write down the cheapest way someone could move the number without moving the real goal. Add one paired measure or check that would make that gaming visible.",
   objectives: [
     "You can state Goodhart's original 1975 wording and Strathern's 1997 paraphrase, and say which is which.",
     "You can state Campbell's law and give a public-sector example.",
@@ -31,6 +35,33 @@ const lesson: Lesson = {
           md: md`As a project manager you write KPIs, payment milestones, liquidated damages and performance guarantees into contracts; as a founder you will set targets, bonuses and equity vesting. Every one of these is an incentive, and every one will be optimised by the people it applies to, including in ways you did not intend. Knowing these four ideas is the difference between a contract that delivers MW on the grid and one that delivers paperwork.`,
         },
         {
+          kind: "timeline",
+          title: "Incentives backfiring: cases and the people who named them",
+          events: [
+            { year: 1902, label: "Hanoi rat-tail bounty", detail: "French colonial authorities pay per rat tail; rats are bred." },
+            { year: 1975, label: "Goodhart's paper", detail: "Money-supply targets lose their meaning in Britain." },
+            { year: 1976, label: "Campbell's law written; Lucas critique", detail: "Campbell's paper is published in 1979." },
+            { year: 1995, label: "Munger's talk on human misjudgment" },
+            { year: 1997, label: "Strathern's crisp phrasing", detail: "'When a measure becomes a target...'" },
+            { year: 2000, label: "Day-care fine study", detail: "A fine for lateness increases lateness." },
+            { year: 2001, label: "Siebert coins 'cobra effect'" },
+            { year: 2016, label: "Wells Fargo fake accounts exposed" },
+          ],
+          caption: "The documented history starts with a colonial rat hunt; the theory arrives in the 1970s, during a decade of high inflation.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Charlie Munger?",
+          md: md`**Who:** Charlie Munger (1924 to 2023) was an American lawyer and investor, for decades the vice-chairman of **Berkshire Hathaway**, the company run by **Warren Buffett**, one of the most successful investors of the twentieth century. Munger was famous for collecting "mental models" from many fields, which makes him a patron saint of the polymath idea.
+
+**When and where:** his talk "The Psychology of Human Misjudgment" was given in 1995 and later printed in *Poor Charlie's Almanack* (2005), a collection of his speeches.
+
+**Also named here:** **FedEx** is the American overnight parcel company whose planes fly into a central hub at night, where parcels are sorted between planes. **Uri Gneezy and Aldo Rustichini** are economists who ran their day-care experiment in Israel around 1998.
+
+**Why it matters here:** Munger was not an academic; he learned the power of incentives by watching businesses succeed and fail for seventy years.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 1: The power of incentives (Munger)
 
@@ -49,6 +80,18 @@ const lesson: Lesson = {
           tone: "unverified",
           title: "The famous quote",
           md: md`"Show me the incentive and I will show you the outcome" is very widely attributed to Munger, but no primary source with that exact wording has been confirmed for this lesson. The documented line from his 1995 talk is the one about being in the top 5 % in understanding incentives and still underestimating them. Say "as Munger put it, roughly..." or check the text of *Poor Charlie's Almanack* before quoting it word for word.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "What was going on when Goodhart wrote?",
+          md: md`**When and where:** Britain, 1975. After the oil shock of 1973 to 1974, when Arab oil producers cut supply and oil prices roughly quadrupled, inflation in Britain rose above 20 % a year. Governments and central banks were trying a new idea, associated with the American economist Milton Friedman: control inflation by targeting the growth of the **money supply**.
+
+**Who:** **Charles Goodhart** (born 1936) is a British economist who was an adviser at the **Bank of England**, Britain's central bank. He noticed that as soon as the Bank targeted one measure of money, its link with inflation fell apart. He presented the point at a conference of the Reserve Bank of Australia.
+
+**The other names:** **Marilyn Strathern** is a British anthropologist at Cambridge who, in 1997, wrote about British universities being ranked by audits and scores. **Wells Fargo** is one of the largest banks in the United States. **Donald T. Campbell** (1916 to 1996) was an American social psychologist who spent his career on how to evaluate government programmes. **Robert Lucas** (1937 to 2023) was a University of Chicago economist, Nobel prize 1995.
+
+**Why it matters here:** the law was born in a real policy failure, not in a seminar.`,
         },
         {
           kind: "md",
@@ -91,6 +134,35 @@ Goodhart came from monetary economics and Campbell from social science, and they
           caption: "Goodhart describes steps 3 and 4; Campbell adds step 5. Prevention: pair measures, audit, rotate, keep judgement in the loop.",
         },
         {
+          kind: "explain",
+          prompt: "Why does a measure that tracked the goal well for years stop tracking it once pay or budgets depend on it?",
+          answer: "Before it was a target, the measure moved only when the underlying work moved, so it was a fair signal. Once people are rewarded on it, they look for the cheapest ways to move the number, and many of those (splitting tenders, closing items on paper) do not move the real goal. The link between number and goal was a correlation, and the reward breaks it. Campbell adds that the work itself then bends towards whatever is counted.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "British rule in India, and the cobra story",
+          md: md`**When and where:** from the mid-eighteenth century the British **East India Company**, a trading company with its own army, conquered much of India. After a large uprising in 1857, the British Crown took direct control in 1858. This period of direct rule, the **British Raj**, lasted until 1947, when India and Pakistan became independent. Delhi became the capital of British India in 1911.
+
+**What was going on:** colonial officials governed a vast country with a small staff, so they often used simple payments and rules, such as bounties for killing dangerous animals, which they could not easily check on the ground.
+
+**The story:** officials in Delhi supposedly paid for every dead cobra; people bred cobras to claim the money. No dated record has been found, which is why the lesson calls it a parable.
+
+**Who named it:** **Horst Siebert** (1938 to 2009) was a German economist who led the Kiel Institute for the World Economy.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "French colonial Hanoi and the rat hunt",
+          md: md`**When and where:** France conquered Vietnam step by step between 1858 and the 1880s and in 1887 joined it with Cambodia (and later Laos) into **French Indochina**. In 1902 **Hanoi**, in the north of Vietnam, became the capital of the colony.
+
+**What was going on:** the French built a modern European quarter in Hanoi with wide boulevards and, importantly, sewers. The sewers turned out to be ideal homes for rats. At the time, a deadly plague pandemic was spreading from southern China through Asian port cities, and rats were known to be linked to it, so the authorities were alarmed.
+
+**The bounty:** officials paid Vietnamese rat-catchers, and then the public, per rat killed, asking only for the tail as proof. Tailless rats began to appear in the city.
+
+**Who documented it:** **Michael G. Vann**, an American historian of colonial Vietnam, reconstructed the episode from French colonial archives (2003).`,
+        },
+        {
           kind: "md",
           md: md`### Idea 4: The cobra effect
 
@@ -109,6 +181,11 @@ Goodhart came from monetary economics and Campbell from social science, and they
           tone: "unverified",
           title: "Check before quoting dates and figures",
           md: md`The Wells Fargo figures (about 2 million accounts in 2016, up to 3.5 million in a 2017 review, USD 185 million in fines) and the Hanoi details come from well-known reporting and historical research, not from a source checked for this lesson. For a talk or written piece, confirm them against the US Consumer Financial Protection Bureau's 2016 announcement and Vann's article.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Why did paying per rat tail in Hanoi fail to reduce the number of rats, and what should the authorities have paid for instead?",
+          answer: "The bounty rewarded the evidence (a tail), which was cheaper to produce than the outcome (fewer rats): cutting a tail and releasing the rat let it keep breeding and producing more tails, and breeding rats became a business. A better design pays for something tied to the outcome and hard to fake, such as a falling rat count in monitored areas or sealed sewer sections, and checks it independently.",
         },
       ],
     },
@@ -309,7 +386,10 @@ The deterrence arithmetic: faking is unattractive when the expected penalty exce
     { id: "pl05-l03-f7", front: "Munger on incentives (1995)", back: "He was in the top 5 % of his cohort in understanding incentives and still underestimated them all his life.", concepts: ["pl05.incentives"] },
     { id: "pl05-l03-f8", front: "Israeli day-care fine (Gneezy and Rustichini, 2000)", back: "A small fine for late pick-up increased lateness: the fine turned a moral obligation into a price.", concepts: ["pl05.incentives"] },
     { id: "pl05-l03-f9", front: "Deterrence condition", back: "Faking does not pay when probability of detection × penalty > gain from faking.", concepts: ["pl05.incentives"] },
-    { id: "pl05-l03-f10", front: "Best defence against Goodhart", back: "Pair measures that pull against each other, reward verified outcomes, audit samples, keep judgement, review yearly.", concepts: ["pl05.goodhart"] },
+    { id: "pl05-l03-f10", front: "Single best design defence against Goodhart's law", back: "Pair measures that pull against each other, so gaming one makes the other worse (for example closure time plus reopen rate).", concepts: ["pl05.goodhart"] },
+    { id: "pl05-l03-f12", front: "Cobra effect: why does paying for evidence backfire?", back: "Evidence (a tail, a dead snake, a closed ticket) is cheaper to produce than the outcome, so people produce evidence, sometimes by creating more of the problem.", concepts: ["pl05.cobra-effect"] },
+    { id: "pl05-l03-f13", front: "When can a bounty work despite the cobra effect?", back: "When the outcome itself is measured and verified independently, and creating more of the problem is costly or impossible.", concepts: ["pl05.cobra-effect"] },
+    { id: "pl05-l03-f14", front: "At the ministry: what is the cobra-effect risk of paying an O&M contractor per cleaning cycle?", back: "You pay for activity, so cycles multiply (and water use with them) without cleaner modules or more energy. Pay on measured soiling loss instead.", concepts: ["pl05.cobra-effect", "pl05.goodhart"] },
     { id: "pl05-l03-f11", front: "Say it well: incentives", back: "'Before we blame the contractor, let's look at what the contract actually pays them for.'", concepts: ["pl05.incentives"] },
   ],
   scenarios: [

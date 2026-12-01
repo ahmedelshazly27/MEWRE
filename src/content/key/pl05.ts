@@ -122,7 +122,7 @@ const en: KeyConcept[] = [
     term: "Cobra effect",
     termAr: "تأثير الكوبرا",
     definition: md`An incentive to reduce a problem rewards producing more of it, so the problem grows.`,
-    explain: md`Named by Horst Siebert (2001) after a Delhi cobra bounty story with no solid records. The documented case is Hanoi in 1902, where a bounty per rat tail led people to cut tails and release the rats.`,
+    explain: md`Named by Horst Siebert (2001) after a story set in Delhi under British rule (the Raj, 1858 to 1947) of a cobra bounty, with no solid records. The documented case is Hanoi in 1902, then the capital of French Indochina, where a bounty per rat tail led people to cut tails and release the rats.`,
     picture: md`A rat without a tail, still breeding in the sewer.`,
     why: md`Any payment per defect, cycle or item logged can do this in a contract or a team.`,
   },

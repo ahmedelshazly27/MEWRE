@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "When individual sense makes collective nonsense: commons, Ostrom, Jevons and Gresham",
   summary:
     "Four ideas where each person acts sensibly and the total goes wrong: the tragedy of the commons (Lloyd, Hardin) and Elinor Ostrom's evidence that communities can govern shared resources; the Jevons paradox and the rebound effect, which eat into efficiency savings; and Gresham's law, where bad money (and bad quality) drives out good when prices are fixed.",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "When each person gains fully from extra use but shares the cost, sensible choices add up to waste; fix it with visible use, local rules and real prices, not appeals.",
+  apply:
+    "This week, find one shared resource at work or at home (meeting rooms, a shared budget, the villa's air conditioning) and add one Ostrom tool to it: make use visible, agree one simple rule with the people who use it, or name someone to monitor it. Note what changed after seven days.",
   objectives: [
     "You can explain the commons dilemma with numbers: why each user gains from one more unit while all lose.",
     "You can state Ostrom's main design principles and why Hardin's original framing was too pessimistic.",
@@ -31,6 +35,35 @@ const lesson: Lesson = {
           md: md`Your sector lives these ideas. Kuwait's summer peak is a shared resource that every air conditioner draws on; efficiency programmes are planned on the savings they should deliver, and part of that saving comes back as extra use; tenders where only price can be compared invite low quality to push out high quality. These ideas let you explain those problems precisely, in a ministry memo or at a diwaniya, and point to solutions that have worked elsewhere.`,
         },
         {
+          kind: "timeline",
+          title: "Twenty-four centuries of collective nonsense",
+          events: [
+            { year: -405, label: "Aristophanes' The Frogs", detail: "Good citizens compared to good coins pushed out of use." },
+            { year: 1526, label: "Copernicus on bad coin" },
+            { year: 1696, label: "England's Great Recoinage", detail: "Clipped silver coins replaced." },
+            { year: 1833, label: "Lloyd on overgrazing" },
+            { year: 1858, label: "Macleod names Gresham's law" },
+            { year: 1865, label: "Jevons's The Coal Question" },
+            { year: 1968, label: "Hardin's 'The Tragedy of the Commons'" },
+            { year: 1970, label: "Akerlof's market for lemons" },
+            { year: 1990, label: "Ostrom's Governing the Commons" },
+            { year: 2009, label: "Ostrom's Nobel prize" },
+          ],
+          caption: "The coin problem is ancient; the commons and the rebound were named in industrial Britain; the evidence that communities can manage commons came in the late twentieth century.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Lloyd and Hardin, and what was a 'commons'?",
+          md: md`**The commons:** in English villages for centuries, some land was owned by a lord but villagers had customary rights to graze animals or collect wood on it. From the seventeenth to the nineteenth century, much of this land was **enclosed**: fenced and turned into private farms, a change that fed the Industrial Revolution and was bitterly argued over.
+
+**William Forster Lloyd** (1794 to 1852) was an Oxford mathematician and economist who, in an 1833 lecture during this debate, asked why cattle on common land were thinner than cattle on private fields.
+
+**Garrett Hardin** (1915 to 2003) was an American ecologist. In 1968, when the world's population was growing faster than ever and many feared famine, he used Lloyd's pasture to argue that freedom to have children and use resources would ruin shared goods.
+
+**Also named here:** the **Grand Banks** are rich fishing grounds off Newfoundland, Canada, where the cod stock collapsed and Canada closed the fishery in 1992.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 1: The tragedy of the commons
 
@@ -47,9 +80,28 @@ const lesson: Lesson = {
         { kind: "equation", formula: "pl05-commons-gain" },
         {
           kind: "md",
-          md: md`Illustrative: 10 herders share a pasture. One more cow gives its owner a benefit $b = 1$ but causes total damage $c = 1.5$ to the pasture, shared by all 10. The owner's net gain is $1 - 1.5/10 = +0.85$, so he adds the cow. Society's net gain is $1 - 1.5 = -0.5$. If all 10 herders reason the same way, each gets $1 - 10 \times 0.15 = -0.5$: everyone is worse off, though each decision made sense.
+          md: md`Illustrative: 10 herders share a pasture. One more cow gives its owner a benefit $b = 1$ but causes total damage $c = 1.5$ to the pasture, shared by all 10. The owner's net gain is $1 - 1.5/10 = +0.85$, so he adds the cow. Society's net gain is $1 - 1.5 = -0.5$. If all 10 herders reason the same way, each gets $1 - 10 \times 0.15 = -0.5$: everyone is worse off, though each decision made sense.`,
+        },
+        {
+          kind: "explain",
+          prompt: "Each herder in the example is sensible, yet all of them end up worse off. How can sensible individual choices add up to a collective loss?",
+          answer: "Each herder gets the whole benefit of his extra cow (1) but bears only a tenth of the damage it causes (0.15), so for him the cow is clearly worth adding. The other 90 % of the damage falls on his neighbours, and he does not count it. When all ten reason the same way, each suffers the damage from everyone else's extra cows too, and the total is negative. The problem is the gap between private and shared cost, not foolishness.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was Elinor Ostrom, and where did she look?",
+          md: md`**Who:** Elinor Ostrom (1933 to 2012) was an American political scientist at Indiana University. Starting in the 1960s with water management in Los Angeles, she spent her career collecting cases where real communities managed shared resources. She shared the 2009 Nobel Memorial Prize in Economic Sciences with **Oliver Williamson**, an American economist who studied how firms are organised.
 
-### Idea 2: Ostrom's answer
+**Where:** her cases include **Törbel**, a Swiss mountain village whose farmers have shared alpine meadows under written rules for centuries; village forests in Japan; irrigation communities in the Philippines; and the **huertas**, the irrigated farmland around Valencia in eastern Spain.
+
+**The Valencia water court:** the Tribunal de las Aguas meets every Thursday outside the city's cathedral to settle irrigation disputes. Tradition traces it back to the period of Muslim rule in al-Andalus, before the Christian conquest of Valencia in 1238; historians debate exactly how far back the institution goes.
+
+**Why it matters here:** her evidence came from the field, not from theory, which is why it changed the debate.`,
+        },
+        {
+          kind: "md",
+          md: md`### Idea 2: Ostrom's answer
 
 | | |
 |---|---|
@@ -83,7 +135,19 @@ const lesson: Lesson = {
             { label: "Public goods", detail: "Neither: street lighting, national defence. Tend to be underprovided." },
             { label: "Common-pool resources", detail: "Rival but hard to exclude: fisheries, groundwater, peak grid capacity. Where the tragedy and Ostrom's principles live." },
           ],
-          caption: "Classification associated with Paul Samuelson (public goods, 1954) and Vincent and Elinor Ostrom (1977). The commons problem lives in the bottom-right cell.",
+          caption: "Classification associated with Paul Samuelson (public goods, 1954) and Vincent and Elinor Ostrom, husband and wife (1977). The commons problem lives in the bottom-right cell.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Jevons and Britain's coal question",
+          md: md`**When and where:** Britain, 1865, at the height of the **Industrial Revolution**. Coal powered its factories, railways, steamships and iron works, and Britain was the world's leading industrial power. People began to ask what would happen when the cheap coal ran out.
+
+**Who:** **William Stanley Jevons** (1835 to 1882) was an English economist and logician (you met him in lesson 2 as one of the founders of marginal thinking). His book *The Coal Question* warned that Britain's lead depended on a resource that would get dearer, and that more efficient engines would not save it.
+
+**The engines:** **James Watt**, a Scottish instrument maker, greatly improved the steam engine in the 1760s and 1770s by adding a separate condenser, cutting the coal needed for the same work.
+
+**The revival:** after the oil shocks of the 1970s, when efficiency became official energy policy, the economists **Daniel Khazzoom** and **Leonard Brookes** asked again whether efficiency really cuts consumption. The **UK Energy Research Centre** cited below is a publicly funded British research body.`,
         },
         {
           kind: "md",
@@ -107,9 +171,28 @@ const lesson: Lesson = {
 | 0 % | All of the expected saving is realised |
 | 0 to 100 % | **Rebound**: part of the saving is lost |
 | 100 % | No saving at all |
-| Above 100 % | **Backfire** (Jevons paradox): consumption rises |
+| Above 100 % | **Backfire** (Jevons paradox): consumption rises |`,
+        },
+        {
+          kind: "explain",
+          prompt: "How can making air conditioners 30 % more efficient lead to less than 30 % saving, and in rare cases to more electricity use, not less?",
+          answer: "Efficiency lowers the cost of each hour of cooling, so cooling becomes cheaper to use. People respond by cooling more rooms or for longer, which eats part of the saving (rebound). If the cheaper service also opens up big new uses, as steam power did in Jevons's Britain, total consumption can grow beyond the original level (backfire). Where demand is already saturated, the rebound stays small.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Gresham, Tudor England and bad coins",
+          md: md`**When and where:** sixteenth-century England. Coins were made of silver and gold, and a coin was worth roughly its metal. In the 1540s King **Henry VIII** secretly reduced the silver in new coins (the "Great Debasement") to pay for his wars, so good old coins and poor new ones circulated side by side at the same face value.
 
-### Idea 4: Gresham's law
+**Who:** **Sir Thomas Gresham** (1519 to 1579) was a London merchant who managed the Crown's debts in Antwerp, then Europe's main financial centre, and advised **Elizabeth I** (queen 1558 to 1603), whose government restored the coinage. He founded London's Royal Exchange. **Henry Dunning Macleod**, a Scottish economist, attached his name to the law in 1858.
+
+**The older voices:** **Nicole Oresme** was a fourteenth-century French bishop and scholar. **Nicolaus Copernicus**, the Polish astronomer who placed the Sun at the centre of the solar system, also wrote on money (1526). **Aristophanes** was a comic playwright in ancient Athens; *The Frogs* was staged in 405 BCE, near the end of Athens' long war with Sparta, when Athens had issued emergency coins of poor metal.
+
+**Later cases:** England's **Great Recoinage** of 1696 replaced clipped silver coins (people shaved metal from the edges). **George Akerlof** is an American economist who shared the 2001 Nobel prize for work on markets where one side knows more than the other.`,
+        },
+        {
+          kind: "md",
+          md: md`### Idea 4: Gresham's law
 
 | | |
 |---|---|
@@ -322,7 +405,10 @@ Subsidised electricity and water are part of Kuwait's social contract, and peopl
     { id: "pl05-l04-f2", front: "The commons arithmetic", back: md`Private gain $b - c/n$ can be positive while social gain $b - c$ is negative.`, concepts: ["pl05.commons"] },
     { id: "pl05-l04-f3", front: "Hardin's later correction (1998)", back: "He should have called it 'the tragedy of the unmanaged commons'.", concepts: ["pl05.commons"] },
     { id: "pl05-l04-f4", front: "Elinor Ostrom", back: "Governing the Commons (1990); Nobel 2009 (with Oliver Williamson), first woman to receive the economics prize.", concepts: ["pl05.ostrom"] },
-    { id: "pl05-l04-f5", front: "Ostrom's principles (short list)", back: "Boundaries, local rules, users make rules, accountable monitoring, graduated sanctions, conflict resolution, recognition, nesting.", concepts: ["pl05.ostrom"] },
+    { id: "pl05-l04-f5", front: "Ostrom: three design principles about enforcing the rules of a commons", back: "Monitoring by people accountable to the users, graduated sanctions, and cheap, quick conflict resolution.", concepts: ["pl05.ostrom"] },
+    { id: "pl05-l04-f12", front: "Ostrom: three design principles about who belongs and who decides", back: "Clear boundaries of users and resource, users take part in making the rules, and outside authorities recognise their right to organise.", concepts: ["pl05.ostrom"] },
+    { id: "pl05-l04-f13", front: "When does Gresham's law fail?", back: "When people can freely choose and price each currency: then good money drives out bad (as with dollarisation in hyperinflations).", concepts: ["pl05.gresham"] },
+    { id: "pl05-l04-f14", front: "Kuwait's summer peak as a commons: why do appeals to save do little?", back: "Each household gains fully from extra cooling at a near-zero tariff while the cost is shared; visible use, time-of-use prices and feedback change the incentive.", concepts: ["pl05.commons", "pl05.ostrom"] },
     { id: "pl05-l04-f6", front: "Jevons paradox (1865)", back: "More efficient use of coal led to more coal use: efficiency lowers the price of the service, so demand rises.", concepts: ["pl05.jevons"] },
     { id: "pl05-l04-f7", front: "Rebound vs backfire", back: md`$R = 1 - \Delta E_{actual}/\Delta E_{expected}$. Between 0 and 100 %: rebound. Above 100 %: backfire (Jevons).`, concepts: ["pl05.jevons"] },
     { id: "pl05-l04-f8", front: "Gresham's law", back: "Bad money drives out good when both must be accepted at the same face value. Named by Macleod (1858).", concepts: ["pl05.gresham"] },

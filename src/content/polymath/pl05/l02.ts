@@ -5,7 +5,11 @@ const lesson: Lesson = {
   title: "Choices and trade: opportunity cost, comparative advantage and the margin",
   summary:
     "Four ideas that make economists sound wise in any conversation: every choice costs the best alternative given up (opportunity cost); you gain by doing what you are relatively best at, even when someone else is better at everything (Ricardo's comparative advantage); decisions are made at the margin, not on averages; and adding more of one input to a fixed one gives less and less (diminishing returns).",
-  minutes: 40,
+  minutes: 45,
+  takeaway:
+    "Every choice costs the best alternative you give up, so do what you are relatively best at, decide at the margin, and stop adding effort once returns diminish.",
+  apply:
+    "This week, before you say yes to one new request, write down the single best thing you would give up to do it. If someone else's opportunity cost for the task is lower than yours, delegate it, and note what you did with the hours saved.",
   objectives: [
     "You can state the opportunity cost of a decision as the best alternative forgone, including time and money not spent elsewhere.",
     "You can work through Ricardo's England and Portugal numbers and show why both gain from trade.",
@@ -31,6 +35,29 @@ const lesson: Lesson = {
           md: md`You split your life between a ministry career, early ventures, family and your own learning. Every hour you spend on one is an hour not spent on the others, and most bad allocation decisions come from ignoring that invisible cost or from doing work you are good at but that someone else could do at a lower cost. These four ideas give you a precise vocabulary for saying no, for delegating, and for discussing Kuwait's economy at a diwaniya without slogans.`,
         },
         {
+          kind: "timeline",
+          title: "The ideas in this lesson, in order",
+          events: [
+            { year: 1776, label: "Adam Smith's Wealth of Nations", detail: "States the water and diamond paradox." },
+            { year: 1815, label: "Corn Law debates", detail: "Malthus, West and Ricardo use diminishing returns on land." },
+            { year: 1817, label: "Ricardo's comparative advantage", detail: "England, Portugal, cloth and wine." },
+            { year: 1850, label: "Bastiat's 'What is seen and what is not seen'", detail: "The broken window." },
+            { year: 1871, label: "Jevons and Menger: marginal utility", detail: "Walras follows in 1874." },
+            { year: 1890, label: "Marshall's Principles of Economics", detail: "Marginal thinking becomes the textbook standard." },
+          ],
+          caption: "From the start of the Industrial Revolution to the end of the nineteenth century: economics became a discipline in this period.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who were Bastiat and Wieser?",
+          md: md`**Frédéric Bastiat** (1801 to 1850) was a French economist, writer and member of parliament. He wrote in the years around the **revolution of 1848**, when France overthrew its king, became a republic again, and the new government set up public workshops to employ the jobless. Bastiat argued that public spending creates visible jobs while hiding the jobs the same money would have created elsewhere. His essay "What is seen and what is not seen" appeared in 1850, the year he died.
+
+**Friedrich von Wieser** (1851 to 1926) was an economist in Vienna, the capital of the Austro-Hungarian Empire, and one of the founders of the **Austrian school** of economics, which explains prices by what people value at the margin. He developed the idea that the cost of anything is the value of the alternative given up, which English-speaking economists came to call opportunity cost.
+
+**Why it matters here:** both made the invisible alternative the centre of economic thinking.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 1: Opportunity cost
 
@@ -39,12 +66,29 @@ const lesson: Lesson = {
 | **Statement** | The true cost of anything is the **best alternative you give up** to get it. |
 | **Origin** | The idea is old: Frédéric Bastiat's 1850 essay "What is seen and what is not seen" (the broken-window fallacy: the glazier's gain is seen, the shoes the owner would have bought are not). It was formalised by the Austrian school, notably Friedrich von Wieser, in the late nineteenth and early twentieth centuries. |
 | **Why it holds** | Resources (time, money, attention, land, fuel) are scarce, so using them for A means not using them for B. Prices and budgets show only the seen cost; the forgone alternative is invisible unless you name it. |
-| **Evidence** | **Solid as logic**; it is a definition, not an empirical claim. The empirical part is how often people **neglect** it: Frederick and colleagues (2009) showed that simply reminding shoppers of what else the money could buy changed their choices. |
+| **Evidence** | **Solid as logic**; it is a definition, not an empirical claim. The empirical part is how often people **neglect** it: the American behavioural researcher Shane Frederick and colleagues (2009) showed that simply reminding shoppers of what else the money could buy changed their choices. |
 | **Limits** | Only the **best** alternative counts, not all of them added up. Hard to measure when the alternative is uncertain (a venture that might have succeeded). It is not the same as sunk cost, which is already spent and should be ignored. |
 | **Example** | In Kuwait, the economic cost of crude burned in a power station is not its low internal transfer price but the export price it could have fetched. That is why a solar MWh is worth the fuel it saves. |
 | **Say it well** | "The real question is not whether it's worth doing, but whether it's the best use of that week." |`,
         },
         { kind: "xref", to: "m00-l03", note: "Track 0 values displaced fuel at its opportunity cost in a Kuwaiti business case." },
+        {
+          kind: "explain",
+          prompt: "You choose to spend a free Friday on your venture rather than on a course or on rest. Why is the opportunity cost only the value of the course (the better alternative), and not the course plus the rest?",
+          answer: "You could only have done one of the alternatives with that Friday, not both. Choosing the venture gives up whichever alternative you would otherwise have chosen, which is the best one. Adding all the alternatives together counts options you could never have had at the same time, so it overstates the cost.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who was David Ricardo, and why England and Portugal?",
+          md: md`**Who:** David Ricardo (1772 to 1823) was a London stockbroker who made a fortune dealing in British government loans during the Napoleonic wars, then largely retired to write economics and sat in the British Parliament.
+
+**The bigger picture:** Britain was in the early **Industrial Revolution**, with textile mills spreading, and had just ended more than twenty years of war with Napoleon's France (1793 to 1815). The burning question was the **Corn Laws** (1815 to 1846), tariffs on imported grain that protected landowners' profits but raised the price of bread for workers. Ricardo argued for free trade.
+
+**Why England and Portugal:** the two countries were old allies with a long-standing trade of English cloth for Portuguese wine (port), so his readers knew the example well.
+
+**Also named here:** Robert Torrens was a British army officer and economist; James Mill was a Scottish philosopher and Ricardo's friend. **Paul Samuelson** (1915 to 2009) was the American economist who wrote the most influential economics textbook of the twentieth century (Nobel prize 1970). Arnaud Costinot and Dave Donaldson are present-day trade economists.`,
+        },
         {
           kind: "md",
           md: md`### Idea 2: Comparative advantage
@@ -87,6 +131,31 @@ Portugal is better at **both** (absolute advantage), but wine costs Portugal les
           caption: "England's 220 labour-years all on cloth give 2.2 cloth; Portugal's 170 all on wine give 2.125 wine. Same labour, more of both.",
         },
         {
+          kind: "explain",
+          prompt: "Portugal is better than England at making both cloth and wine. Why does Portugal still gain by buying cloth from England?",
+          answer: "What matters is what each good costs Portugal in the other good, not in labour. Making one cloth costs Portugal 1.125 wine, but England will sell cloth for less wine than that, because cloth costs England only 0.83 wine. By putting its labour into wine and trading, Portugal ends up with more of both than it could make alone, and so does England.",
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Adam Smith and the marginal revolution",
+          md: md`**Adam Smith** (1723 to 1790) was a Scottish philosopher whose *The Wealth of Nations* (1776, the year the American colonies declared independence from Britain) is usually taken as the founding book of economics. He asked why water, which we need to live, is cheap while diamonds are dear, and could not fully answer it.
+
+About a century later, in the early 1870s, three economists working separately reached the answer at almost the same moment: **William Stanley Jevons** in England, **Carl Menger** in Austria and **Léon Walras** in Switzerland. This "marginal revolution" turned economics towards mathematics. **Alfred Marshall** (1842 to 1924), a Cambridge professor, wrote the textbook (1890) that taught the new view, with supply and demand curves, to generations of students.
+
+**Why it matters here:** marginal thinking is the tool that solved Smith's puzzle, and it is still how economists reason about any "one more" decision.`,
+        },
+        {
+          kind: "callout",
+          tone: "context",
+          title: "Who first saw diminishing returns?",
+          md: md`**Anne-Robert-Jacques Turgot** (1727 to 1781) was a French economist and, briefly, finance minister to King Louis XVI, about fifteen years before the French Revolution of 1789. He noticed that adding more labour and seed to the same field raises the harvest by less and less.
+
+In Britain around 1815, with the Napoleonic wars ending and the **Corn Laws** being debated, **Thomas Malthus** (an English clergyman famous for his 1798 essay warning that population would outgrow food), **Edward West** and **David Ricardo** used the same idea: feeding a growing population from a fixed amount of land means farming ever poorer land, so each extra worker adds less grain.
+
+**Why it matters here:** the law was born from a fixed input, land. Wherever something is fixed today (a key approver, data, a test bench), the same logic applies.`,
+        },
+        {
           kind: "md",
           md: md`### Idea 3: Marginal thinking
 
@@ -111,6 +180,11 @@ Portugal is better at **both** (absolute advantage), but wine costs Portugal les
 | **Limits** | Applies only while something is fixed; expand the fixed factor and returns can recover. Some activities show increasing returns for a while (network effects, learning by doing). |
 | **Example** | Adding a fifth reviewer to a tender evaluation finds few new issues; adding people to a late software project can even slow it (Brooks's law, in module pl07). |
 | **Say it well** | "We're past the point where another person adds much; the bottleneck is elsewhere." |`,
+        },
+        {
+          kind: "explain",
+          prompt: "How does marginal thinking explain why water is cheap and diamonds are expensive, even though water is far more useful?",
+          answer: "Price is set by the value of the next unit, not the total value of all units. Water is so abundant that one more litre adds very little to what you already have, so people will pay little for it. Diamonds are scarce, so one more diamond is still highly valued at the margin. If you were dying of thirst in a desert, the next litre of water would be worth more than any diamond.",
         },
       ],
     },
@@ -328,6 +402,9 @@ Total issues still rise, but the fifth reviewer adds only 2. If a reviewer-day c
     { id: "pl05-l02-f8", front: "Water and diamond paradox", back: "Water is vital but cheap because it is abundant: price reflects the value of the next unit (marginal utility).", concepts: ["pl05.marginal-thinking"] },
     { id: "pl05-l02-f9", front: "Diminishing returns", back: "With one input fixed, each extra unit of another input adds less output than the last (Turgot; Malthus, West, Ricardo around 1815).", concepts: ["pl05.diminishing-returns"] },
     { id: "pl05-l02-f10", front: "Say it well: delegating", back: "'Even if I'm faster at both, my edge is biggest here, so you take that part.'", concepts: ["pl05.comparative-advantage"] },
+    { id: "pl05-l02-f11", front: "Comparative advantage: when does the 'everyone gains' story fail?", back: "The total gain is real, but some workers and firms lose and need time to adjust; it also ignores security risks of depending on one supplier.", concepts: ["pl05.comparative-advantage"] },
+    { id: "pl05-l02-f12", front: "Why do returns diminish when you keep adding one input?", back: "Something else is fixed (land, tools, an approver, data), so each extra unit shares the same bottleneck and adds less.", concepts: ["pl05.diminishing-returns"] },
+    { id: "pl05-l02-f13", front: "At work: you are faster than a junior at both a monthly report and a contractor negotiation. Who does the report?", back: "The junior: your lead is biggest in the negotiation, so your hours are worth most there (comparative advantage).", concepts: ["pl05.comparative-advantage", "pl05.opportunity-cost"] },
   ],
 };
 
